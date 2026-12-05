@@ -116,7 +116,7 @@ button { padding: 0; }
   padding-block: clamp(2.6rem, 6vw, 5.15rem);
 }
 .maker { display: inline-block; margin-bottom: .88rem; color: var(--brand); font-weight: 700; }
-h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06; letter-spacing: -.052em; font-weight: 800; }
+h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06; letter-spacing: -.052em; font-weight: 800; text-wrap: balance; }
 :lang(en) h1 { max-width: 9.2em; letter-spacing: -.06em; }
 .hero-description { max-width: 37rem; margin-top: 1.12rem; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.17rem); }
 .search {
@@ -188,6 +188,7 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
 .quick-icon {
   display: grid;
   flex: 0 0 2rem;
+  width: 2rem;
   height: 2rem;
   place-items: center;
   border-radius: .46rem;
