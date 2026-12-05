@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "in-memory HTML loaded by Chromium",
+    "138 project cards visible",
+    "seven checked page links",
+    "no duplicates",
+    "search exact",
+    "empty state",
+    "checked page filter",
+    "combined category filter",
+    "favorites",
+    "English toggle",
+    "keyboard search",
+    "escape clears search",
+    "all cards restored for responsive checks",
+    "zero JS errors",
+    "zero external network requests during tested interactions",
+    "no horizontal overflow 320px",
+    "no horizontal overflow 375px",
+    "no horizontal overflow 390px",
+    "no horizontal overflow 768px",
+    "no horizontal overflow 1440px"
+  ],
+  "passed": 20,
+  "errors": [],
+  "external_requests": [],
+  "mode": "in-memory Chromium",
+  "not_tested": [
+    "HTTP navigation",
+    "storage persistence",
+    "remote target links"
+  ]
+}

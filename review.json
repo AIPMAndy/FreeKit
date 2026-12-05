@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "source_query": "user:AIPMAndy is:public fork:false archived:false",
+  "pages": [
+    100,
+    40
+  ],
+  "total_candidates": 140,
+  "excluded": {
+    "AIPMAndy": "profile repository",
+    "AIPMAndy.github.io": "hosting source, not separate tool"
+  },
+  "reviewed": 16,
+  "website_page_retrieved": 7,
+  "limitations": [
+    "Web retrieval can be cached; it is not a fresh HTTP status or functional test.",
+    "FreeCover homepage retrieved; editor URL not confirmed.",
+    "MDskill-Web README contains conflicting license claims; actual LICENSE is Apache-2.0.",
+    "Public visibility alone is not an open-source license; unreviewed projects are public repository links only.",
+    "FreePhoto credits upstream MAZANOKE; the GitHub repo is not marked as a fork, but upstream attribution and GPL-3.0 apply."
+  ]
+}
