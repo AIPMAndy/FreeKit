@@ -97,7 +97,8 @@
 
   // Preserve the active view when switching to the other static language page.
   // The fragment keeps search terms out of requests sent to the host.
-  if (location.hash.startsWith('#filter?')) {
+  const hasTransferredFilters = location.hash.startsWith('#filter?');
+  if (hasTransferredFilters) {
     const state = new URLSearchParams(location.hash.slice('#filter?'.length));
     search.value = state.get('q') ?? '';
     const nextCategory = state.get('category');
@@ -105,6 +106,11 @@
     const nextKind = state.get('kind');
     if ([...kind.options].some((option) => option.value === nextKind)) kind.value = nextKind;
     favoritesOnly = state.get('favorites') === '1';
+    try {
+      history.replaceState(history.state, '', location.pathname + location.search);
+    } catch {
+      // The current filters remain usable when the preview disallows URL updates.
+    }
   }
 
   if (location.protocol === 'file:') {
@@ -113,7 +119,7 @@
   }
 
   try {
-    if (document.documentElement.lang === 'zh-CN' && !location.hash
+    if (document.documentElement.lang === 'zh-CN' && !hasTransferredFilters && !location.hash
         && localStorage.getItem('freekit.lang') === 'en') {
       location.replace(language.href);
     }
