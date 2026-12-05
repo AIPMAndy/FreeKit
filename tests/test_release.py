@@ -57,7 +57,16 @@ class ReleaseTest(unittest.TestCase):
             expected = {row["name"] for row in self.rows}
             expected_online = {row["online_url"] for row in self.rows if row.get("online_url")}
             for subdir, lang in (("", "zh-CN"), ("en/", "en")):
-                page = Page((out / subdir / "index.html").read_text(encoding="utf-8"))
+                source = (out / subdir / "index.html").read_text(encoding="utf-8")
+                page = Page(source)
+                self.assertEqual(page.robots, "index,follow")
+                hero = source.split('<section class="hero-main"', 1)[1].split("</section>", 1)[0]
+                self.assertIn("AIPMAndy</code>", hero)
+                self.assertIn('href="https://metaver.vip/"', hero)
+                self.assertIn('href="https://www.a6no1.cn/"', hero)
+                self.assertEqual(source.count('class="service-cta"'), 1)
+                self.assertIn('href="https://metaver.vip/services#creator"', source)
+                self.assertIn('id="coverage" type="range"', source)
                 self.assertEqual(page.lang, lang)
                 self.assertSetEqual(set(page.cards), expected)
                 self.assertEqual(

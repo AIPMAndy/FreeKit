@@ -126,8 +126,9 @@ def recipes(by_name, lang):
 def seo_head(site, lang, online, preview):
     if preview:
         return '<meta name="robots" content="noindex,nofollow">'
+    robots = '<meta name="robots" content="index,follow">'
     if not site:
-        return ""
+        return robots
     code, suffix, _ = LANGUAGES[lang]
     url = site + suffix
     alternatives = "\n  ".join(
@@ -160,7 +161,7 @@ def seo_head(site, lang, online, preview):
         },
     }
     return (
-        f'<link rel="canonical" href="{escape(url)}">\n  {alternatives}\n  '
+        f'{robots}\n  <link rel="canonical" href="{escape(url)}">\n  {alternatives}\n  '
         f'<link rel="alternate" hreflang="x-default" href="{escape(site)}">\n  '
         f'<meta property="og:url" content="{escape(url)}">\n  '
         f'<meta property="og:locale:alternate" content="{LANGUAGES[1 - lang][2]}">\n  '

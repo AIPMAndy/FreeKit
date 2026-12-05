@@ -65,11 +65,28 @@ COPY = {
         "AI 酋长 Andy / 星觉科技。企业 AI 获客、项目合作或个人 AI 陪跑，可从官网了解服务，也可添加微信联系。",
         "AI Chief Andy and Xingjue Technology. For business growth, project partnerships or personal AI coaching, see the official sites or reach out on WeChat.",
     ),
+    "TOP": ("回到顶部", "Back to top"),
+    "EXAMPLE_TITLE": ("发布产品演示前，先遮挡内部信息", "Prepare a product screenshot for sharing"),
+    "EXAMPLE_BODY": (
+        "录制产品教程后，检查截图里的工单号、账号名和通知。用实心色块盖住敏感区域，导出后再打开成品检查一遍。",
+        "Before posting a product tutorial, check screenshots for ticket IDs, account names and notifications. Cover sensitive fields with solid blocks, then reopen the export to review it.",
+    ),
+    "EXAMPLE_TOOL": ("打开 FreeRedact", "Open FreeRedact"),
+    "EXAMPLE_FILENAME": ("演示截图", "Product walkthrough"),
+    "EXAMPLE_FIELD": ("内部工单号 · SAMPLE-01", "Internal ticket · SAMPLE-01"),
+    "EXAMPLE_SAMPLE": ("示例字段", "Example field"),
+    "EXAMPLE_CONTROL": ("调整遮挡范围", "Redaction coverage"),
+    "SERVICE_BODY": (
+        "如果你在用这些工具持续做内容，Andy 的个人 AI + IP 陪跑覆盖选题、内容模板、发布和复盘。",
+        "For creators building a repeatable publishing workflow, Andy's coaching covers topic selection, templates, publishing and review.",
+    ),
+    "SERVICE_CTA": ("了解个人 AI + IP 陪跑", "Explore AI + IP coaching"),
     "WECHAT": ("微信", "WeChat"),
+    "COPY_SHORT": ("复制", "Copy"),
     "COPY": ("复制微信号", "Copy WeChat ID"),
     "OFFICIAL_LINKS": ("官方入口", "Official links"),
     "PERSONAL_SITE": ("Andy 个人官网", "Andy's website"),
-    "COMPANY_SITE": ("星觉科技官网", "Xingjue Technology"),
+    "COMPANY_SITE": ("星觉科技公司官网", "Xingjue Technology site"),
 }
 
 SCREEN_COPY = {

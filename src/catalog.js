@@ -108,6 +108,7 @@
   }
 
   if (location.protocol === 'file:') {
+    $('.brand').href = 'index.html';
     language.href = document.documentElement.lang === 'en' ? '../index.html' : 'en/index.html';
   }
 
@@ -188,22 +189,39 @@
   });
   $('#shortcut').textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K';
 
-  $('#copy').addEventListener('click', async () => {
-    const handle = $('#wechat-id');
-    const status = $('#copy-feedback');
+  async function copyWeChat(handle) {
     try {
       await navigator.clipboard.writeText(handle.textContent);
-      status.textContent = labels.copied;
+      return true;
     } catch {
       const selection = window.getSelection();
-      if (selection) {
-        const range = document.createRange();
-        range.selectNodeContents(handle);
+      if (!selection) return false;
+      const range = document.createRange();
+      range.selectNodeContents(handle);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      try {
+        if (!document.execCommand('copy')) return false;
         selection.removeAllRanges();
-        selection.addRange(range);
+        return true;
+      } catch {
+        return false;
       }
-      status.textContent = labels.copyHelp;
     }
+  }
+
+  document.querySelectorAll('[data-wechat]').forEach((entry) => {
+    entry.querySelector('button').addEventListener('click', async () => {
+      const copied = await copyWeChat(entry.querySelector('code'));
+      entry.querySelector('[role="status"]').textContent = copied ? labels.copied : labels.copyHelp;
+    });
+  });
+
+  const coverage = $('#coverage');
+  coverage.addEventListener('input', () => {
+    const value = coverage.value + '%';
+    $('#redaction-preview').style.setProperty('--cover', value);
+    $('#coverage-value').textContent = value;
   });
 
   window.addEventListener('pageshow', (event) => {

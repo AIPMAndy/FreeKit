@@ -14,6 +14,7 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="./favicon.png" type="image/png">
   <link rel="alternate" type="text/plain" href="./llms.txt" title="FreeKit project summary">
+  <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://aipmandy.github.io/FreeKit/">
   <link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/">
   <link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/">
@@ -270,9 +271,92 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem 3rem; padding-block: 2rem; }
 .footer h2 { margin-bottom: .6rem; }
 .footer p { max-width: 40rem; color: var(--muted); }
-.wechat { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: .75rem; }
-.wechat code { margin-left: .12rem; padding: .15rem .4rem; border-radius: .3rem; background: var(--canvas); font-size: .95rem; }
-.copy-feedback { min-height: 1.5em; margin-top: .4rem; font-size: .9rem; }
+.wechat-entry { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .55rem; position: relative; }
+.wechat-entry code { padding: .14rem .3rem; border-radius: .3rem; background: #eeeef1; font-size: .9rem; user-select: all; }
+.brand-entries {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 .88rem;
+  margin-top: .54rem;
+  font-size: .9rem;
+  font-weight: 650;
+}
+.brand-entries a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--brand); text-decoration: underline; text-underline-offset: .23em; }
+.brand-entries .small-button { min-width: 2.75rem; padding-inline: .54rem; }
+.copy-feedback { flex: 0 0 100%; color: var(--muted); font-size: .86rem; }
+.copy-feedback:empty { position: absolute; }
+.footer .wechat-entry { margin-top: .75rem; }
+
+.example {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: 1.1rem 2.1rem;
+  margin-top: 1rem;
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.example h3 { line-height: 1.3; font-size: 1.17rem; }
+.example p { margin-top: .45rem; color: var(--muted); }
+.example .project-action { color: var(--brand); }
+.example-image {
+  --cover: 65%;
+  display: grid;
+  gap: .55rem;
+  padding: .88rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: #f3f1f6;
+  font-size: .91rem;
+}
+.example-sensitive {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  padding: .25rem .45rem;
+  border-radius: .22rem;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.example-sensitive::after {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--cover);
+  border-radius: .2rem;
+  background: #29242e;
+  content: "";
+}
+.sample-label { color: var(--muted); font-size: .84rem; }
+.coverage-control { margin-top: .55rem; font-size: .88rem; }
+.enhanced .coverage-control.js-only { display: grid !important; grid-template-columns: auto minmax(3rem, 1fr) auto; align-items: center; gap: .55rem; }
+.coverage-control input { min-width: 0; accent-color: var(--brand); }
+.coverage-control output { width: 3ch; text-align: right; }
+.service {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .65rem 1.15rem;
+  margin-top: 1rem;
+  padding: .85rem 1.05rem;
+  border-radius: .9rem;
+  background: var(--tint);
+}
+.service p { max-width: 45rem; }
+.service-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .3rem .8rem;
+  border-radius: .6rem;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 680;
+}
+.service-cta:hover { background: #8b1930; }
 .official-links { display: flex; flex-direction: column; }
 .official-links a { display: inline-flex; min-height: 2.75rem; align-items: center; font-weight: 630; }
 
@@ -303,13 +387,14 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
   .search kbd { display: none; }
   .spotlight strong { font-size: .9rem; }
   .guide { padding-block: 2.5rem; }
+  .example { grid-template-columns: 1fr; }
   .project { min-height: 0; }
 }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
-  <header class="site-header">
+  <header class="site-header" id="page-start">
     <div class="wrap header-inner">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✳</span>FreeKit</a>
       <nav class="header-links" aria-label="主导航">
@@ -330,7 +415,7 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
   <main class="wrap" id="main">
     <div class="hero">
       <section class="hero-main" aria-labelledby="page-title">
-        <a class="maker" href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">AI 酋长 Andy · 星觉科技</a>
+        <p class="maker">AI 酋长 Andy · 星觉科技</p>
         <h1 id="page-title">找到趁手的好工具。</h1>
         <p class="hero-description">压缩图片、校验 JSONL、查找 AI 免费额度。星觉科技的在线工具、资源库和实用指南，从这里开始。</p>
         <form class="search js-only" id="search" role="search">
@@ -341,6 +426,15 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
           <kbd aria-hidden="true" id="shortcut">Ctrl K</kbd>
         </form>
         <p class="coverage">142 个项目 · 13 个在线入口 <a class="mobile-guide" href="#guide">使用指南</a></p>
+        <div class="brand-entries" role="group" aria-label="官方入口">
+          <div class="wechat-entry" data-wechat>
+            <span>微信 <code>AIPMAndy</code></span>
+            <button class="small-button js-only" type="button" aria-label="复制微信号">复制</button>
+            <span class="copy-feedback" role="status"></span>
+          </div>
+          <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">Andy 个人官网</a>
+          <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">星觉科技公司官网</a>
+        </div>
       </section>
       <aside class="spotlight" aria-labelledby="spotlight-title">
         <h2 id="spotlight-title">马上使用</h2>
@@ -1144,6 +1238,29 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
 <article class="recipe"><h3>分享前遮挡截图信息</h3><p>打开截图，用实心方块盖住需要保护的信息，再导出遮挡后的图片。</p><a class="project-action" href="https://aipmandy.github.io/FreeRedact/" target="_blank" rel="noopener noreferrer">打开 FreeRedact</a></article>
 <article class="recipe"><h3>检查 JSONL 文件</h3><p>粘贴或选择 JSONL 文件，运行校验并按行号改错。需要 JSON 数组时，可转换并直接下载。</p><a class="project-action" href="https://aipmandy.github.io/jsonl-validator/" target="_blank" rel="noopener noreferrer">打开 FreeJSONL</a></article>
       </div>
+      <section class="example" aria-labelledby="example-title">
+        <div class="example-copy">
+          <h3 id="example-title">发布产品演示前，先遮挡内部信息</h3>
+          <p>录制产品教程后，检查截图里的工单号、账号名和通知。用实心色块盖住敏感区域，导出后再打开成品检查一遍。</p>
+          <a class="project-action" href="https://aipmandy.github.io/FreeRedact/" target="_blank" rel="noopener noreferrer">打开 FreeRedact</a>
+        </div>
+        <div class="example-preview">
+          <div class="example-image" id="redaction-preview" aria-hidden="true">
+            <strong>演示截图</strong>
+            <div class="example-sensitive"><span>内部工单号 · SAMPLE-01</span></div>
+            <span class="sample-label">示例字段</span>
+          </div>
+          <div class="coverage-control js-only">
+            <label for="coverage">调整遮挡范围</label>
+            <input id="coverage" type="range" min="0" max="100" value="65">
+            <output id="coverage-value" for="coverage">65%</output>
+          </div>
+        </div>
+      </section>
+      <div class="service">
+        <p>如果你在用这些工具持续做内容，Andy 的个人 AI + IP 陪跑覆盖选题、内容模板、发布和复盘。</p>
+        <a class="service-cta" href="https://metaver.vip/services#creator" target="_blank" rel="noopener noreferrer">了解个人 AI + IP 陪跑</a>
+      </div>
       <div class="answers">
         <details>
           <summary>怎样找到可以直接打开的工具？</summary>
@@ -1162,16 +1279,18 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
       <div>
         <h2>联系 Andy</h2>
         <p>AI 酋长 Andy / 星觉科技。企业 AI 获客、项目合作或个人 AI 陪跑，可从官网了解服务，也可添加微信联系。</p>
-        <div class="wechat">
-          <span>微信 <code id="wechat-id">AIPMAndy</code></span>
-          <button id="copy" class="small-button js-only" type="button">复制微信号</button>
+        <div class="wechat-entry" data-wechat>
+          <span>微信 <code>AIPMAndy</code></span>
+          <button class="small-button js-only" type="button">复制微信号</button>
+          <span class="copy-feedback" role="status"></span>
         </div>
-        <p class="copy-feedback" id="copy-feedback" role="status"></p>
       </div>
       <nav class="official-links" aria-label="官方入口">
         <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">Andy 个人官网</a>
-        <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">星觉科技官网</a>
+        <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">星觉科技公司官网</a>
         <a href="https://github.com/AIPMAndy" target="_blank" rel="noopener noreferrer">GitHub @AIPMAndy</a>
+        <a href="https://t.me/AIPMAndy" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="#page-start">回到顶部</a>
       </nav>
     </div>
   </footer>
@@ -1287,6 +1406,7 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
   }
 
   if (location.protocol === 'file:') {
+    $('.brand').href = 'index.html';
     language.href = document.documentElement.lang === 'en' ? '../index.html' : 'en/index.html';
   }
 
@@ -1367,22 +1487,39 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
   });
   $('#shortcut').textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K';
 
-  $('#copy').addEventListener('click', async () => {
-    const handle = $('#wechat-id');
-    const status = $('#copy-feedback');
+  async function copyWeChat(handle) {
     try {
       await navigator.clipboard.writeText(handle.textContent);
-      status.textContent = labels.copied;
+      return true;
     } catch {
       const selection = window.getSelection();
-      if (selection) {
-        const range = document.createRange();
-        range.selectNodeContents(handle);
+      if (!selection) return false;
+      const range = document.createRange();
+      range.selectNodeContents(handle);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      try {
+        if (!document.execCommand('copy')) return false;
         selection.removeAllRanges();
-        selection.addRange(range);
+        return true;
+      } catch {
+        return false;
       }
-      status.textContent = labels.copyHelp;
     }
+  }
+
+  document.querySelectorAll('[data-wechat]').forEach((entry) => {
+    entry.querySelector('button').addEventListener('click', async () => {
+      const copied = await copyWeChat(entry.querySelector('code'));
+      entry.querySelector('[role="status"]').textContent = copied ? labels.copied : labels.copyHelp;
+    });
+  });
+
+  const coverage = $('#coverage');
+  coverage.addEventListener('input', () => {
+    const value = coverage.value + '%';
+    $('#redaction-preview').style.setProperty('--cover', value);
+    $('#coverage-value').textContent = value;
   });
 
   window.addEventListener('pageshow', (event) => {
