@@ -369,13 +369,14 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
   .header-inner { min-height: 3.8rem; gap: .6rem; }
   .header-links { gap: .6rem; font-size: .85rem; }
   .header-links .desktop-link { display: none; }
-  .hero { grid-template-columns: 1fr; padding-block: 2rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding-block: 2rem; }
   .hero-description { margin-top: .75rem; }
   .mobile-guide { display: inline-block; margin-inline-start: .4rem; color: var(--brand); text-decoration: underline; }
   .hero h1, :lang(en) .hero h1 { max-width: none; }
   .spotlight ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .spotlight a { align-items: flex-start; flex-direction: column; gap: .32rem; padding: .45rem; }
   .spotlight .quick-summary { display: none; }
+  .spotlight a > span:last-child { min-width: 0; overflow-wrap: anywhere; }
   .spotlight h2 { margin-bottom: .55rem; font-size: 1rem; }
 }
 @media (max-width: 34rem) {
