@@ -1,0 +1,24 @@
+# FreeKit
+
+> A bilingual catalog of free online tools and public projects by AI Chief Andy / 星觉科技.
+
+## Directory
+- [简体中文](https://aipmandy.github.io/FreeKit/)
+- [English](https://aipmandy.github.io/FreeKit/en/)
+- [Publisher's site](https://www.a6no1.cn/)
+- [AI Chief Andy](https://metaver.vip/)
+
+## Available online
+- [FreeCover](https://aipmandy.github.io/FreeCover/editor.html): Design and export social covers for Xiaohongshu, WeChat and X in the browser.
+- [FreeFound](https://aipmandy.github.io/FreeFound/): Startup playbook and resources for validating demand and finding users.
+- [FreeGIF](https://aipmandy.github.io/FreeGIF/): Create looping GIF animations with images and text.
+- [FreePhoto](https://aipmandy.github.io/FreePhoto/): Browser-based image compression, resizing, conversion and metadata removal.
+- [FreeRedact](https://aipmandy.github.io/FreeRedact/): Screenshot privacy redaction with opaque pixel overlays.
+- [FreeToken](https://aipmandy.github.io/FreeToken/): AI API credit directory; provider quotas and eligibility vary.
+- [FreeWatermark](https://aipmandy.github.io/FreeWatermark/): Add text or logo watermarks to images in the browser.
+- [FreeJSONL](https://aipmandy.github.io/jsonl-validator/): Validate JSONL and NDJSON by line and convert to JSON while preserving large integers.
+- [FreeDesign](https://aipmandy.github.io/inspiration/): Browse design inspiration, UI components and design systems for developers.
+- [MDskill-Web](https://aipmandy.github.io/MDskill-Web/): Style Markdown with ready-made themes and copy formatted content to WeChat or export it.
+- [how-to-get-offer](https://aipmandy.github.io/how-to-get-offer/): A 30-day guide to targeting roles, writing a résumé, interviewing and negotiating an offer.
+- [how-to-job-hop-and-raise-salary](https://aipmandy.github.io/how-to-job-hop-and-raise-salary/): Job-change guide with templates for role selection, interviews, offer comparison and resignation.
+- [how-to-survive-unemployment](https://aipmandy.github.io/how-to-survive-unemployment/): A China-focused unemployment handbook with sources for benefits, job search and cash flow.

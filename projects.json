@@ -2,19 +2,27 @@
   {
     "name": "FreeCover",
     "category": "design",
-    "zh": "社交媒体封面编辑与导出；已核对项目首页，编辑器仍待实测。",
-    "en": "Social media cover design; homepage retrieved, editor still untested.",
+    "zh": "制作小红书、公众号、X 等社媒封面，在线编辑和导出图片。",
+    "en": "Design and export social covers for Xiaohongshu, WeChat and X in the browser.",
     "url": "https://github.com/AIPMAndy/FreeCover",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "0ec71c93d4f0475494d6a32a0decda2bea240c25",
     "license_sha": "70905976f1b1a4f52bddabbbe514df52c872ec60",
-    "online_url": "https://aipmandy.github.io/FreeCover/",
+    "online_url": "https://aipmandy.github.io/FreeCover/editor.html",
     "online_candidate": "https://aipmandy.github.io/FreeCover/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "小红书封面",
+      "公众号封面",
+      "社媒封面",
+      "cover maker",
+      "social media thumbnail"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeFound",
@@ -24,14 +32,15 @@
     "url": "https://github.com/AIPMAndy/FreeFound",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "guide",
     "license": "MIT",
     "readme_sha": "b3b62639d50e560117a543cc3a2dae842f6e3e4d",
     "license_sha": "abdc2e4d8f45736cdcf264053efaca16f6b86c83",
     "online_url": "https://aipmandy.github.io/FreeFound/",
     "online_candidate": "https://aipmandy.github.io/FreeFound/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeGIF",
@@ -41,14 +50,21 @@
     "url": "https://github.com/AIPMAndy/FreeGIF",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "4344ed947a384daf3be6f04b1fed03bd8dfc797d",
     "license_sha": "7e65ceace93ebbe7a68286c6df4db597c8f256ff",
     "online_url": "https://aipmandy.github.io/FreeGIF/",
     "online_candidate": "https://aipmandy.github.io/FreeGIF/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "动图",
+      "GIF动画",
+      "gif maker",
+      "animated GIF"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreePhoto",
@@ -58,14 +74,27 @@
     "url": "https://github.com/AIPMAndy/FreePhoto",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "tool",
     "license": "GPL-3.0",
     "readme_sha": "c348e52c2eaae5a3ea88bea46d8c0d027d2b45a0",
     "license_sha": "3b2213b331643f35fd31953b9e6c84d102ece84a",
     "online_url": "https://aipmandy.github.io/FreePhoto/",
     "online_candidate": "https://aipmandy.github.io/FreePhoto/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "图片压缩",
+      "图片转换",
+      "图片改尺寸",
+      "压图",
+      "去 EXIF",
+      "image compression",
+      "image resize",
+      "PNG",
+      "JPG",
+      "WebP"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeRedact",
@@ -75,14 +104,24 @@
     "url": "https://github.com/AIPMAndy/FreeRedact",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "38fdc1a406c12899df3a748520f898cd21149f86",
     "license_sha": "c19db53d1f6e7ef1394b5e89cd1c961ef6d30885",
     "online_url": "https://aipmandy.github.io/FreeRedact/",
     "online_candidate": "https://aipmandy.github.io/FreeRedact/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "截图打码",
+      "截图遮挡",
+      "敏感信息",
+      "隐私",
+      "redact screenshot",
+      "redaction",
+      "mask"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeToken",
@@ -92,14 +131,24 @@
     "url": "https://github.com/AIPMAndy/FreeToken",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "directory",
     "license": "MIT",
     "readme_sha": "4c863d3d9755ea793cdf08d4834c80be81da53b2",
     "license_sha": "2a7c37c99286ffa4a0fd09c7b823e33696496b68",
     "online_url": "https://aipmandy.github.io/FreeToken/",
     "online_candidate": "https://aipmandy.github.io/FreeToken/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "免费 API",
+      "免费 Token",
+      "API额度",
+      "LLM API",
+      "free API tiers",
+      "OpenRouter",
+      "Gemini"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeWatermark",
@@ -109,14 +158,21 @@
     "url": "https://github.com/AIPMAndy/FreeWatermark",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "http_checked",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "2f14bb1e47bc74a9eebb12bac70c29aba49f3068",
     "license_sha": "419f8689027c07b07c2771cda4dd633528dea7a9",
     "online_url": "https://aipmandy.github.io/FreeWatermark/",
     "online_candidate": "https://aipmandy.github.io/FreeWatermark/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "加水印",
+      "批量水印",
+      "LOGO",
+      "image watermark"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeAcademia",
@@ -155,19 +211,28 @@
   {
     "name": "FreeDesign",
     "category": "design",
-    "zh": "面向开发者的 UI 组件、设计系统与设计工具索引。",
-    "en": "Design resources, UI libraries and design systems for developers.",
+    "zh": "精选开发者设计灵感、UI 组件、设计系统和实用设计资源。",
+    "en": "Browse design inspiration, UI components and design systems for developers.",
     "url": "https://github.com/AIPMAndy/FreeDesign",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "no_verified_url",
+    "online_status": "http_checked",
     "kind": "directory",
     "license": "MIT",
     "readme_sha": "1de4685fbd2608e110738008bc4e27b9e2b9e7e0",
     "license_sha": "11620721c8de7fd966d42f9d2c3e523975e2d1d1",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/inspiration/",
     "online_candidate": null,
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "设计灵感",
+      "设计资源",
+      "设计系统",
+      "Figma",
+      "design inspiration",
+      "UI kit"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "FreeDocs",
@@ -257,19 +322,27 @@
   {
     "name": "MDskill-Web",
     "category": "design",
-    "zh": "Markdown 排版主题与公众号内容格式化。",
-    "en": "Markdown styling themes and WeChat article formatting.",
+    "zh": "用 Markdown 排版主题预览内容，复制到微信公众号或导出。",
+    "en": "Style Markdown with ready-made themes and copy formatted content to WeChat or export it.",
     "url": "https://github.com/AIPMAndy/MDskill-Web",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "not_confirmed",
+    "online_status": "http_checked",
     "kind": "tool",
     "license": "Apache-2.0",
     "readme_sha": "85f64ca47a66c5f5afaac814f6fe6e47d7bb8cda",
     "license_sha": "5ad66e511dd0bb572a653e547f5ec31ff96e58f4",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/MDskill-Web/",
     "online_candidate": "https://aipmandy.github.io/MDskill-Web/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "Markdown排版",
+      "公众号排版",
+      "微信编辑器",
+      "markdown editor",
+      "wechat formatter"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "3d-dev-skill",
@@ -1651,53 +1724,78 @@
   {
     "name": "how-to-get-offer",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "涵盖定位、简历、内推、面试和谈薪的社招行动指南，附 30 天执行表。",
+    "en": "A 30-day guide to targeting roles, writing a résumé, interviewing and negotiating an offer.",
     "url": "https://github.com/AIPMAndy/how-to-get-offer",
     "featured": false,
-    "description_status": "provisional",
-    "online_status": "unverified",
-    "kind": "unreviewed",
-    "license": null,
-    "readme_sha": null,
-    "license_sha": null,
-    "online_url": null,
+    "description_status": "readme_reviewed",
+    "online_status": "http_checked",
+    "kind": "guide",
+    "license": "MIT",
+    "readme_sha": "a211e40d628fe9487fdbee7ccac7555205734ca8",
+    "license_sha": "b6065f0c4eefe91377b691fe436778107d657e97",
+    "online_url": "https://aipmandy.github.io/how-to-get-offer/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "社招",
+      "简历",
+      "面试",
+      "内推",
+      "resume",
+      "job search"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "how-to-job-hop-and-raise-salary",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "10 章跳槽指南与可复制模板，覆盖选岗、面试、谈薪、比较 Offer 和离职。",
+    "en": "Job-change guide with templates for role selection, interviews, offer comparison and resignation.",
     "url": "https://github.com/AIPMAndy/how-to-job-hop-and-raise-salary",
     "featured": false,
-    "description_status": "provisional",
-    "online_status": "unverified",
-    "kind": "unreviewed",
-    "license": null,
-    "readme_sha": null,
-    "license_sha": null,
-    "online_url": null,
+    "description_status": "readme_reviewed",
+    "online_status": "http_checked",
+    "kind": "guide",
+    "license": "MIT",
+    "readme_sha": "16ca0b9c146fdc958c4fe502a4a2be7dbb17012e",
+    "license_sha": "b6065f0c4eefe91377b691fe436778107d657e97",
+    "online_url": "https://aipmandy.github.io/how-to-job-hop-and-raise-salary/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "跳槽",
+      "涨薪",
+      "谈薪",
+      "Offer",
+      "salary negotiation"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "how-to-survive-unemployment",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "中国职场失业行动手册，整理补偿、社保、求职与家庭现金流的核查入口。",
+    "en": "A China-focused unemployment handbook with sources for benefits, job search and cash flow.",
     "url": "https://github.com/AIPMAndy/how-to-survive-unemployment",
     "featured": false,
-    "description_status": "provisional",
-    "online_status": "unverified",
-    "kind": "unreviewed",
-    "license": null,
-    "readme_sha": null,
-    "license_sha": null,
-    "online_url": null,
+    "description_status": "readme_reviewed",
+    "online_status": "http_checked",
+    "kind": "guide",
+    "license": "MIT",
+    "readme_sha": "c63db9753e5f0e9baf5b208bcd7ddd3f57b62251",
+    "license_sha": "00895b08f70c7b148a377d955469d5046eb1f49f",
+    "online_url": "https://aipmandy.github.io/how-to-survive-unemployment/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "失业",
+      "裁员",
+      "劳动",
+      "social benefits",
+      "layoff"
+    ],
+    "online_checked_on": "2026-12-05"
   },
   {
     "name": "HowToBeAnAICreator",
@@ -2344,5 +2442,96 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null
+  },
+  {
+    "name": "FreeBuffett",
+    "url": "https://github.com/AIPMAndy/FreeBuffett",
+    "featured": false,
+    "online_status": "not_checked",
+    "category": "research",
+    "kind": "tool",
+    "zh": "巴菲特股东信资料索引与本地决策笔记，可从仓库离线使用。",
+    "en": "Source-linked Buffett letter index and a local decision journal.",
+    "license": "MIT",
+    "description_status": "readme_reviewed",
+    "readme_sha": "aa6fed2376d75b8af4eae2c37b75174b9f31ba2d",
+    "license_sha": "4b9f8566ee432bab6969ba71b81f5c4672ec1372",
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "股东信",
+      "巴菲特",
+      "Berkshire Hathaway",
+      "decision journal"
+    ]
+  },
+  {
+    "name": "FreeLocalAI",
+    "url": "https://github.com/AIPMAndy/FreeLocalAI",
+    "featured": false,
+    "online_status": "not_checked",
+    "category": "ai",
+    "kind": "tool",
+    "zh": "浏览本地 AI 模型，按用途和硬件预算预筛，可从仓库离线使用。",
+    "en": "Browse local AI models and shortlist them by use case and hardware budget.",
+    "license": "MIT",
+    "description_status": "readme_reviewed",
+    "readme_sha": "41f5e5231ec56e3aa076885fd650545e788f7c28",
+    "license_sha": "e2135746eabc4b01a52c5f7dc731126477f23492",
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "Ollama",
+      "本地大模型",
+      "Mac",
+      "显存",
+      "local LLM",
+      "VRAM"
+    ]
+  },
+  {
+    "name": "FreeSiteFactory",
+    "url": "https://github.com/AIPMAndy/FreeSiteFactory",
+    "featured": false,
+    "online_status": "not_checked",
+    "category": "dev",
+    "kind": "tool",
+    "zh": "静态工具网站的打包、自检和发布验收工具。",
+    "en": "Build, check and verify standalone static tool sites.",
+    "license": "MIT",
+    "description_status": "readme_reviewed",
+    "readme_sha": "6782be16e9e0dec816603a6814c98705e9eb9271",
+    "license_sha": "a3bcc6407ecb21507b9af146009d79fab1872b01",
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "站点工厂",
+      "GitHub Pages",
+      "static site",
+      "web publishing"
+    ]
+  },
+  {
+    "name": "FreeJSONL",
+    "category": "dev",
+    "kind": "tool",
+    "zh": "在浏览器校验 JSONL 与 NDJSON，定位错误行，并在转换时保留大整数精度。",
+    "en": "Validate JSONL and NDJSON by line and convert to JSON while preserving large integers.",
+    "url": "https://github.com/AIPMAndy/AIPMAndy.github.io/tree/main/jsonl-validator",
+    "source_path": "jsonl-validator",
+    "source_sha": "59ec1add782061cce7631fe94f15aa3bd2f5a2e5",
+    "featured": true,
+    "description_status": "source_reviewed",
+    "license": null,
+    "reviewed_on": "2026-12-05",
+    "online_status": "http_checked",
+    "online_checked_on": "2026-12-05",
+    "online_url": "https://aipmandy.github.io/jsonl-validator/",
+    "tags": [
+      "JSONL校验",
+      "JSONL转换",
+      "NDJSON",
+      "数据校验",
+      "validator",
+      "JSON Lines",
+      "large integers"
+    ]
   }
 ]

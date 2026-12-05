@@ -1,0 +1,103 @@
+"""Localized FreeKit labels, task guides and search vocabulary."""
+
+CATEGORIES = {
+    "all": ("全部", "All"),
+    "ai": ("AI 与智能体", "AI & agents"),
+    "design": ("设计与媒体", "Design & media"),
+    "dev": ("开发与效率", "Development"),
+    "business": ("创业与获客", "Business"),
+    "career": ("求职与成长", "Career"),
+    "research": ("科研与知识", "Research"),
+    "other": ("其他项目", "Other projects"),
+}
+
+KINDS = {
+    "all": ("所有类型", "All types"),
+    "online": ("在线入口", "Available online"),
+    "tool": ("工具", "Tool"),
+    "directory": ("资源库", "Directory"),
+    "guide": ("指南", "Guide"),
+    "skill": ("Skill", "Skill"),
+    "unreviewed": ("待复核", "Pending review"),
+}
+
+COPY = {
+    "TITLE": ("FreeKit · 星觉科技免费工具与公开项目", "FreeKit | Free online tools and public projects by AI Chief Andy"),
+    "DESCRIPTION": (
+        "FreeKit 是 AI 酋长 Andy 和星觉科技的工具库。用中英文搜索图片压缩、截图打码、JSONL 校验、AI 免费额度、设计资源和实用指南。",
+        "Find free tools for image compression, screenshot redaction and JSONL validation. Browse AI resources, developer tools and guides by AI Chief Andy.",
+    ),
+    "SKIP": ("跳到正文", "Skip to content"),
+    "NAV_LABEL": ("主导航", "Main navigation"),
+    "CATALOG": ("项目目录", "Browse projects"),
+    "GUIDE": ("使用指南", "Quick-start guide"),
+    "CONTACT": ("联系 Andy", "Contact Andy"),
+    "FAVORITES": ("收藏", "Favorites"),
+    "MAKER": ("AI 酋长 Andy · 星觉科技", "AI Chief Andy · Xingjue Technology"),
+    "HERO_TITLE": ("找到趁手的好工具。", "Find the right tool."),
+    "HERO_DESCRIPTION": (
+        "压缩图片、校验 JSONL、查找 AI 免费额度。星觉科技的在线工具、资源库和实用指南，从这里开始。",
+        "Compress an image, validate JSONL or look up free AI API tiers. Explore online tools, resource directories and practical guides.",
+    ),
+    "SEARCH_LABEL": ("搜索项目", "Search projects"),
+    "SEARCH_PLACEHOLDER": ("搜项目名或用途，如「截图打码」", "Search by name or task, e.g. image compression"),
+    "CLEAR_SEARCH": ("清空搜索", "Clear search"),
+    "COVERAGE": ("{total} 个项目 · {online} 个在线入口", "{total} projects · {online} available online"),
+    "SPOTLIGHT": ("马上使用", "Use online"),
+    "RESULTS": ("{count} 个项目", "{count} projects"),
+    "CATEGORY_LABEL": ("项目分类", "Project categories"),
+    "KIND_LABEL": ("类型", "Type"),
+    "NO_RESULTS": ("没有匹配项目", "No matching projects"),
+    "NO_RESULTS_HELP": ("试试更短的关键词，或重置筛选。", "Try a shorter search or reset the filters."),
+    "RESET": ("重置筛选", "Reset filters"),
+    "GUIDE_INTRO": ("从三项常见任务开始，说明和操作入口都在这里。", "Start with a common task and open the tool that handles it."),
+    "ONLINE_QUESTION": ("怎样找到可以直接打开的工具？", "How do I find projects I can open online?"),
+    "ONLINE_ANSWER": (
+        "在类型筛选中选择「在线入口」。目录链接经过匿名访问检查，工具的具体操作和数据处理方式请查看项目说明。",
+        "Choose Available online in the Type filter. The catalog's direct links were checked without signing in. See each project for its workflow and data handling.",
+    ),
+    "LICENSE_QUESTION": ("可以复用这些项目吗？", "Can I reuse these projects?"),
+    "LICENSE_ANSWER": (
+        "查看每个项目仓库的许可证和内容授权。待复核条目提供公开仓库入口，适用条款以原项目为准。",
+        "Check the repository for its code license and any separate terms for content. Pending entries link to the public repository for review.",
+    ),
+    "CONTACT_BODY": (
+        "AI 酋长 Andy / 星觉科技。企业 AI 获客、项目合作或个人 AI 陪跑，可从官网了解服务，也可添加微信联系。",
+        "AI Chief Andy and Xingjue Technology. For business growth, project partnerships or personal AI coaching, see the official sites or reach out on WeChat.",
+    ),
+    "WECHAT": ("微信", "WeChat"),
+    "COPY": ("复制微信号", "Copy WeChat ID"),
+    "OFFICIAL_LINKS": ("官方入口", "Official links"),
+    "PERSONAL_SITE": ("Andy 个人官网", "Andy's website"),
+    "COMPANY_SITE": ("星觉科技官网", "Xingjue Technology"),
+}
+
+SCREEN_COPY = {
+    "oneResult": ("{count} 个项目", "{count} project"),
+    "results": COPY["RESULTS"],
+    "favorite": ("收藏", "Favorite"),
+    "unfavorite": ("取消收藏", "Remove favorite"),
+    "copied": ("已复制微信号 AIPMAndy。", "Copied WeChat ID AIPMAndy."),
+    "copyHelp": ("请手动复制微信号 AIPMAndy。", "Copy the WeChat ID AIPMAndy manually."),
+}
+
+QUICK_LINKS = (
+    ("FreePhoto", "P", ("压缩图片、变更格式", "Compress and convert images")),
+    ("FreeJSONL", "J", ("校验 JSONL 和 NDJSON", "Validate JSONL and NDJSON")),
+    ("FreeToken", "AI", ("查看 AI API 免费额度", "Find free AI API tiers")),
+)
+
+RECIPES = (
+    ("FreePhoto",
+        ("压缩或转换图片", "Compress or convert an image"),
+        ("选择图片，按用途调整尺寸或输出格式，再下载结果。处理在工具所在浏览器中完成。",
+         "Select an image, set the size or output format, then download the result. Processing takes place in your browser.")),
+    ("FreeRedact",
+        ("分享前遮挡截图信息", "Redact a screenshot before sharing"),
+        ("打开截图，用实心方块盖住需要保护的信息，再导出遮挡后的图片。",
+         "Open the screenshot, cover sensitive details with solid blocks and export a redacted copy.")),
+    ("FreeJSONL",
+        ("检查 JSONL 文件", "Check a JSONL file"),
+        ("粘贴或选择 JSONL 文件，运行校验并按行号改错。需要 JSON 数组时，可转换并直接下载。",
+         "Paste or select a JSONL file, validate it, then fix errors by line number. Convert and download a JSON array when needed.")),
+)

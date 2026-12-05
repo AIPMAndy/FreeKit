@@ -1,22 +1,45 @@
 {
-  "date": "2026-12-04",
-  "source_query": "user:AIPMAndy is:public fork:false archived:false",
+  "date": "2026-12-05",
+  "date_timezone": "UTC",
+  "source_query": "GitHub public owner listing, excluding forks, archived repos, profile, Pages host and FreeKit itself",
   "pages": [
     100,
-    40
+    48
   ],
-  "total_candidates": 140,
+  "total_public": 148,
+  "eligible_independent_repositories": 141,
+  "previous_catalog_size": 138,
   "excluded": {
     "AIPMAndy": "profile repository",
-    "AIPMAndy.github.io": "hosting source, not separate tool"
+    "AIPMAndy.github.io": "hosting source rather than an independent tool",
+    "FreeKit": "this catalog",
+    "awesome-chatgpt-zh": "fork",
+    "Awesome-MCP-ZH": "fork",
+    "chinese-independent-developer": "fork",
+    "how-to-become-executive": "archived repository"
   },
-  "reviewed": 16,
-  "website_page_retrieved": 7,
+  "new_independent_repositories": [
+    "FreeBuffett",
+    "FreeLocalAI",
+    "FreeSiteFactory"
+  ],
+  "separately_hosted_tools": [
+    {
+      "name": "FreeJSONL",
+      "source": "AIPMAndy/AIPMAndy.github.io/tree/main/jsonl-validator",
+      "evidence": "Existing project HTML and public tool URL"
+    }
+  ],
+  "catalog_size": 142,
+  "reviewed": 23,
+  "unreviewed": 119,
+  "website_page_retrieved": 13,
   "limitations": [
-    "Web retrieval can be cached; it is not a fresh HTTP status or functional test.",
-    "FreeCover homepage retrieved; editor URL not confirmed.",
-    "MDskill-Web README contains conflicting license claims; actual LICENSE is Apache-2.0.",
-    "Public visibility alone is not an open-source license; unreviewed projects are public repository links only.",
-    "FreePhoto credits upstream MAZANOKE; the GitHub repo is not marked as a fork, but upstream attribution and GPL-3.0 apply."
+    "Repository ownership and eligibility were confirmed against the full anonymous GitHub owner listing.",
+    "Direct links returned HTTP 200 and a matching page title without a login. Page access does not establish every feature works.",
+    "The FreeCover direct link points to the publicly retrievable editor. FreeCover export was not tested in this audit.",
+    "FreeJSONL is hosted in the existing Pages source repository. The catalog makes no independent license claim for its hosted source.",
+    "Public visibility alone does not establish an open-source license. Pending projects link to their public repositories.",
+    "MDskill-Web's LICENSE is Apache-2.0. FreePhoto credits upstream MAZANOKE and uses GPL-3.0. Third-party material has its own terms."
   ]
 }
