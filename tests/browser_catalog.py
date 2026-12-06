@@ -50,6 +50,8 @@ with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
     for width in (360, 390, 1280):
         ctx = browser.new_context(viewport={"width": width, "height": 820}, reduced_motion="reduce")
+        if live:
+            ctx.route('**/*', lambda route: route.continue_())  # disable HTTP cache
         page = ctx.new_page()
         errors = []
         page.on("pageerror", lambda err: errors.append(str(err)))
@@ -93,6 +95,8 @@ with sync_playwright() as p:
             ctx.add_init_script("Object.defineProperty(Storage.prototype,'setItem',{value(){throw new Error('blocked')}})")
         else:
             ctx.add_init_script("localStorage.setItem('freekit.favorites',JSON.stringify('invalid record'))")
+        if live:
+            ctx.route('**/*', lambda route: route.continue_())  # disable HTTP cache
         page = ctx.new_page()
         navigate(page)
         star = page.locator("[data-fav=FreeCover]")
