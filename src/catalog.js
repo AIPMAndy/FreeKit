@@ -19,30 +19,43 @@
     star: el.querySelector('.star'),
   }));
 
-  const savedFavorites = readStorage('freekit.favorites', []);
-  const favorites = new Set(Array.isArray(savedFavorites)
-    ? savedFavorites.filter((name) => typeof name === 'string').map(normalize)
-    : []);
+  const projectNames = new Set(projects.map((project) => project.name));
+  const storageStatus = $('#storage-status');
+  let favoritesWritable = true;
+  let languageWritable = true;
+  const favorites = new Set(readFavorites().map(normalize));
   let category = 'all';
   let favoritesOnly = false;
   let lastQuery;
 
-  function readStorage(key, fallback) {
+  function readFavorites() {
     try {
-      return JSON.parse(localStorage.getItem(key)) ?? fallback;
+      const saved = JSON.parse(localStorage.getItem('freekit.favorites') ?? '[]');
+      if (Array.isArray(saved) && saved.every((name) => typeof name === 'string')) return saved;
     } catch {
-      return fallback;
+      // Preserve damaged or inaccessible data in the browser.
     }
+    favoritesWritable = false;
+    return [];
+  }
+
+  function showStorageStatus() {
+    const unavailable = !favoritesWritable || !languageWritable;
+    storageStatus.hidden = !unavailable;
+    storageStatus.textContent = unavailable ? labels.storageStatus : '';
   }
 
   function saveFavorites() {
-    try {
-      localStorage.setItem('freekit.favorites',
-        JSON.stringify(projects.filter((project) => favorites.has(project.name))
-          .map((project) => project.el.dataset.name)));
-    } catch {
-      // A blocked store still allows favorites for the current page.
+    if (favoritesWritable) {
+      try {
+        localStorage.setItem('freekit.favorites',
+          JSON.stringify(projects.filter((project) => favorites.has(project.name))
+            .map((project) => project.el.dataset.name)));
+      } catch {
+        favoritesWritable = false;
+      }
     }
+    showStorageStatus();
   }
 
   function paintFavorite(project) {
@@ -106,6 +119,15 @@
     const nextKind = state.get('kind');
     if ([...kind.options].some((option) => option.value === nextKind)) kind.value = nextKind;
     favoritesOnly = state.get('favorites') === '1';
+    if (state.get('sessionFavorites') === '1') {
+      favoritesWritable = false;
+      favorites.clear();
+      for (const name of state.getAll('saved')) {
+        const key = normalize(name);
+        if (projectNames.has(key)) favorites.add(key);
+      }
+    }
+    if (state.get('sessionLanguage') === '1') languageWritable = false;
     try {
       history.replaceState(history.state, '', location.pathname + location.search);
     } catch {
@@ -124,20 +146,27 @@
       location.replace(language.href);
     }
   } catch {
-    // Language links still work when storage is disabled.
+    languageWritable = false;
   }
 
   language.addEventListener('click', () => {
     try {
       localStorage.setItem('freekit.lang', language.hreflang === 'en' ? 'en' : 'zh');
     } catch {
-      // The language is always available through its static URL.
+      languageWritable = false;
     }
     const state = new URLSearchParams();
     if (search.value) state.set('q', search.value);
     if (category !== 'all') state.set('category', category);
     if (kind.value !== 'all') state.set('kind', kind.value);
     if (favoritesOnly) state.set('favorites', '1');
+    if (!favoritesWritable) {
+      state.set('sessionFavorites', '1');
+      for (const name of favorites) {
+        if (projectNames.has(name)) state.append('saved', name);
+      }
+    }
+    if (!languageWritable) state.set('sessionLanguage', '1');
     language.hash = state.size ? 'filter?' + state.toString() : '';
   });
 
@@ -234,5 +263,6 @@
     if (event.persisted) render();
   });
   render();
+  showStorageStatus();
   document.documentElement.classList.add('enhanced');
 })();

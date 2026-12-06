@@ -1,0 +1,4961 @@
+{
+  "checked_at_utc": "2026-12-06T14:19:20Z",
+  "scope_base": "ceb6c9ec8ffb2c9c6403f25809bed395cceecf0d",
+  "upstream_catalog_behavior": "ab54ffad9c2c9cf83290c5437321953bfbafb2b6",
+  "catalog_size": 142,
+  "owner_public_repositories_observed": 151,
+  "public_sources_reviewed": 142,
+  "anonymous_url_checks": 160,
+  "chromium_confirmations": 12,
+  "counts": {
+    "verified": 83,
+    "source_only": 56,
+    "restricted": 0,
+    "pending": 3
+  },
+  "verified_entry_types": {
+    "tool": 21,
+    "guide": 50,
+    "site": 12
+  },
+  "previous_verified": 13,
+  "newly_recovered": 70,
+  "changed_existing": [],
+  "sources": {
+    "owner_repo_inventory": "https://api.github.com/users/AIPMAndy/repos?type=owner&per_page=100",
+    "pages_source_tree": "https://github.com/AIPMAndy/AIPMAndy.github.io/tree/a992bbe9618fc14b9be726c17dccf6c96727010c",
+    "sitemaps": [
+      "https://aipmandy.github.io/sitemap.xml",
+      "https://aipmandy.github.io/sitemap-index.xml"
+    ],
+    "github_pages": {
+      "enabled_in_scope": 77,
+      "deployment_api_checks": 9
+    },
+    "sites": "Available public FreeDesign and student-guide Sites mirrors were checked."
+  },
+  "entries": {
+    "FreeCover": {
+      "repository": "https://github.com/AIPMAndy/FreeCover",
+      "repo_homepage": "https://aipmandy.github.io/FreeCover/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeCover/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "17d0ffbcf5f4ecd6c1e5b6574cedb80f1dfaddf46bcdb58b0dc98a466242a91d"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeCover/editor.html",
+          "from": [
+            "Previous candidate",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeCover 在线封面编辑器 · 免费制作小红书 / 公众号 / X 封面"
+        },
+        {
+          "url": "https://aipmandy.github.io/FreeCover/",
+          "from": [
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeCover — 免费在线封面制作工具 | 小红书封面、公众号封面、X 封面一键出图"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeCover/editor.html",
+        "http": 200,
+        "title": "FreeCover 在线封面编辑器 · 免费制作小红书 / 公众号 / X 封面",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 让每一个好想法， 都有好封面。、01 发布平台。",
+        "from": [
+          "Previous candidate",
+          "README project page"
+        ]
+      }
+    },
+    "FreeFound": {
+      "repository": "https://github.com/AIPMAndy/FreeFound",
+      "repo_homepage": "https://aipmandy.github.io/FreeFound/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeFound/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "87cd83d6a1a36b01b21897027b51943ca7da97c8b08aa58d2edf5c27011e051d"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeFound/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeFound — 先做产品，再谈融资"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeFound/",
+        "http": 200,
+        "title": "FreeFound — 先做产品，再谈融资",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 先做产品。 再谈融资。、从想法到第一个真实用户。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeGIF": {
+      "repository": "https://github.com/AIPMAndy/FreeGIF",
+      "repo_homepage": "https://aipmandy.github.io/FreeGIF/",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeGIF/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "9c3181aaf9f3cf4cb08e0480b481094d9bb45761354207227c9b03a4731117fe"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeGIF/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "Pages host source tree",
+            "GitHub Pages URL check",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeGIF · 免费开源动图工厂"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeGIF/",
+        "http": 200,
+        "title": "FreeGIF · 免费开源动图工厂",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 让每一张图 动 起来 ✳、动图工作台 .。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "Pages host source tree",
+          "GitHub Pages URL check",
+          "README project page"
+        ]
+      }
+    },
+    "FreePhoto": {
+      "repository": "https://github.com/AIPMAndy/FreePhoto",
+      "repo_homepage": "https://aipmandy.github.io/FreePhoto/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreePhoto/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "ba9e0b4855cd142d75ab36dbe477441dbd36f10370a1c6ad633a3344123b6f73"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreePhoto/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreePhoto｜免费在线图片压缩、格式转换、调整尺寸 · 本地处理不上传"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreePhoto/",
+        "http": 200,
+        "title": "FreePhoto｜免费在线图片压缩、格式转换、调整尺寸 · 本地处理不上传",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 FreePhoto .、每一张照片， 轻一点，自由一点。。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeRedact": {
+      "repository": "https://github.com/AIPMAndy/FreeRedact",
+      "repo_homepage": "https://aipmandy.github.io/FreeRedact/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeRedact/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "98c4a59b3b63ac3753d08c197f728fcca85d8dbd1b4cac411f0fed071efceb6f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeRedact/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeRedact｜免费在线截图打码工具 · 截图隐私遮挡，本地处理不上传"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeRedact/",
+        "http": 200,
+        "title": "FreeRedact｜免费在线截图打码工具 · 截图隐私遮挡，本地处理不上传",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 截图可以分享。 隐私，留给自己。、开始保护你的截图。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeToken": {
+      "repository": "https://github.com/AIPMAndy/FreeToken",
+      "repo_homepage": "https://aipmandy.github.io/FreeToken/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeToken/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "b6ddcc93223587e3ea20f126d102cf3030e578b516222a27555b1ccc2f470e24"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeToken/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeToken｜免费 AI API 与视频生成额度大全"
+        },
+        {
+          "url": "https://aipmandy.github.io/FreeToken/guides/november-2026-free-offers.html",
+          "from": [
+            "README project page"
+          ],
+          "http": 200,
+          "title": "2026年11月免费 Token 羊毛：七牛云每日1亿 / 微信小程序10亿｜FreeToken"
+        },
+        {
+          "url": "https://aipmandy.github.io/FreeToken/ecosystem.html",
+          "from": [
+            "README project page"
+          ],
+          "http": 200,
+          "title": "免费 API 开源项目、云服务与数据接口导航｜FreeToken"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeToken/",
+        "http": 200,
+        "title": "FreeToken｜免费 AI API 与视频生成额度大全",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 找免费 AI API， 先看事实。、新专题｜AI 免费额度与会员福利。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeWatermark": {
+      "repository": "https://github.com/AIPMAndy/FreeWatermark",
+      "repo_homepage": "https://aipmandy.github.io/FreeWatermark/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeWatermark/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "dff839318fafc6b4c8bc2ef857743f6e73989bd6d5df37be3524f00633e22d92"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeWatermark/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeWatermark｜免费在线图片加水印 · 手机可用 · 本地处理"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeWatermark/",
+        "http": 200,
+        "title": "FreeWatermark｜免费在线图片加水印 · 手机可用 · 本地处理",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 好内容， 留个名。、先选图片。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeAcademia": {
+      "repository": "https://github.com/AIPMAndy/FreeAcademia",
+      "repo_homepage": "https://aipmandy.github.io/FreeAcademia/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeAcademia/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7d42d5efdd72affe6bdfd5b89434da032f74467570e9d70acb41487b59115700"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeAcademia/",
+          "from": [
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeAcademia · Free 学术 | AI 科研资源与资助指南"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeAcademia/",
+        "http": 200,
+        "title": "FreeAcademia · Free 学术 | AI 科研资源与资助指南",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 科研，不再只是 少数人的特权。、10,000 名科研人员的 Antigravity 免费计划。",
+        "from": [
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeAPI": {
+      "repository": "https://github.com/AIPMAndy/FreeAPI",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeAPI/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "a34f10d373eb78ca1ce61a4ebe11259a1b30c299bea56d630783987c4baf416b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeAPI/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeDesign": {
+      "repository": "https://github.com/AIPMAndy/FreeDesign",
+      "repo_homepage": "https://github.com/AIPMAndy/FreeDesign",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeDesign/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "9202945db10c3720cc25862431cfbc55acf0eb053c0b32f4feb769a98affd480"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/inspiration/",
+          "from": [
+            "Previous candidate",
+            "Pages host source tree"
+          ],
+          "http": 200,
+          "title": "灵感库 · FreeDesign | AI酋长Andy"
+        },
+        {
+          "url": "https://freedesign-andy.andyaipm.chatgpt.site/",
+          "from": [
+            "Existing public ChatGPT Site"
+          ],
+          "http": 200,
+          "title": "灵感库 · FreeDesign | AI 酋长 Andy"
+        },
+        {
+          "url": "https://aipmandy.github.io/FreeDesign/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/FreeDesign/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [],
+        "status_list_http": 200,
+        "state": [
+          "failure",
+          "in_progress"
+        ],
+        "deployment_sha": "2e4dac10cfe7ffb802261056fce5c3e4e1cf1021"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/inspiration/",
+        "http": 200,
+        "title": "灵感库 · FreeDesign | AI酋长Andy",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 Inspiration. 让 AI 做出更好的设计。、设计资源目录。",
+        "from": [
+          "Previous candidate",
+          "Pages host source tree"
+        ]
+      }
+    },
+    "FreeDocs": {
+      "repository": "https://github.com/AIPMAndy/FreeDocs",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeDocs/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0aaeaba66ad76429b0583275284a2d24dddc8a6029352648e7ccc301442994d2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeDocs/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeESP32": {
+      "repository": "https://github.com/AIPMAndy/FreeESP32",
+      "repo_homepage": "https://aipmandy.github.io/FreeESP32/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeESP32/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "cb83593b764a42669ce4760995a06440cfe5003a24163c0ab1e54e2f29b590c9"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeESP32/",
+          "from": [
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeESP32 — 从零开始做 AI 硬件 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeESP32/",
+        "http": 200,
+        "title": "FreeESP32 — 从零开始做 AI 硬件 | AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 从零开始。 让 AI 走进物理世界。、先选一个想做的。 再学需要的技术。。",
+        "from": [
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeNAS": {
+      "repository": "https://github.com/AIPMAndy/FreeNAS",
+      "repo_homepage": "https://aipmandy.github.io/FreeNAS/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeNAS/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "2aad646622213c365225d4d814d674136e9aa5d21767c59a73ded2b6fef14ee5"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeNAS/",
+          "from": [
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeNAS · AI 时代的 NAS 私有数据中心实战手册"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeNAS/",
+        "http": 200,
+        "title": "FreeNAS · AI 时代的 NAS 私有数据中心实战手册",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 NAS，不只是硬盘。、FreeNAS · AI 时代的 NAS 私有数据中心实战手册。",
+        "from": [
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreePassword": {
+      "repository": "https://github.com/AIPMAndy/FreePassword",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreePassword/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "c2b8106115fb63df19c2bd17caeaffffd69ba6755e1cde1c814232a2a24ac694"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreePassword/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "LivePPT": {
+      "repository": "https://github.com/AIPMAndy/LivePPT",
+      "repo_homepage": "https://aipmandy.github.io/LivePPT/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/LivePPT/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "9f02fc87b972f394cb2832438a8c8a30d5c6dcfd33518b6af5c013dfdd187308"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/LivePPT/",
+          "from": [
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "LivePPT — Markdown 转交互式 HTML 演示页"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/LivePPT/",
+        "http": 200,
+        "title": "LivePPT — Markdown 转交互式 HTML 演示页",
+        "type": "site",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 显示演示、快速开始及 Markdown 工作流说明。实际转换流程在本地运行。",
+        "from": [
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "MDskill-Web": {
+      "repository": "https://github.com/AIPMAndy/MDskill-Web",
+      "repo_homepage": "https://aipmandy.github.io/MDskill-Web/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/MDskill-Web/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "1d1b2601c72097f4120c21d10871af8d941ea40240dceed64244014d34bc5f6b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/MDskill-Web/",
+          "from": [
+            "Previous candidate",
+            "Previous audit candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "MDskill-Web｜免费 Markdown 排版与微信公众号编辑器"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/MDskill-Web/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/MDskill-Web/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "7609112be4cc1277dfd3b0c4354515e5a5a9330b"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/MDskill-Web/",
+        "http": 200,
+        "title": "MDskill-Web｜免费 Markdown 排版与微信公众号编辑器",
+        "type": "tool",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开 Markdown 编辑区、主题列表和实时预览，编辑入口可见。",
+        "from": [
+          "Previous candidate",
+          "Previous audit candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "3d-dev-skill": {
+      "repository": "https://github.com/AIPMAndy/3d-dev-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/3d-dev-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "46edaeb580009f561a14f190d6a802a2c5b6e178296c0c5b5697f04c68052bc2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/3d-dev-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "AI-Awareness-Club": {
+      "repository": "https://github.com/AIPMAndy/AI-Awareness-Club",
+      "repo_homepage": "https://aipmandy.github.io/AI-Awareness-Club/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/AI-Awareness-Club/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "df16f1af1d797bea2a88d63b259e0ea3e363482ba54815825ea0ad09df533e33"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/AI-Awareness-Club/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "AI醒觉社（AI Awareness Club）｜让 AI 成为利人利己的力量"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/AI-Awareness-Club/",
+        "http": 200,
+        "title": "AI醒觉社（AI Awareness Club）｜让 AI 成为利人利己的力量",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 AI 醒觉社 。、三层成长体系。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "ai-china-content-commerce-handbook": {
+      "repository": "https://github.com/AIPMAndy/ai-china-content-commerce-handbook",
+      "repo_homepage": "https://aipmandy.github.io/ai-china-content-commerce-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ai-china-content-commerce-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "140bf711b616ff57e40bc74f31f08990fcbb10fc82ef51bba668dcb469a507ad"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ai-china-content-commerce-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "AI 做中国内容电商｜免费保姆级开源实战教程"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/ai-china-content-commerce-handbook/",
+        "http": 200,
+        "title": "AI 做中国内容电商｜免费保姆级开源实战教程",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 用 AI 做中国内容电商。 从第 1 条内容，到第 1 笔真正的生意。、先选一条适合你的赚钱路径。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "ai-cross-border-ecommerce-playbook": {
+      "repository": "https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook",
+      "repo_homepage": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "275b7181ca2087f27d40aef51417f680d73d300a43f3fa7980b9f63e72a53957"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "AI 跨境电商赚钱实战手册 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/",
+        "http": 200,
+        "title": "AI 跨境电商赚钱实战手册 · AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 人人都能用 AI 做 跨境电商。、先选路径，不要先开店。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "ai-era-survival-guide": {
+      "repository": "https://github.com/AIPMAndy/ai-era-survival-guide",
+      "repo_homepage": "https://aipmandy.github.io/ai-era-survival-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "53d91d7514f77f0a5f806ea08f71df611d48bfcbf19d46772772178753e24e6f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ai-era-survival-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "AI时代不被淘汰保姆级攻略｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/ai-era-survival-guide/",
+        "http": 200,
+        "title": "AI时代不被淘汰保姆级攻略｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 AI时代不被淘汰 保姆级攻略、我的核心建议。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "ai-invest-agent": {
+      "repository": "https://github.com/AIPMAndy/ai-invest-agent",
+      "repo_homepage": "https://github.com/AIPMAndy/ai-invest-agent",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ai-invest-agent/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "4e2d92c440b6081e85ebb788ba2cffd23d00179b08f7e0cbe0a3a6be3d4ff002"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ai-invest-agent/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "ai-knowledge-paid-acquisition-handbook": {
+      "repository": "https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook",
+      "repo_homepage": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f334e31412cef4c909177fda86e6e15b54b4f71b6d350a333e43d2e79ff57de3"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/",
+        "http": 200,
+        "title": "知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 知识付费行业 AI 获客 保姆级攻略。、先选一条知识生意路线。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "aitoken": {
+      "repository": "https://github.com/AIPMAndy/aitoken",
+      "repo_homepage": "https://aipmandy.github.io/aitoken/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/aitoken/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f1bd06284e8673f652bac512d80c16c0d78f06c8110a913f62f4eeb7b76f83d7"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/aitoken/",
+          "from": [
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "AI 会员选购指南（2026 年 12 月）｜aitoken"
+        },
+        {
+          "url": "https://kb.metaver.vip/aitoken",
+          "from": [
+            "README link with project name"
+          ],
+          "http": null,
+          "note": "README 中引用的原始知识库，匿名访问超时。"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/aitoken/",
+        "http": 200,
+        "title": "AI 会员选购指南（2026 年 12 月）｜aitoken",
+        "type": "guide",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 显示按使用场景划分的 AI 会员选购指南。",
+        "from": [
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "Andy-Content-Checker": {
+      "repository": "https://github.com/AIPMAndy/Andy-Content-Checker",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Andy-Content-Checker/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "1ab68acc5bf7717f60133b3320deb3f0ac7242f7190bd2b73ff21bda44e43e5c"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Content-Checker/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "andy-follows": {
+      "repository": "https://github.com/AIPMAndy/andy-follows",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-follows/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "088a3fce8070de870c85bbef17c902bc0a7635be1ccafa2c17647ff5885e304f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andy-follows/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "andy-invest-skill": {
+      "repository": "https://github.com/AIPMAndy/andy-invest-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-invest-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "e77986ea73f2346fac844549180b5c99940952ba3f2b675d74d2b98f96125bae"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andy-invest-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "andy-ip-skill": {
+      "repository": "https://github.com/AIPMAndy/andy-ip-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-ip-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "9b9541f136506f89d261db118886c7d5646f1af8ef48ccef763a9a411c7126cb"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andy-ip-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "andy-liquid": {
+      "repository": "https://github.com/AIPMAndy/andy-liquid",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-liquid/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "76cfeea8b005af7c9e35cb5aec50d78e08e5456665a0e3f3e17e05acca56ef21"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Video-Skill/skills/andy-liquid.html",
+          "from": [
+            "Dedicated project page linked by Andy-Video-Skill"
+          ],
+          "http": 200,
+          "title": "andy-liquid · Andy-Video-Skill"
+        },
+        {
+          "url": "https://aipmandy.github.io/andy-liquid/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": null,
+          "note": "匿名请求超时。"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/Andy-Video-Skill/skills/andy-liquid.html",
+        "http": 200,
+        "title": "andy-liquid · Andy-Video-Skill",
+        "type": "guide",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 显示同作者套餐内的同名技能概览和安装说明。浏览器入口用于阅读。",
+        "from": [
+          "Dedicated project page linked by Andy-Video-Skill"
+        ]
+      }
+    },
+    "andy-manim-video": {
+      "repository": "https://github.com/AIPMAndy/andy-manim-video",
+      "repo_homepage": "https://github.com/AIPMAndy/andy-manim-video",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-manim-video/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "48c403aa1d58316e1b1e54422b38c5560ab7840b02bc1101c68747335489a618"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Video-Skill/skills/andy-manim-video.html",
+          "from": [
+            "Dedicated project page linked by Andy-Video-Skill"
+          ],
+          "http": 200,
+          "title": "andy-manim-video · Andy-Video-Skill"
+        },
+        {
+          "url": "https://aipmandy.github.io/andy-manim-video/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": null,
+          "note": "匿名请求超时。"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/Andy-Video-Skill/skills/andy-manim-video.html",
+        "http": 200,
+        "title": "andy-manim-video · Andy-Video-Skill",
+        "type": "guide",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 显示同作者套餐内的同名 Manim 技能概览和安装说明。浏览器入口用于阅读。",
+        "from": [
+          "Dedicated project page linked by Andy-Video-Skill"
+        ]
+      }
+    },
+    "andy-mao-strategy": {
+      "repository": "https://github.com/AIPMAndy/andy-mao-strategy",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-mao-strategy/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "b0f6bc9e3134c8ad2a2e8a643349e9cc843a67b45fbcb21b1d49074d1a7567e1"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andy-mao-strategy/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 503
+        }
+      ],
+      "status": "pending",
+      "note": "公开仓库与 README 可读，未定位可核实的独立页面。常规 Pages 请求异常，入口待核。"
+    },
+    "Andy-Photo-Skill": {
+      "repository": "https://github.com/AIPMAndy/Andy-Photo-Skill",
+      "repo_homepage": "https://github.com/AIPMAndy/Andy-Photo-Skill",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Andy-Photo-Skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "8bd9830c11ba7d2b806766e8b5acc8338583f5d5429d107b9d3ebb5d7ef5793f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Photo-Skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 503
+        }
+      ],
+      "status": "pending",
+      "note": "公开仓库与 README 可读，未定位可核实的独立页面。常规 Pages 请求异常，入口待核。"
+    },
+    "andy-product-skill": {
+      "repository": "https://github.com/AIPMAndy/andy-product-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andy-product-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f4de77f30b0174d5eefdc001955fe9801d2aebfc2dfdd25691d5ded4e91d9ff6"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andy-product-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 503
+        }
+      ],
+      "status": "pending",
+      "note": "公开仓库与 README 可读，未定位可核实的独立页面。常规 Pages 请求异常，入口待核。"
+    },
+    "Andy-Relay": {
+      "repository": "https://github.com/AIPMAndy/Andy-Relay",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Andy-Relay/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "ef99e24bd7377ebe52f676bef98c68aaa5fdde01fb10213752768bdbb2c5411f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Relay/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "Andy-Video-Skill": {
+      "repository": "https://github.com/AIPMAndy/Andy-Video-Skill",
+      "repo_homepage": "https://aipmandy.github.io/Andy-Video-Skill/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Andy-Video-Skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "ccb92c1a137edf9ad035ecc0559b18353676d445caf5a9033990032ae5a82b6a"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Video-Skill/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Andy-Video-Skill | Open-Source Video Workflows"
+        },
+        {
+          "url": "https://AIPMAndy.github.io/Andy-Video-Skill/",
+          "from": [
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Andy-Video-Skill | Open-Source Video Workflows"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/Andy-Video-Skill/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/Andy-Video-Skill/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "23081bc9cba4f5b6a51411fe0f78daa6f45e8205"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/Andy-Video-Skill/",
+        "http": 200,
+        "title": "Andy-Video-Skill | Open-Source Video Workflows",
+        "type": "site",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开同名视频技能目录及独立技能页面。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "Andy-Writing-Skill": {
+      "repository": "https://github.com/AIPMAndy/Andy-Writing-Skill",
+      "repo_homepage": "https://github.com/AIPMAndy/Andy-Writing-Skill",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Andy-Writing-Skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d9378e3d7e73488b1687e5750b883cb65b6ca855680adade688d060b85542d18"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Andy-Writing-Skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "AndyImage": {
+      "repository": "https://github.com/AIPMAndy/AndyImage",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/AndyImage/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "6096c2fea5fe5dd23d9119c54eb36d052848824c1a0d8bd338b35f527e80d105"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/AndyImage/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "AndyIPTest": {
+      "repository": "https://github.com/AIPMAndy/AndyIPTest",
+      "repo_homepage": "https://aipmandy.github.io/AndyIPTest/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/AndyIPTest/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "694d4fc5e2ef05d6554f8eddac19759d37294d43df911954c5bb3537dea13036"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/AndyIPTest/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "AndyIPTest — IP 检测、DNS 泄漏、网络环境工具导航"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/AndyIPTest/",
+        "http": 200,
+        "title": "AndyIPTest — IP 检测、DNS 泄漏、网络环境工具导航",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把网络 看清楚。、你的公网 IP，现在是什么？。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "andyline": {
+      "repository": "https://github.com/AIPMAndy/andyline",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andyline/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0da8ed5d5058d2c6de99433ab34767357be72da578c00e200bbb79c9faca9956"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andyline/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "AndySoul": {
+      "repository": "https://github.com/AIPMAndy/AndySoul",
+      "repo_homepage": "https://github.com/AIPMAndy/AndySoul",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/AndySoul/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "3bfab4d3a5b871d2d8f9731f91ffe90478c3c6d272247bda2883c57fb88acae8"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/AndySoul/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "andytici": {
+      "repository": "https://github.com/AIPMAndy/andytici",
+      "repo_homepage": "https://github.com/AIPMAndy/andytici/releases/latest",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/andytici/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d707898d92656d06d82eeddb410aaf1f5132558972ec9b745fe146114a424ce8"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/andytici/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "AndyYoung": {
+      "repository": "https://github.com/AIPMAndy/AndyYoung",
+      "repo_homepage": "https://aipmandy.github.io/AndyYoung/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/AndyYoung/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "dd72419dfc617a2459cfbcd07484cbdddbd5c51e68707c042468fbbbd762bed2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/AndyYoung/",
+          "from": [
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)"
+          ],
+          "http": 200,
+          "title": "Andy 年轻秘法 · AndyYoung"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/AndyYoung/",
+        "http": 200,
+        "title": "Andy 年轻秘法 · AndyYoung",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 年轻，不靠秘方。 靠长期行动。、今天只做这三件事。",
+        "from": [
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)"
+        ]
+      }
+    },
+    "anthropic-claude-code-agent-handbook": {
+      "repository": "https://github.com/AIPMAndy/anthropic-claude-code-agent-handbook",
+      "repo_homepage": "https://aipmandy.github.io/anthropic-claude-code-agent-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/anthropic-claude-code-agent-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "2ff58f343393207d01618e89e081108daf62977be8dbfcd18f1789059a1515a4"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/anthropic-claude-code-agent-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Claude Code 中文教程：Agent 实践图鉴｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/anthropic-claude-code-agent-handbook/",
+        "http": 200,
+        "title": "Claude Code 中文教程：Agent 实践图鉴｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 Claude Code 中文教程 让 Agent 真正开始做事。、一家公司， 十种工作方式。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "antigravity-guide": {
+      "repository": "https://github.com/AIPMAndy/antigravity-guide",
+      "repo_homepage": "https://aipmandy.github.io/antigravity-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/antigravity-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "27198908b702a733d37c601b4132917e04c83a9e4079e04b46d2471ce0809783"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/antigravity-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Antigravity 保姆级实战教程｜AI 酋长 Andy"
+        },
+        {
+          "url": "https://aipmandy.github.io/antigravity/",
+          "from": [
+            "Owner sitemap",
+            "Owner sitemap index",
+            "Pages host source tree"
+          ],
+          "http": 200,
+          "title": "Antigravity 保姆级实战攻略｜安装、AI 编程、GitHub Pages 上线 · AI 酋长 Andy"
+        },
+        {
+          "url": "https://antigravity.google/docs/getting-started",
+          "from": [
+            "README link with project name"
+          ],
+          "http": null,
+          "note": "Google 产品资料，与 Andy 的攻略是不同项目。"
+        },
+        {
+          "url": "https://antigravity.google/download",
+          "from": [
+            "README link with project name"
+          ],
+          "http": null,
+          "note": "Google 产品资料，与 Andy 的攻略是不同项目。"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/antigravity-guide/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/antigravity-guide/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "2447545eed0e8b43a6e5874a50cc1c6abb9a0f53"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/antigravity-guide/",
+        "http": 200,
+        "title": "Antigravity 保姆级实战教程｜AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把想法交给 Agent。 把结果握在自己手里。、7 天，从零走到上线。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "awesome-openclaw-skills-CN": {
+      "repository": "https://github.com/AIPMAndy/awesome-openclaw-skills-CN",
+      "repo_homepage": "https://github.com/AIPMAndy/awesome-openclaw-skills-CN/blob/main/CHINESE-MODELS.md",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/awesome-openclaw-skills-CN/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "864d105121b4432763472f858516ee12e3ba525058cafa4ae09b6174405f9a03"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/awesome-openclaw-skills-CN/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "awesome-openclaw-use-cases-cn": {
+      "repository": "https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "78d9bb12fc269ad5de7c8f582094b77390089937599f4c7b2bf8d7cd7ec4444d"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/awesome-openclaw-use-cases-cn/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "BPClaw": {
+      "repository": "https://github.com/AIPMAndy/BPClaw",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/BPClaw/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "ec43e934efa9986cb50f7958baad1fb78b433e290263025c476b9149e56ac17f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/BPClaw/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "CEOskill": {
+      "repository": "https://github.com/AIPMAndy/CEOskill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/CEOskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d8d6e8792611f915ec665d4fa2e106a15e093e07cca5b44dd9e0c888cd8aad53"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/CEOskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "changying-index-fund-skill": {
+      "repository": "https://github.com/AIPMAndy/changying-index-fund-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/changying-index-fund-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "be39f3b29653050d9a43e1e828c25c07252ad77d73d0239120cf429c27721e90"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/changying-index-fund-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "chatgpt-income-handbook": {
+      "repository": "https://github.com/AIPMAndy/chatgpt-income-handbook",
+      "repo_homepage": "https://aipmandy.github.io/chatgpt-income-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/chatgpt-income-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d3c2b8ebfc8854400e7ac40aa3b7de7753e053b6d2ec31e88792c49245e477cd"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/chatgpt-income-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "ChatGPT 商业实践手册｜从第一份服务到完整交付 · AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/chatgpt-income-handbook/",
+        "http": 200,
+        "title": "ChatGPT 商业实践手册｜从第一份服务到完整交付 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把 ChatGPT 用成 真正的生产力。、一套能复核的工作流。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "ChiefMotto": {
+      "repository": "https://github.com/AIPMAndy/ChiefMotto",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ChiefMotto/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7b4d801b8370280fd70055238a143befdf536957bc6214f3a3f191b31e2b82b2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ChiefMotto/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "ChiefMusic": {
+      "repository": "https://github.com/AIPMAndy/ChiefMusic",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ChiefMusic/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "5938eaffdc7f960db68a62693f239203926647968a07f957b9bb4d8ba1a02eb9"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ChiefMusic/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "china-overseas-network-guide": {
+      "repository": "https://github.com/AIPMAndy/china-overseas-network-guide",
+      "repo_homepage": "https://aipmandy.github.io/china-overseas-network-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/china-overseas-network-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0728a0ffac2453b65653ee1e719ec92a5ad0fc7fec8e451d989729f8b0a29809"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/china-overseas-network-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/china-overseas-network-guide/",
+        "http": 200,
+        "title": "在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 在中国海外网络稳定使用 保姆级教程、在中国海外网络稳定使用保姆级教程。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "chinese-international-student-ai-jobs": {
+      "repository": "https://github.com/AIPMAndy/chinese-international-student-ai-jobs",
+      "repo_homepage": "https://aipmandy.github.io/chinese-international-student-ai-jobs/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/chinese-international-student-ai-jobs/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "1cdbd5715f89afe86023182efd3a68f054e1f61200994f1c4eb6a903786bc4ca"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/chinese-international-student-ai-jobs/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中国留学生 AI 岗位求职保姆级攻略 · AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/chinese-international-student-ai-jobs/",
+        "http": 200,
+        "title": "中国留学生 AI 岗位求职保姆级攻略 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 中国留学生 AI 岗位求职 保姆级攻略、每一步，都有交付物。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "chinese-international-student-business-jobs": {
+      "repository": "https://github.com/AIPMAndy/chinese-international-student-business-jobs",
+      "repo_homepage": "https://aipmandy.github.io/chinese-international-student-business-jobs/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/chinese-international-student-business-jobs/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "54480a9400b23aa091a0af894803dfc0c4b3225d5551cc8d5534fe2bcebc4609"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/chinese-international-student-business-jobs/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中国留学生商科岗位求职保姆级攻略 · AI酋长Andy"
+        },
+        {
+          "url": "https://andy-business-jobs.andyaipm.chatgpt.site/",
+          "from": [
+            "Existing public ChatGPT Site"
+          ],
+          "http": 200,
+          "title": "中国留学生商科岗位求职保姆级攻略 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/chinese-international-student-business-jobs/",
+        "http": 200,
+        "title": "中国留学生商科岗位求职保姆级攻略 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把商科学历， 变成岗位证据。、中国留学生 商科岗位求职 保姆级攻略。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "chinese-international-student-career-guide": {
+      "repository": "https://github.com/AIPMAndy/chinese-international-student-career-guide",
+      "repo_homepage": "https://aipmandy.github.io/chinese-international-student-career-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/chinese-international-student-career-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "842d80cdadc9cc61c08bae7e8be4b0fe1ed76c1ccd9c1788703fdd604e0cac75"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/chinese-international-student-career-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中国留学生求职全局保姆级攻略 | AI酋长Andy"
+        },
+        {
+          "url": "https://andy-student-career-guide.andyaipm.chatgpt.site/",
+          "from": [
+            "Existing public ChatGPT Site"
+          ],
+          "http": 200,
+          "title": "中国留学生求职全局保姆级攻略 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/chinese-international-student-career-guide/",
+        "http": 200,
+        "title": "中国留学生求职全局保姆级攻略 | AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 去哪就业， 怎么走这一步。、我能在哪里工作？ 哪一轮招聘接受我？ 最晚什么时候行动？。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "chinese-international-student-product-jobs": {
+      "repository": "https://github.com/AIPMAndy/chinese-international-student-product-jobs",
+      "repo_homepage": "https://aipmandy.github.io/chinese-international-student-product-jobs/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/chinese-international-student-product-jobs/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "35b71174c82d419789aaf31ceb28deda84bb3368a94fdcb7ef1108bfd37c3bcc"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/chinese-international-student-product-jobs/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中国留学生产品求职 · 实战工作台 | AI酋长Andy"
+        },
+        {
+          "url": "https://andy-student-product-jobs.andyaipm.chatgpt.site/",
+          "from": [
+            "Existing public ChatGPT Site"
+          ],
+          "http": 200,
+          "title": "中国留学生产品岗位求职保姆级攻略 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/chinese-international-student-product-jobs/",
+        "http": 200,
+        "title": "中国留学生产品求职 · 实战工作台 | AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把产品能力， 做成 拿得出手的证据。、先确定你要走的路。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "chinese-x-creators": {
+      "repository": "https://github.com/AIPMAndy/chinese-x-creators",
+      "repo_homepage": "https://aipmandy.github.io/chinese-x-creators/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/chinese-x-creators/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "76bbc5274b03664a7367fcd976f1b5decde91106f487f596204d170b5a6724de"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/chinese-x-creators/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中文 X 创作者商业化图鉴：中文 X（推特）创作者收入与商业模式研究 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/chinese-x-creators/",
+        "http": 200,
+        "title": "中文 X 创作者商业化图鉴：中文 X（推特）创作者收入与商业模式研究 | AI 酋长 Andy",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 找到千万级生意。 拆开每条收入证据。、公开证据比头衔更重要。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "ClearSkill": {
+      "repository": "https://github.com/AIPMAndy/ClearSkill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/ClearSkill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "efe6243321210ccaa6f7abf301f206c8f9002cf2baa5c5d148051ad864745f0b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/ClearSkill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "copyflow": {
+      "repository": "https://github.com/AIPMAndy/copyflow",
+      "repo_homepage": "https://github.com/AIPMAndy/copyflow",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/copyflow/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "57360196f988b16e56e8043e8fa1376295feb784c70186ea624eb3529538e770"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/copyflow/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "daichan-skill": {
+      "repository": "https://github.com/AIPMAndy/daichan-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/daichan-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d8147c98c00d69ea9477327d500709d37d840d200d6c3a7089183dde7576f651"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/daichan-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "DissSkill": {
+      "repository": "https://github.com/AIPMAndy/DissSkill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/DissSkill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7915c0f374772624459c5fdc49ef13485d0de0466ab9bba6f81ff28a61c95208"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/DissSkill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "dna-memory": {
+      "repository": "https://github.com/AIPMAndy/dna-memory",
+      "repo_homepage": "https://github.com/AIPMAndy/dna-memory/blob/main/QUICKSTART.md",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/dna-memory/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f977e738aede9a5d97f4d4b0395c1bc1425da708d44d76661c604e0db45384d0"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/dna-memory/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "DNASkill": {
+      "repository": "https://github.com/AIPMAndy/DNASkill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/DNASkill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "e821356190372caa9702f501963a8409ccf7208c8365652ce1c477d3af9b5485"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/DNASkill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "doubao-work-handbook": {
+      "repository": "https://github.com/AIPMAndy/doubao-work-handbook",
+      "repo_homepage": "https://aipmandy.github.io/doubao-work-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/doubao-work-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "b94067cd261f496f9b4d6632c7ff89c1713ec0ae6bed8c3f66c1c8187d579fcc"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/doubao-work-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "Pages host source tree",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "豆包工作保姆级实战攻略 · 从零开始让 AI 真正交付工作 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/doubao-work-handbook/",
+        "http": 200,
+        "title": "豆包工作保姆级实战攻略 · 从零开始让 AI 真正交付工作 | AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 让 AI 不只会回答。 真正把工作做完。、从一件真实可交付的小事开始。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "Pages host source tree",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "embodied-ai-product-manager-guide": {
+      "repository": "https://github.com/AIPMAndy/embodied-ai-product-manager-guide",
+      "repo_homepage": "https://aipmandy.github.io/embodied-ai-product-manager-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/embodied-ai-product-manager-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "afff9b64b767333980b9956ecd6e04dc737f3031bfe1ddb7f7a07abc9e7e1c74"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/embodied-ai-product-manager-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "具身智能产品经理保姆级攻略｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/embodied-ai-product-manager-guide/",
+        "http": 200,
+        "title": "具身智能产品经理保姆级攻略｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 具身智能产品经理 保姆级攻略、先选岗位，再补能力。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "fablelearning": {
+      "repository": "https://github.com/AIPMAndy/fablelearning",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/fablelearning/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "628e0d7e86960e256a7aab915a1b933d74469d2ff19e66cfdf6f7dd91a768580"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/fablelearning/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FanZhuanSkill": {
+      "repository": "https://github.com/AIPMAndy/FanZhuanSkill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FanZhuanSkill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "3410aaa96b8bc9ec706c858a13c7cc8439fe47394d8be7795883823a63f1d517"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FanZhuanSkill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "fde-handbook": {
+      "repository": "https://github.com/AIPMAndy/fde-handbook",
+      "repo_homepage": "https://aipmandy.github.io/fde-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/fde-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "70211dbece8588accc1848264c081575c1a79f3ee6dcd03b58c2dc5aa7088136"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/fde-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FDE 保姆级攻略 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/fde-handbook/",
+        "http": 200,
+        "title": "FDE 保姆级攻略 | AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 FDE 保姆级攻略、从你的背景出发。",
+        "from": [
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FIREClaw": {
+      "repository": "https://github.com/AIPMAndy/FIREClaw",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FIREClaw/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "3554c66e8bb00c95613530c4a06c61bdefb1f2d92a2c8ff83ef66bbd7a60d7a0"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FIREClaw/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeBody": {
+      "repository": "https://github.com/AIPMAndy/FreeBody",
+      "repo_homepage": "https://aipmandy.github.io/FreeBody/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeBody/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "1adcf6cf226073d3bfb33acb4f94f2779a9e09c0c7c99e2474bb16cd9a5fe744"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeBody/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeBody — 人体 × Agent"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeBody/",
+        "http": 200,
+        "title": "FreeBody — 人体 × Agent",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 FreeBody.、人体十一大系统。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeCat": {
+      "repository": "https://github.com/AIPMAndy/FreeCat",
+      "repo_homepage": "https://aipmandy.github.io/FreeCat/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeCat/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "83820efa52c8c1780e88c8a9c9ce36d9a30f07290beda282d88303dd0f976168"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeCat/room.html",
+          "from": [
+            "Browser-observed redirect"
+          ],
+          "http": 200,
+          "title": "FreeCat — Stay a little"
+        },
+        {
+          "url": "https://aipmandy.github.io/FreeCat/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeCat — A world for cat lovers · 全球猫咪乐园"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeCat/room.html",
+        "http": 200,
+        "title": "FreeCat — Stay a little",
+        "type": "tool",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 从首页跳转到 room.html，显示猫咪互动、图鉴和播放控件。",
+        "from": [
+          "Browser-observed redirect"
+        ]
+      }
+    },
+    "FreeCloud": {
+      "repository": "https://github.com/AIPMAndy/FreeCloud",
+      "repo_homepage": "https://aipmandy.github.io/FreeCloud/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeCloud/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "bcda5ad4bff3c74070c153ccf97e19fb9f3ea68f246c12d5da1d9858e100f773"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeCloud/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeCloud · 发现值得入手的云优惠"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeCloud/",
+        "http": 200,
+        "title": "FreeCloud · 发现值得入手的云优惠",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把云成本降下来。 把好想法跑起来。、值得看看的优惠。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeDanKoe": {
+      "repository": "https://github.com/AIPMAndy/FreeDanKoe",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeDanKoe/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "47ecbd4c442b148021fc13d7d29e36004bb88803d2467fda4a9c72152206507c"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeDanKoe/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeGEO": {
+      "repository": "https://github.com/AIPMAndy/FreeGEO",
+      "repo_homepage": "https://aipmandy.github.io/FreeGEO/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeGEO/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "23fd74c936f3a2830beeee141880c083899306fa1b5226f79c975f876c60d3bd"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeGEO/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeGEO — AI 搜索增长工作台"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeGEO/",
+        "http": 200,
+        "title": "FreeGEO — AI 搜索增长工作台",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 先诊断。 再优化。 用证据验证。、GEO 是什么，怎么验证效果？。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeGrant": {
+      "repository": "https://github.com/AIPMAndy/FreeGrant",
+      "repo_homepage": "https://aipmandy.github.io/FreeGrant/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeGrant/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0ddff9f03b8f88c84365622fdc17ec3d961184c9b2180a0e458e927d5167c103"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeGrant/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeGrant | 中国创业者政策红利保姆级攻略"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeGrant/",
+        "http": 200,
+        "title": "FreeGrant | 中国创业者政策红利保姆级攻略",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 让政策信息差归零。 中国创业者政策红利保姆级攻略、从哪里开始？。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeGroup": {
+      "repository": "https://github.com/AIPMAndy/FreeGroup",
+      "repo_homepage": "https://aipmandy.github.io/FreeGroup/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeGroup/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "aef594e42e1eb21adc67addd20c474a73fb47858b1cf6fd98dd1df48e19c8d59"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeGroup/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeGroup｜免费 AI 学习群入口，按主题选群直接加入"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/FreeGroup/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/FreeGroup/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "de95062ffac7722c4159e396a56a915d5d43ad69"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeGroup/",
+        "http": 200,
+        "title": "FreeGroup｜免费 AI 学习群入口，按主题选群直接加入",
+        "type": "site",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开群组列表及扫码信息。入群步骤在第三方平台完成。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeLaunch": {
+      "repository": "https://github.com/AIPMAndy/FreeLaunch",
+      "repo_homepage": "https://aipmandy.github.io/FreeLaunch/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeLaunch/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "a371b5d7f2049e27ecc49a2df53a2c260397bd64a890caeef5c589b4ecbb731b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeLaunch/",
+          "from": [
+            "GitHub repository homepage",
+            "GitHub Pages URL (enabled)"
+          ],
+          "http": 200,
+          "title": "FreeLaunch · 发售工作台"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeLaunch/",
+        "http": 200,
+        "title": "FreeLaunch · 发售工作台",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 FreeLaunch.、把发售变成可验证的商业系统。。",
+        "from": [
+          "GitHub repository homepage",
+          "GitHub Pages URL (enabled)"
+        ]
+      }
+    },
+    "FreeLife": {
+      "repository": "https://github.com/AIPMAndy/FreeLife",
+      "repo_homepage": "https://aipmandy.github.io/FreeLife/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeLife/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "8d51b8091a915656a2a37abf49971d401f5ac8b3e2959660d5681c0f66805aa9"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeLife/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeLife · 家庭消费省钱攻略"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeLife/",
+        "http": 200,
+        "title": "FreeLife · 家庭消费省钱攻略",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 把生活成本 降到合理的最低。、今日先办。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeMacOn": {
+      "repository": "https://github.com/AIPMAndy/FreeMacOn",
+      "repo_homepage": "https://aipmandy.github.io/FreeMacOn/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeMacOn/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7850741ef5b50ed13eef80549e57b03cb7d8529973e985a56882b5d96c3a4f0f"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeMacOn/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeMacOn — 合上 Mac，让 AI 继续工作。"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeMacOn/",
+        "http": 200,
+        "title": "FreeMacOn — 合上 Mac，让 AI 继续工作。",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 合上 Mac。 AI 继续工作。、你休息， 工作流不必停止。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreePQC": {
+      "repository": "https://github.com/AIPMAndy/FreePQC",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreePQC/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0b08d817f7acb39f5ef6010e05df6cd83713496851652b339c577eba6402c80c"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreePQC/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreePublish": {
+      "repository": "https://github.com/AIPMAndy/FreePublish",
+      "repo_homepage": "https://aipmandy.github.io/FreePublish/",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreePublish/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "dad032dec2fe234b63c385bce1fd677b61a9c5887332ff4049604ff92b97cc5b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreePublish/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "Pages host source tree",
+            "GitHub Pages URL check",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreePublish · 安全多平台内容审核与发布工作台｜AI 酋长 Andy"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/FreePublish/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [],
+        "status_list_http": 200,
+        "state": [
+          "failure",
+          "in_progress"
+        ],
+        "deployment_sha": "0b10bb4944ff19b4482731d9eedc560e57ecdf66"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreePublish/",
+        "http": 200,
+        "title": "FreePublish · 安全多平台内容审核与发布工作台｜AI 酋长 Andy",
+        "type": "tool",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开内容库、审核、发布计划和记录面板。外部平台的真实发布须按项目自身流程操作。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "Pages host source tree",
+          "GitHub Pages URL check",
+          "README project page"
+        ]
+      }
+    },
+    "FreeRiemann": {
+      "repository": "https://github.com/AIPMAndy/FreeRiemann",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeRiemann/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7d6c2ff7a1208730db5dda71e12e8d143532f913911e3c5e8cfc7493a7251254"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeRiemann/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeWealth": {
+      "repository": "https://github.com/AIPMAndy/FreeWealth",
+      "repo_homepage": "https://aipmandy.github.io/FreeWealth/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeWealth/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d8b1825f27d0c4a4c2fbe19eb14827540796edd4bf3fba60d5151482404a04ac"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeWealth/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeWealth · 财富实验室"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/FreeWealth/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/FreeWealth/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "42e73fe1a615d9339cbabf76af58cc3066635c51"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeWealth/",
+        "http": 200,
+        "title": "FreeWealth · 财富实验室",
+        "type": "tool",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开情景输入和模拟结果面板。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "GaoMiDuSkill": {
+      "repository": "https://github.com/AIPMAndy/GaoMiDuSkill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/GaoMiDuSkill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "99671500a594c1a6444f40d7a7c41958ae03b724257af7346ae52c61fe02f1a6"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/GaoMiDuSkill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "Gemini-Canvas-Video-Kit": {
+      "repository": "https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit",
+      "repo_homepage": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "940e00a6d867ff3b71c4309356ab87919c210681d1e693e35b229f6d2bcf54ad"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Gemini Canvas Video Kit · 一句话做完整视频"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/",
+        "http": 200,
+        "title": "Gemini Canvas Video Kit · 一句话做完整视频",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 不做素材。 直接做出 能播放的视频。、三个动作，完成一支视频。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "gemini-handbook": {
+      "repository": "https://github.com/AIPMAndy/gemini-handbook",
+      "repo_homepage": "https://aipmandy.github.io/gemini-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/gemini-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "679354ecf91a5aaa5a47e64462bdbbb780ead0020a8ba60a0a4622277f0a0b99"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/gemini-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "Pages host source tree",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Gemini 保姆级实战攻略｜从零到能交付 · AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/gemini-handbook/",
+        "http": 200,
+        "title": "Gemini 保姆级实战攻略｜从零到能交付 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 不只是会用 Gemini。 而是学会 真正交付。、先用 10 分钟，做出第一个成果。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "Pages host source tree",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "geo-handbook": {
+      "repository": "https://github.com/AIPMAndy/geo-handbook",
+      "repo_homepage": "https://aipmandy.github.io/geo-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/geo-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "4c30a5c6f458dd9597ae5d617bd7bd8182f58749ffabfcd758e5546e8f9c98db"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/geo-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "GEO Handbook｜从零开始做 GEO · GEO Handbook"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/geo-handbook/",
+        "http": 200,
+        "title": "GEO Handbook｜从零开始做 GEO · GEO Handbook",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 一套真正能落地的 GEO 开源系统。、从入门到落地，每一步都有答案。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "github-income-handbook": {
+      "repository": "https://github.com/AIPMAndy/github-income-handbook",
+      "repo_homepage": "https://aipmandy.github.io/github-income-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/github-income-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0392f5f243f7af2e3ead967daf4c7e16d4b11e9df3f24722be2a8a8cbbd16229"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/github-income-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "用 GitHub 赚钱 · 从 0 到第一笔收入的保姆级攻略 | AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/github-income-handbook/",
+        "http": 200,
+        "title": "用 GitHub 赚钱 · 从 0 到第一笔收入的保姆级攻略 | AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 用 GitHub， 做成一门生意。、七条变现路线， 先跑通一条，再谈规模化。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "github-pages-deploy-skill": {
+      "repository": "https://github.com/AIPMAndy/github-pages-deploy-skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/github-pages-deploy-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "a3372b44f60fcf9935d5a5207804af8bd8e1c46ce91fa33345dd8b4d445415bf"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/github-pages-deploy-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "global-opportunity-radar": {
+      "repository": "https://github.com/AIPMAndy/global-opportunity-radar",
+      "repo_homepage": "https://aipmandy.github.io/global-opportunity-radar/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/global-opportunity-radar/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "79f09cc288be3edc75ca4f2377f23995278c6e7b61d92b13656b0d6e77a72b73"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/global-opportunity-radar/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "全球机会雷达 — 世界在变化，机会在哪里？"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/global-opportunity-radar/",
+        "http": 200,
+        "title": "全球机会雷达 — 世界在变化，机会在哪里？",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 世界在变化。 机会在哪里？、打开地球， 看看世界正在发生什么。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "GoodPaper": {
+      "repository": "https://github.com/AIPMAndy/GoodPaper",
+      "repo_homepage": "https://aipmandy.github.io/GoodPaper/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/GoodPaper/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "a65aaeea0a7f0a1580ad427dbdb81ce9bdf6840d0b34453faaf21805928165d1"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/GoodPaper/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "GoodPaper — 论文格式检查与基础自动排版｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/GoodPaper/",
+        "http": 200,
+        "title": "GoodPaper — 论文格式检查与基础自动排版｜AI 酋长 Andy",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 论文归论文。 格式交给工具。、少跟格式较劲。 先解决最重复的部分。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "google-ai-income-handbook": {
+      "repository": "https://github.com/AIPMAndy/google-ai-income-handbook",
+      "repo_homepage": "https://aipmandy.github.io/google-ai-income-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/google-ai-income-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "a33ff55b501975cfff62eb617b0ff9b8477b08a58ac95ad537304f423474aada"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/google-ai-income-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Google AI 赚钱保姆级实战攻略 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/google-ai-income-handbook/",
+        "http": 200,
+        "title": "Google AI 赚钱保姆级实战攻略 · AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 不要只会用 AI。 用 AI，交付价值。、Google 负责提供生产力。 客户为 确定的结果 付钱。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "goskill": {
+      "repository": "https://github.com/AIPMAndy/goskill",
+      "repo_homepage": "https://github.com/AIPMAndy/goskill",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/goskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "cfba4864d750995e1b73afa8c5645259156008c4b7369af35e53290f4e56f635"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/goskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "grok-bot-handbook": {
+      "repository": "https://github.com/AIPMAndy/grok-bot-handbook",
+      "repo_homepage": "https://aipmandy.github.io/grok-bot-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/grok-bot-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "5ffa4b13b7a13ab0ed593122066786c62ae0df4544f1610232e7302285ffbe6c"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/grok-bot-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Grok Bot 保姆级使用攻略｜26 章中文开源指南 · AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/grok-bot-handbook/",
+        "http": 200,
+        "title": "Grok Bot 保姆级使用攻略｜26 章中文开源指南 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 很多人指望 Agent 全天干活，接任务和管权限还没学会。、先判断有没有资格， 再决定怎么上手。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "how-to-become-an-executive": {
+      "repository": "https://github.com/AIPMAndy/how-to-become-an-executive",
+      "repo_homepage": "https://aipmandy.github.io/how-to-become-an-executive/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/how-to-become-an-executive/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "28d37840552f3b18f9fbcfed22ebcadccd140370168cb856ce96533389e83653"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/how-to-become-an-executive/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "普通人成为高管保姆级指南｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/how-to-become-an-executive/",
+        "http": 200,
+        "title": "普通人成为高管保姆级指南｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 普通人成为高管保姆级指南、数据和原始研究就在正文中。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "how-to-earn-usd-from-china": {
+      "repository": "https://github.com/AIPMAndy/how-to-earn-usd-from-china",
+      "repo_homepage": "https://aipmandy.github.io/how-to-earn-usd-from-china/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/how-to-earn-usd-from-china/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "14e788a9ab129af20ff7a76fc33c972ab77f330f4b9173ea14e0dd2c45c91f0e"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/how-to-earn-usd-from-china/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中国人赚美金保姆级攻略｜海外获客、接单、收美元与税务｜AI酋长Andy"
+        },
+        {
+          "url": "https://aipmandy.github.io/how-to-earn-usd-from-china/article.html",
+          "from": [
+            "README project page"
+          ],
+          "http": 200,
+          "title": "中国人赚美金保姆级攻略｜10章完整指南"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/how-to-earn-usd-from-china/",
+        "http": 200,
+        "title": "中国人赚美金保姆级攻略｜海外获客、接单、收美元与税务｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 中国人赚美金 保姆级攻略、一笔美元收入怎么赚到。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "how-to-get-offer": {
+      "repository": "https://github.com/AIPMAndy/how-to-get-offer",
+      "repo_homepage": "https://aipmandy.github.io/how-to-get-offer/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/how-to-get-offer/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7c999b3556b885a234a0f06f179fb2eefb3da96204f30a3fe2c602756d490aa0"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/how-to-get-offer/",
+          "from": [
+            "Previous candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "社招拿 Offer 保姆级指南｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/how-to-get-offer/",
+        "http": 200,
+        "title": "社招拿 Offer 保姆级指南｜AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 找工作有章法。 拿 Offer 靠证据。、拿 Offer 的六个环节。",
+        "from": [
+          "Previous candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "how-to-job-hop-and-raise-salary": {
+      "repository": "https://github.com/AIPMAndy/how-to-job-hop-and-raise-salary",
+      "repo_homepage": "https://aipmandy.github.io/how-to-job-hop-and-raise-salary/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/how-to-job-hop-and-raise-salary/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f618eae054b4409abcbc09be08e7a6955f75e85a8e8eac28e68f804b8d277f44"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/how-to-job-hop-and-raise-salary/",
+          "from": [
+            "Previous candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "普通人跳槽涨薪保姆级指南｜AI酋长Andy"
+        },
+        {
+          "url": "https://aipmandy.github.io/how-to-job-hop-and-raise-salary/compare.html",
+          "from": [
+            "README project page"
+          ],
+          "http": 200,
+          "title": "跳槽回本与Offer税前现金对比器｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/how-to-job-hop-and-raise-salary/",
+        "http": 200,
+        "title": "普通人跳槽涨薪保姆级指南｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 普通人跳槽涨薪保姆级指南、数据和原始研究就在正文中。",
+        "from": [
+          "Previous candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "how-to-survive-unemployment": {
+      "repository": "https://github.com/AIPMAndy/how-to-survive-unemployment",
+      "repo_homepage": "https://aipmandy.github.io/how-to-survive-unemployment/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/how-to-survive-unemployment/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "30ffb93da3433ea90c9126df4a99a0b73381b6ac0a68940d22ebe066a86efdd1"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/how-to-survive-unemployment/",
+          "from": [
+            "Previous candidate",
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "失业了咋办？Andy 给你保姆级攻略｜失业怎么办、被裁员后怎么办 · 开源版"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/how-to-survive-unemployment/",
+        "http": 200,
+        "title": "失业了咋办？Andy 给你保姆级攻略｜失业怎么办、被裁员后怎么办 · 开源版",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 失业了咋办？ 先把下一步做好。、把眼前的事，一件件解决。。",
+        "from": [
+          "Previous candidate",
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "HowToBeAnAICreator": {
+      "repository": "https://github.com/AIPMAndy/HowToBeAnAICreator",
+      "repo_homepage": "https://aipmandy.github.io/HowToBeAnAICreator/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/HowToBeAnAICreator/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "8d8b7476030e2da9e8ce9de4e0ac9d002577b3daed9145dcc62b9ff7bbd7a15c"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/HowToBeAnAICreator/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "人人都能成为 AI 博主 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/HowToBeAnAICreator/",
+        "http": 200,
+        "title": "人人都能成为 AI 博主 · AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 人人都能成为 AI 博主、你需要的是一套 可以重复的系统。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "HowToMakeMoneyOnYouTube": {
+      "repository": "https://github.com/AIPMAndy/HowToMakeMoneyOnYouTube",
+      "repo_homepage": "https://aipmandy.github.io/HowToMakeMoneyOnYouTube/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/HowToMakeMoneyOnYouTube/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "678df66a7b41d5eb5b311aa14335b7443cc052ea1b8f64a5319027a64ded1b60"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/HowToMakeMoneyOnYouTube/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "YouTube 不露脸赚钱保姆级教程 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/HowToMakeMoneyOnYouTube/",
+        "http": 200,
+        "title": "YouTube 不露脸赚钱保姆级教程 | AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 YouTube 不露脸赚钱、一套完整的方法， 不只是教你剪视频。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "HTMLskill": {
+      "repository": "https://github.com/AIPMAndy/HTMLskill",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/HTMLskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "6e424b98dcaa2866dcc2fa2f8efeefb83d636ac9df9e72419f15c3f6ecfb2b42"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/HTMLskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "infj-career-growth-guide": {
+      "repository": "https://github.com/AIPMAndy/infj-career-growth-guide",
+      "repo_homepage": "https://aipmandy.github.io/infj-career-growth-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/infj-career-growth-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "39d588810b2a9adf3edd45d30588063f37bb549dae8c3afbc7900968d22c3dbb"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/infj-career-growth-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "INFJ 升职加薪必看书影音指南｜41 部电影、书籍与电视剧"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/infj-career-growth-guide/",
+        "http": 200,
+        "title": "INFJ 升职加薪必看书影音指南｜41 部电影、书籍与电视剧",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 你很会做事。 也该被看见了。、从一个职场问题开始。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "infj-high-salary-guide": {
+      "repository": "https://github.com/AIPMAndy/infj-high-salary-guide",
+      "repo_homepage": "https://aipmandy.github.io/infj-high-salary-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/infj-high-salary-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "8f6b6cd11cde44e0e841508aa1a769b625002bbb3eeb0fab0cc1397a03a1ad26"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/infj-high-salary-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "INFJ 职场拿高薪保姆级攻略｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/infj-high-salary-guide/",
+        "http": 200,
+        "title": "INFJ 职场拿高薪保姆级攻略｜AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 INFJ 职场 拿高薪 保姆级攻略 .、拿高薪，先抓住 这 6 个杠杆。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "intj-growth-guide": {
+      "repository": "https://github.com/AIPMAndy/intj-growth-guide",
+      "repo_homepage": "https://aipmandy.github.io/intj-growth-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/intj-growth-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "62daf0a487bae10fd1172eb39895eb5150550643f06a52ceb3c880e6ee9ca1ac"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/intj-growth-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "INTJ 成长必看书影音图鉴｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/intj-growth-guide/",
+        "http": 200,
+        "title": "INTJ 成长必看书影音图鉴｜AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 给爱思考的人 一份 更清醒的 成长路线、别再收藏一百部 却一部都没用上。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "intj-high-salary-guide": {
+      "repository": "https://github.com/AIPMAndy/intj-high-salary-guide",
+      "repo_homepage": "https://aipmandy.github.io/intj-high-salary-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/intj-high-salary-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "37222248a980f1375b2e22041e2fac24cf8e95e6d4c4174050a4c7889f4dbc85"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/intj-high-salary-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/intj-high-salary-guide/",
+        "http": 200,
+        "title": "INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 INTJ 职场 拿高薪 的 保姆级攻略、拿高薪，有 5 个变量。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "IPClaw-for-Seniors": {
+      "repository": "https://github.com/AIPMAndy/IPClaw-for-Seniors",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/IPClaw-for-Seniors/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "50f001ad36231e7900afc5cef20c08659eb0f56af2a6b21766d9acfa6d2c5437"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/IPClaw-for-Seniors/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "IPClaw-Speech": {
+      "repository": "https://github.com/AIPMAndy/IPClaw-Speech",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/IPClaw-Speech/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "35e7163d3bd156687c0f0002fa769aa768a518ff4f3c38bf10030dc43f4da98e"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/IPClaw-Speech/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "IPClawForHealth": {
+      "repository": "https://github.com/AIPMAndy/IPClawForHealth",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/IPClawForHealth/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "43ac26c60aacdec64ae52c403c649f21112060baffd2736394dfe3d029ef2674"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/IPClawForHealth/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "jobskill": {
+      "repository": "https://github.com/AIPMAndy/jobskill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/jobskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f8933290fe562fd045626b54db0aacedfba5ec3991a17b00486831b694ed50b9"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/jobskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "KnowMe": {
+      "repository": "https://github.com/AIPMAndy/KnowMe",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/KnowMe/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0da5ee06afa9b25db583e2acc94658a3ebc9dfd621099f77607bafac5d596718"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/KnowMe/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "local-business-ai-growth-handbook": {
+      "repository": "https://github.com/AIPMAndy/local-business-ai-growth-handbook",
+      "repo_homepage": "https://aipmandy.github.io/local-business-ai-growth-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/local-business-ai-growth-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d247429312193625e11063b8f6afdc493bafe507f2b633e19d98deebc6d240d5"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/local-business-ai-growth-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "免费教程首页 · 本地生意 AI 获客保姆级攻略"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/local-business-ai-growth-handbook/",
+        "http": 200,
+        "title": "免费教程首页 · 本地生意 AI 获客保姆级攻略",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 附近有客户， 为什么找不到你？、每一步都要回到真实生意。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "MDskill": {
+      "repository": "https://github.com/AIPMAndy/MDskill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/MDskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "56dceafac0aad0af26293123ce2534f7443a580dce76050da4fff636a9fa7a00"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/MDskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "MDtoAll": {
+      "repository": "https://github.com/AIPMAndy/MDtoAll",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/MDtoAll/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "bf5651e19ae86b75dacf62e2284745995d4983ebd9deab41b7bc6301d8c593af"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/MDtoAll/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "mindskill": {
+      "repository": "https://github.com/AIPMAndy/mindskill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/mindskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "44b2d16b72acc84753f40f1d27a71d49fda097351567d6499ee28ebf13f5a1e2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/mindskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "muse-guide": {
+      "repository": "https://github.com/AIPMAndy/muse-guide",
+      "repo_homepage": "https://aipmandy.github.io/muse-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/muse-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "fc63af67ea70e0e50bbf9cfabfa27053fa72e5cd196b365efe22a6f9d2ecd8ad"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/muse-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Muse 保姆级使用攻略 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/muse-guide/",
+        "http": 200,
+        "title": "Muse 保姆级使用攻略 · AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 Muse 保姆级 使用攻略 .、让 AI 真正把事做完。 每一步，都能核验。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "NolanVideo": {
+      "repository": "https://github.com/AIPMAndy/NolanVideo",
+      "repo_homepage": "https://aipmandy.github.io/NolanVideo/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/NolanVideo/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f569703633adc7ea1d24cd393a230a349d065c13f6974b0d87de1df87392d676"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/NolanVideo/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "NolanVideo — 先做导演，再用 AI"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/NolanVideo/",
+        "http": 200,
+        "title": "NolanVideo — 先做导演，再用 AI",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 先做导演， 再用 AI。、导演工作台。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "obsidian-mdskill": {
+      "repository": "https://github.com/AIPMAndy/obsidian-mdskill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/obsidian-mdskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "e7cbd990e5fd0406790468b3b2c76d0b8d68f49f48da59f9b7c968f05178a764"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/obsidian-mdskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "one-person-ai-income-guide": {
+      "repository": "https://github.com/AIPMAndy/one-person-ai-income-guide",
+      "repo_homepage": "https://aipmandy.github.io/one-person-ai-income-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/one-person-ai-income-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "778e6f15ed24b719581dd4bf928e36da27095dc28d5deb8fc8ce00791d3d80ba"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/one-person-ai-income-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "一个人，一台电脑，靠 AI 赚钱｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/one-person-ai-income-guide/",
+        "http": 200,
+        "title": "一个人，一台电脑，靠 AI 赚钱｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 一个人，一台电脑。 把 AI 变成收入。、从零开始，两小时照着做。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "OpenAndy": {
+      "repository": "https://github.com/AIPMAndy/OpenAndy",
+      "repo_homepage": "https://aipmandy.github.io/OpenAndy/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/OpenAndy/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "6aeab9e7272922b1308b339d0ad2895614667a36bbbae63269090a31f167e86a"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/OpenAndy/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "OpenAndy · 把我自己开源"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/OpenAndy/",
+        "http": 200,
+        "title": "OpenAndy · 把我自己开源",
+        "type": "site",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 OpenAndy、我是谁。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "openclaw-doctor": {
+      "repository": "https://github.com/AIPMAndy/openclaw-doctor",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/openclaw-doctor/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "7d6754acb9998b0ad8f223eccf65c1c43c8da06f387d1b912b4909a0b65deb8a"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/openclaw-doctor/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "OSWebsite": {
+      "repository": "https://github.com/AIPMAndy/OSWebsite",
+      "repo_homepage": "https://aipmandy.github.io/OSWebsite/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/OSWebsite/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "d4ca449bbcb5c85b26b658c671f1af891775b44015f655915fb80aa5a734846e"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/OSWebsite/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "OSWebsite — Your corner of the internet, reimagined."
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/OSWebsite/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/OSWebsite/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "c274e69d70e4a01db7bf3d6a99f6ed468e48674f"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/OSWebsite/",
+        "http": 200,
+        "title": "OSWebsite — Your corner of the internet, reimagined.",
+        "type": "tool",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开工作台、主题和应用列表，可见真实应用控件。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "PPTskill": {
+      "repository": "https://github.com/AIPMAndy/PPTskill",
+      "repo_homepage": "https://github.com/AIPMAndy/PPTskill",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/PPTskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "9a909c3796fb98703458ab67d2033492a0f331f1abeb1df0dfde9b3742a491b3"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/PPTskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "rea-guide-cn": {
+      "repository": "https://github.com/AIPMAndy/rea-guide-cn",
+      "repo_homepage": "https://aipmandy.github.io/rea-guide-cn/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/rea-guide-cn/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "16f053592628ea2f8419278d51572e179d688121faeb3567a232d68936d678e8"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/rea-guide-cn/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "REA 逆向万物·保姆级攻略｜AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/rea-guide-cn/",
+        "http": 200,
+        "title": "REA 逆向万物·保姆级攻略｜AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 读懂代码背后的逻辑。 看懂程序。 再创造。、第一次用 REA， 先做这五步。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "restaurant-ai-customer-acquisition-handbook": {
+      "repository": "https://github.com/AIPMAndy/restaurant-ai-customer-acquisition-handbook",
+      "repo_homepage": "https://aipmandy.github.io/restaurant-ai-customer-acquisition-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/restaurant-ai-customer-acquisition-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "9929d0d331c09a1539da28470e10787985fe7a291e335c34301ac231709e26d7"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/restaurant-ai-customer-acquisition-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "首页｜餐饮行业 AI 获客保姆级攻略"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/restaurant-ai-customer-acquisition-handbook/",
+        "http": 200,
+        "title": "首页｜餐饮行业 AI 获客保姆级攻略",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 让附近的人 真正走进你的店。、四条门店实战路线。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "safeskill": {
+      "repository": "https://github.com/AIPMAndy/safeskill",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/safeskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "2906b94d62e4afe60c90498c8f2f54fd52f297b66b5eb6885236a35042522fa9"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/safeskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "seo-handbook": {
+      "repository": "https://github.com/AIPMAndy/seo-handbook",
+      "repo_homepage": "https://aipmandy.github.io/seo-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/seo-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "57ef900734fc68bb0acfeecc0e35041142da03a424016edd602472e4eb401408"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/seo-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "从零做到可验证增长｜SEO保姆级教程"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/seo-handbook/",
+        "http": 200,
+        "title": "从零做到可验证增长｜SEO保姆级教程",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 不是学会 SEO 术语。 是亲手做出搜索增长。、先让人找到，再让人相信。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "soskill": {
+      "repository": "https://github.com/AIPMAndy/soskill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/soskill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f170fdb5763f7594c52146b61325687aa7f13192d3e12c9164694dfed5b71e7b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/soskill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "sunxue-practical-guide": {
+      "repository": "https://github.com/AIPMAndy/sunxue-practical-guide",
+      "repo_homepage": "https://aipmandy.github.io/sunxue-practical-guide/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/sunxue-practical-guide/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "02c99c53541a734412fb843be962156fa1c00755e17d3c820c15dad12ffb313d"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/sunxue-practical-guide/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "孙学实操攻略 · AI 酋长 Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/sunxue-practical-guide/",
+        "http": 200,
+        "title": "孙学实操攻略 · AI 酋长 Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 孙学实操攻略、先搞清楚三件事。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "teach-rd-product-handbook": {
+      "repository": "https://github.com/AIPMAndy/teach-rd-product-handbook",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/teach-rd-product-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "22063267a36dc288cfd052f6a3f0a446c7aa4de64f85b6c5333a962d658f35ff"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/teach-rd-product-handbook/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "threads-income-handbook": {
+      "repository": "https://github.com/AIPMAndy/threads-income-handbook",
+      "repo_homepage": "https://aipmandy.github.io/threads-income-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/threads-income-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "e6a7c1467e470b70f5fe47a8937824ab30080875f22ab992c004336fb73bb40b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/threads-income-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "Threads 赚钱保姆级攻略 2026｜从零起号到真实成交 - AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/threads-income-handbook/",
+        "http": 200,
+        "title": "Threads 赚钱保姆级攻略 2026｜从零起号到真实成交 - AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 先有客户。 再谈流量。、你的账号卡在哪一步？ 30 秒做一次漏斗诊断。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "wechat-account-launch-handbook": {
+      "repository": "https://github.com/AIPMAndy/wechat-account-launch-handbook",
+      "repo_homepage": "https://aipmandy.github.io/wechat-account-launch-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/wechat-account-launch-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "cc54318aef5b606246c0d448ea26e369b895b5f2fae8502490ee350155205a1a"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/wechat-account-launch-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/wechat-account-launch-handbook/",
+        "http": 200,
+        "title": "微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 从第一篇文章， 到一个 可持续 的公众号。、先选收入模式，再决定发什么。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "wechat-explosive-article-skill": {
+      "repository": "https://github.com/AIPMAndy/wechat-explosive-article-skill",
+      "repo_homepage": "",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/wechat-explosive-article-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "2e9b19a823679899b48d187078d02b2ff66105a191e6640442da6a4d5fd4378b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/wechat-explosive-article-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "workbuddy-handbook": {
+      "repository": "https://github.com/AIPMAndy/workbuddy-handbook",
+      "repo_homepage": "https://aipmandy.github.io/workbuddy-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/workbuddy-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "1a4a036684b26fd6bf2a2f99fd2d330b32c9438e83ac8b83b282c56a36a751f6"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/workbuddy-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "Pages host source tree",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "WorkBuddy 从零到精通｜免费保姆级实战手册 · AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/workbuddy-handbook/",
+        "http": 200,
+        "title": "WorkBuddy 从零到精通｜免费保姆级实战手册 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 不是学会聊天。 是学会交付。、先让 WorkBuddy 交付一个真实文件。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "Pages host source tree",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "x-income-handbook": {
+      "repository": "https://github.com/AIPMAndy/x-income-handbook",
+      "repo_homepage": "https://aipmandy.github.io/x-income-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/x-income-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "19ebedb612891a8476731aad27699b462f9f3aeb796d3b66bdd98b80016ef677"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/x-income-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "X 赚钱保姆级攻略 2026 · AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/x-income-handbook/",
+        "http": 200,
+        "title": "X 赚钱保姆级攻略 2026 · AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 曝光很多。 然后呢？、先选对赚钱路径。 同样的粉丝数，生意完全不同。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "xiaohongshu-income-handbook": {
+      "repository": "https://github.com/AIPMAndy/xiaohongshu-income-handbook",
+      "repo_homepage": "https://aipmandy.github.io/xiaohongshu-income-handbook/",
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/xiaohongshu-income-handbook/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0f7d3fe53a9ddbda31df62eb01209532a27a4ddb0d4c1ce68b02aa5a984968a8"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/xiaohongshu-income-handbook/",
+          "from": [
+            "GitHub repository homepage",
+            "Owner sitemap",
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "小红书起号与变现：30天照做实操手册｜AI酋长Andy"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/xiaohongshu-income-handbook/",
+        "http": 200,
+        "title": "小红书起号与变现：30天照做实操手册｜AI酋长Andy",
+        "type": "guide",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 从 0 开始做小红书。 一篇一篇，走到第一单。、今天打开小红书。 照这份清单做。。",
+        "from": [
+          "GitHub repository homepage",
+          "Owner sitemap",
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "youzi-trading-skill": {
+      "repository": "https://github.com/AIPMAndy/youzi-trading-skill",
+      "repo_homepage": "https://github.com/AIPMAndy/youzi-trading-skill",
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/youzi-trading-skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "26e1b09363624e47760bc4961d8e0c7743a3bd73a30faa432840f1d5f0812df2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/youzi-trading-skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeBuffett": {
+      "repository": "https://github.com/AIPMAndy/FreeBuffett",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeBuffett/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "8626346c9a40d507bd588409b920b2b9bcfc52464716a0e05bf84499c1030095"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeBuffett/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeLocalAI": {
+      "repository": "https://github.com/AIPMAndy/FreeLocalAI",
+      "repo_homepage": null,
+      "pages_enabled": true,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeLocalAI/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "f9f0ed459089df3229e745f8f2637c30ed5491fb4b775b888cac83a980dba1a2"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeLocalAI/",
+          "from": [
+            "Owner sitemap index",
+            "GitHub Pages URL (enabled)",
+            "README project page"
+          ],
+          "http": 200,
+          "title": "FreeLocalAI · 本地 AI 模型筛选与部署教程"
+        }
+      ],
+      "github_pages_deployment": {
+        "checked_url": "https://api.github.com/repos/AIPMAndy/FreeLocalAI/deployments?environment=github-pages&per_page=1",
+        "status": 200,
+        "targets": [
+          "https://aipmandy.github.io/FreeLocalAI/"
+        ],
+        "status_list_http": 200,
+        "state": [
+          "success",
+          "in_progress",
+          "queued"
+        ],
+        "deployment_sha": "5d4a52facf30416dcfdae999474216ebd9ae673d"
+      },
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/FreeLocalAI/",
+        "http": 200,
+        "title": "FreeLocalAI · 本地 AI 模型筛选与部署教程",
+        "type": "tool",
+        "method": "chromium_and_http",
+        "content_signal": "Chromium 展开设备配置、模型筛选和部署教程。",
+        "from": [
+          "Owner sitemap index",
+          "GitHub Pages URL (enabled)",
+          "README project page"
+        ]
+      }
+    },
+    "FreeSiteFactory": {
+      "repository": "https://github.com/AIPMAndy/FreeSiteFactory",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeSiteFactory/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "13491e7e9d626162d0d27e5d256540abc03e8446fc035b07043e4545ee838a2b"
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeSiteFactory/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "公开仓库与 README 可读。已检查仓库主页字段、目录和 sitemap，没找到能对应到本项目的独立网站。"
+    },
+    "FreeJSONL": {
+      "repository": "https://github.com/AIPMAndy/AIPMAndy.github.io/tree/main/jsonl-validator",
+      "repo_homepage": null,
+      "pages_enabled": null,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/AIPMAndy.github.io/tree/main/jsonl-validator",
+        "http": 200,
+        "kind": "published source",
+        "sha256": null
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/jsonl-validator/",
+          "from": [
+            "Previous candidate",
+            "Owner sitemap index",
+            "Pages host source tree"
+          ],
+          "http": 200,
+          "title": "JSONL Validator & Lossless JSON Converter | FreeJSONL"
+        }
+      ],
+      "status": "verified",
+      "selected": {
+        "final": "https://aipmandy.github.io/jsonl-validator/",
+        "http": 200,
+        "title": "JSONL Validator & Lossless JSON Converter | FreeJSONL",
+        "type": "tool",
+        "method": "anonymous_http_content",
+        "content_signal": "页面标题与项目主题对应，正文包含 JSONL validator & lossless converter、JSONL input。",
+        "from": [
+          "Previous candidate",
+          "Owner sitemap index",
+          "Pages host source tree"
+        ]
+      }
+    }
+  }
+}

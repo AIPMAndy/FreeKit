@@ -29,11 +29,19 @@ python3 -B scripts/package.py --preview
 
 目录审计使用公开 GitHub API，输出候选和移除项供人工核对。预览输出在 `dist/`，包含两种语言和 `noindex`。
 
-## 收录与许可
+## 公开入口核验
 
-2026-12-05 UTC 的匿名 GitHub 清单返回 148 个公开仓库。排除 3 个 fork、1 个归档仓及个人资料、托管源和 FreeKit 自身共 3 项后，剩 141 个独立仓库。另收录已有 Pages 托管的 FreeJSONL，目录共 142 项。23 项的 README 或公开源码说明已核对，13 个在线入口通过匿名 HTTP 检查。其余条目保留公开仓库入口和待复核标记。证据与操作测试有各自的口径，见 [review.json](review.json)。
+2026-12-06 UTC 复查候选的 142 项。逐项读取公开 README 或托管源码，结合 GitHub 主页及 Pages 记录、托管目录、sitemap 和现有公开 Sites，匿名打开 160 个候选 URL 核对项目归属及页面正文。
 
-项目代码与内容的具体许可见各原仓。FreeKit 目录仓当前无单独 LICENSE。历史 v0.2 的测试快照保留在 [test-results.json](test-results.json)。
+本轮找回 70 个项目入口，加上原候选的 13 个，现有 **83 个已核验入口**。其中 21 个网页工具、50 个在线阅读页、12 个项目站。另有 56 项仅找到公开源码、3 项待核、0 项明确访问受限。
+
+核验通过的卡片用主按钮打开对应网站，源码放在同卡片。其余卡片打开源码，并展示状态。[逐项核验清单](website-audit.md) · [结构化证据](website-audit.json)
+
+## 许可与收藏
+
+FreeKit 目录仓当前无单独 LICENSE。项目的代码许可与内容授权详见各原仓。历史抽查与 v0.2 测试可查看 [review.json](review.json) 和 [test-results.json](test-results.json)。
+
+收藏保存在当前浏览器。浏览器存储受限或收藏记录损坏时，页面会说明本次会话的存储限制。可用现有浏览器回归脚本 `python3 -B tests/browser_catalog.py` 复现桌面、移动和存储检查，需已有 Playwright 与 Chromium。
 
 ## 部署
 
@@ -45,6 +53,6 @@ GitHub Pages 已使用本仓的 `main` 分支和根目录。根目录生成文�
 FREEKIT_SITE_URL=https://freekit.andyaipm.chatgpt.site/ python3 -B scripts/package.py
 ```
 
-发布包的 canonical、hreflang 和站点地图引用配置的生产地址。若在现有 Sites 发布与 Pages 相同的目录，先确定哪个地址作为首选索引入口。
+独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口是 GitHub Pages。现有 Sites 的 `/robots.txt` 和 `/sitemap.xml` 在匿名核验中均返回首页 HTML，正式索引使用 Pages。
 
 AI 酋长 Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`

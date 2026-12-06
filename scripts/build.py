@@ -10,7 +10,10 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
-from site_copy import CATEGORIES, COPY, KINDS, QUICK_LINKS, RECIPES, SCREEN_COPY
+from site_copy import (
+    CATEGORIES, COPY, ENTRY_ACTION, KINDS, QUICK_LINKS, RECIPES, SCREEN_COPY,
+    SOURCE_ACTION, WEBSITE_STATUS,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES_URL = "https://aipmandy.github.io/FreeKit/"
@@ -40,7 +43,7 @@ def public_base(value):
     return value.rstrip("/") + "/"
 
 
-def validate_rows(rows):
+def validate_rows(rows, website_checks):
     known = set()
     for row in rows:
         name = row["name"]
@@ -58,12 +61,23 @@ def validate_rows(rows):
             raise ValueError(f"Invalid source or category: {name}")
         if row["kind"] not in KINDS or row["kind"] in ("all", "online"):
             raise ValueError(f"Invalid project type: {name}")
-        if row.get("online_url"):
-            online = urlsplit(row["online_url"])
-            if (online.scheme != "https" or online.netloc != "aipmandy.github.io"
-                    or not online.path.strip("/")
-                    or row["online_status"] not in ("page_retrieved", "http_checked")):
-                raise ValueError(f"Online link needs public page evidence: {name}")
+        check = website_checks.get(name, {})
+        status = row.get("website_status")
+        live = row.get("online_url")
+        if status not in WEBSITE_STATUS or check.get("status") != status:
+            raise ValueError(f"Missing website audit row: {name}")
+        if bool(live) != (status == "verified"):
+            raise ValueError(f"Website link and audit status disagree: {name}")
+        if live:
+            online = urlsplit(live)
+            evidence = check.get("selected") or {}
+            if (online.scheme != "https" or not online.hostname or "." not in online.hostname
+                    or online.username or online.password
+                    or row.get("entry_type") not in ENTRY_ACTION
+                    or row["entry_type"] != evidence.get("type")
+                    or evidence.get("final") != live or evidence.get("http") != 200
+                    or not evidence.get("title") or not evidence.get("content_signal")):
+                raise ValueError(f"Online link needs public project content evidence: {name}")
         known.add(slug)
 
 
@@ -72,34 +86,39 @@ def project_card(row, lang):
     category = row["category"]
     kind = row["kind"]
     live = row.get("online_url")
+    if live and kind == "unreviewed":
+        kind = row["entry_type"]
     description = row["zh" if lang == 0 else "en"]
+    website_title = row.get("website_title", "")
     terms = " ".join([
-        name, row["zh"], row["en"], *CATEGORIES[category], *KINDS[kind],
+        name, row["zh"], row["en"], website_title, *CATEGORIES[category], *KINDS[kind],
         row.get("license") or "", *row.get("tags", []),
     ])
-    status = row.get("license") or (
-        KINDS["unreviewed"][lang] if kind == "unreviewed" else ("公开源码", "Public source")[lang]
-    )
+    status = WEBSITE_STATUS[row["website_status"]][lang]
+    if row.get("license"):
+        status = f'{status} · {row["license"]}'
     badge = CATEGORIES[category][lang]
-    action = ("在线阅读", "Read online")[lang] if kind == "guide" else ("打开在线页面", "Open online")[lang]
-    live_link = (
-        f'<a class="project-action primary" href="{escape(live)}" {OPEN_LINK}>{action}</a>' if live else ""
-    )
-    if kind == "unreviewed" and description in ("公开 GitHub 项目", "Public GitHub project"):
-        details = ""
+    source = SOURCE_ACTION[lang]
+    if live:
+        action = ENTRY_ACTION[row["entry_type"]][lang]
+        links = (
+            f'<a class="project-action primary" href="{escape(live)}" {OPEN_LINK}>{action}</a>'
+            f'<a class="project-action" href="{escape(row["url"])}" {OPEN_LINK}>{source}</a>'
+        )
     else:
-        details = f"  <p>{escape(description)}</p>\n"
+        links = f'<a class="project-action primary" href="{escape(row["url"])}" {OPEN_LINK}>{source}</a>'
+    if description.rstrip(".") in ("公开 GitHub 项目", "Public GitHub project"):
+        description = website_title
+    details = f"  <p>{escape(description)}</p>\n" if description else ""
     return (
         f'<article class="project" data-name="{escape(name)}" data-category="{category}"'
-        f' data-kind="{kind}" data-online="{str(bool(live)).lower()}" data-terms="{escape(terms)}">\n'
+        f' data-kind="{kind}" data-online="{str(bool(live)).lower()}" data-website-status="{row["website_status"]}" data-terms="{escape(terms)}">\n'
         f'  <div class="project-top"><span class="project-badge {category}">{escape(badge)}</span>'
         f' <button class="star js-only" type="button" aria-pressed="false"'
         f' aria-label="{SCREEN_COPY["favorite"][lang]} {escape(name)}">☆</button></div>\n'
         f'  <h3><a href="{escape(live or row["url"])}" {OPEN_LINK}>{escape(name)}</a></h3>\n'
         f'{details}'
-        f'  <div class="project-foot"><span class="project-status">{escape(KINDS[kind][lang])}'
-        f'{" · " + escape(status) if kind != "unreviewed" else ""}</span>{live_link}'
-        f'<a class="project-action" href="{escape(row["url"])}" {OPEN_LINK}>GitHub</a></div>\n'
+        f'  <div class="project-foot"><span class="project-status">{escape(status)}</span>{links}</div>\n'
         f'</article>'
     )
 
@@ -199,7 +218,9 @@ def llms_text(site, online):
         "",
         "## Available online",
     ]
-    body.extend(f'- [{row["name"]}]({row["online_url"]}): {row["en"]}' for row in online)
+    for row in online:
+        description = row.get("website_title") if row["kind"] == "unreviewed" else row["en"]
+        body.append(f'- [{row["name"]}]({row["online_url"]}): {description or row["en"]}')
     return "\n".join(body) + "\n"
 
 
@@ -230,7 +251,10 @@ def favicon():
 
 def build(out=ROOT, site_url=PAGES_URL, preview=False):
     rows = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
-    validate_rows(rows)
+    website_checks = json.loads((ROOT / "website-audit.json").read_text(encoding="utf-8"))["entries"]
+    if set(website_checks) != {row["name"] for row in rows}:
+        raise ValueError("Website audit must cover the catalog exactly")
+    validate_rows(rows, website_checks)
     rows.sort(key=lambda row: (not bool(row.get("online_url")), not row.get("featured", False)))
     by_name = {row["name"]: row for row in rows}
     online = [row for row in rows if row.get("online_url")]

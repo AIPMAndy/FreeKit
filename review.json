@@ -41,5 +41,24 @@
     "FreeJSONL is hosted in the existing Pages source repository. The catalog makes no independent license claim for its hosted source.",
     "Public visibility alone does not establish an open-source license. Pending projects link to their public repositories.",
     "MDskill-Web's LICENSE is Apache-2.0. FreePhoto credits upstream MAZANOKE and uses GPL-3.0. Third-party material has its own terms."
-  ]
+  ],
+  "website_audit": {
+    "checked_at_utc": "2026-12-06T14:19:20Z",
+    "catalog_size": 142,
+    "counts": {
+      "verified": 83,
+      "source_only": 56,
+      "restricted": 0,
+      "pending": 3
+    },
+    "verified_entry_types": {
+      "tool": 21,
+      "guide": 50,
+      "site": 12
+    },
+    "previous_verified": 13,
+    "newly_recovered": 70,
+    "public_sources_reviewed": 142,
+    "evidence_file": "website-audit.json"
+  }
 }

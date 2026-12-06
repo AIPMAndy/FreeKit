@@ -17,8 +17,78 @@
 - [FreeToken](https://aipmandy.github.io/FreeToken/): AI API credit directory; provider quotas and eligibility vary.
 - [FreeWatermark](https://aipmandy.github.io/FreeWatermark/): Add text or logo watermarks to images in the browser.
 - [FreeJSONL](https://aipmandy.github.io/jsonl-validator/): Validate JSONL and NDJSON by line and convert to JSON while preserving large integers.
+- [FreeAcademia](https://aipmandy.github.io/FreeAcademia/): Research opportunity directory and AI-assisted workflows; eligibility varies.
 - [FreeDesign](https://aipmandy.github.io/inspiration/): Browse design inspiration, UI components and design systems for developers.
+- [FreeESP32](https://aipmandy.github.io/FreeESP32/): ESP32-S3 starter code, wiring and hardware tutorials.
+- [FreeNAS](https://aipmandy.github.io/FreeNAS/): NAS hardware, self-hosting, backups, security and AI agent playbook.
+- [LivePPT](https://aipmandy.github.io/LivePPT/): Agent skill for converting Markdown or README into interactive HTML slides.
 - [MDskill-Web](https://aipmandy.github.io/MDskill-Web/): Style Markdown with ready-made themes and copy formatted content to WeChat or export it.
+- [AI-Awareness-Club](https://aipmandy.github.io/AI-Awareness-Club/): AI醒觉社（AI Awareness Club）｜让 AI 成为利人利己的力量
+- [ai-china-content-commerce-handbook](https://aipmandy.github.io/ai-china-content-commerce-handbook/): AI 做中国内容电商｜免费保姆级开源实战教程
+- [ai-cross-border-ecommerce-playbook](https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/): AI 跨境电商赚钱实战手册 · AI 酋长 Andy
+- [ai-era-survival-guide](https://aipmandy.github.io/ai-era-survival-guide/): AI时代不被淘汰保姆级攻略｜AI酋长Andy
+- [ai-knowledge-paid-acquisition-handbook](https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/): 知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy
+- [aitoken](https://aipmandy.github.io/aitoken/): AI 会员选购指南（2026 年 12 月）｜aitoken
+- [andy-liquid](https://aipmandy.github.io/Andy-Video-Skill/skills/andy-liquid.html): andy-liquid · Andy-Video-Skill
+- [andy-manim-video](https://aipmandy.github.io/Andy-Video-Skill/skills/andy-manim-video.html): andy-manim-video · Andy-Video-Skill
+- [Andy-Video-Skill](https://aipmandy.github.io/Andy-Video-Skill/): Andy-Video-Skill | Open-Source Video Workflows
+- [AndyIPTest](https://aipmandy.github.io/AndyIPTest/): AndyIPTest — IP 检测、DNS 泄漏、网络环境工具导航
+- [AndyYoung](https://aipmandy.github.io/AndyYoung/): Andy 年轻秘法 · AndyYoung
+- [anthropic-claude-code-agent-handbook](https://aipmandy.github.io/anthropic-claude-code-agent-handbook/): Claude Code 中文教程：Agent 实践图鉴｜AI酋长Andy
+- [antigravity-guide](https://aipmandy.github.io/antigravity-guide/): Antigravity 保姆级实战教程｜AI 酋长 Andy
+- [chatgpt-income-handbook](https://aipmandy.github.io/chatgpt-income-handbook/): ChatGPT 商业实践手册｜从第一份服务到完整交付 · AI酋长Andy
+- [china-overseas-network-guide](https://aipmandy.github.io/china-overseas-network-guide/): 在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy
+- [chinese-international-student-ai-jobs](https://aipmandy.github.io/chinese-international-student-ai-jobs/): 中国留学生 AI 岗位求职保姆级攻略 · AI酋长Andy
+- [chinese-international-student-business-jobs](https://aipmandy.github.io/chinese-international-student-business-jobs/): 中国留学生商科岗位求职保姆级攻略 · AI酋长Andy
+- [chinese-international-student-career-guide](https://aipmandy.github.io/chinese-international-student-career-guide/): 中国留学生求职全局保姆级攻略 | AI酋长Andy
+- [chinese-international-student-product-jobs](https://aipmandy.github.io/chinese-international-student-product-jobs/): 中国留学生产品求职 · 实战工作台 | AI酋长Andy
+- [chinese-x-creators](https://aipmandy.github.io/chinese-x-creators/): 中文 X 创作者商业化图鉴：中文 X（推特）创作者收入与商业模式研究 | AI 酋长 Andy
+- [doubao-work-handbook](https://aipmandy.github.io/doubao-work-handbook/): 豆包工作保姆级实战攻略 · 从零开始让 AI 真正交付工作 | AI 酋长 Andy
+- [embodied-ai-product-manager-guide](https://aipmandy.github.io/embodied-ai-product-manager-guide/): 具身智能产品经理保姆级攻略｜AI酋长Andy
+- [fde-handbook](https://aipmandy.github.io/fde-handbook/): FDE 保姆级攻略 | AI 酋长 Andy
+- [FreeBody](https://aipmandy.github.io/FreeBody/): FreeBody — 人体 × Agent
+- [FreeCat](https://aipmandy.github.io/FreeCat/room.html): FreeCat — Stay a little
+- [FreeCloud](https://aipmandy.github.io/FreeCloud/): FreeCloud · 发现值得入手的云优惠
+- [FreeGEO](https://aipmandy.github.io/FreeGEO/): FreeGEO — AI 搜索增长工作台
+- [FreeGrant](https://aipmandy.github.io/FreeGrant/): FreeGrant | 中国创业者政策红利保姆级攻略
+- [FreeGroup](https://aipmandy.github.io/FreeGroup/): FreeGroup｜免费 AI 学习群入口，按主题选群直接加入
+- [FreeLaunch](https://aipmandy.github.io/FreeLaunch/): FreeLaunch · 发售工作台
+- [FreeLife](https://aipmandy.github.io/FreeLife/): FreeLife · 家庭消费省钱攻略
+- [FreeMacOn](https://aipmandy.github.io/FreeMacOn/): FreeMacOn — 合上 Mac，让 AI 继续工作。
+- [FreePublish](https://aipmandy.github.io/FreePublish/): FreePublish · 安全多平台内容审核与发布工作台｜AI 酋长 Andy
+- [FreeWealth](https://aipmandy.github.io/FreeWealth/): FreeWealth · 财富实验室
+- [Gemini-Canvas-Video-Kit](https://aipmandy.github.io/Gemini-Canvas-Video-Kit/): Gemini Canvas Video Kit · 一句话做完整视频
+- [gemini-handbook](https://aipmandy.github.io/gemini-handbook/): Gemini 保姆级实战攻略｜从零到能交付 · AI酋长Andy
+- [geo-handbook](https://aipmandy.github.io/geo-handbook/): GEO Handbook｜从零开始做 GEO · GEO Handbook
+- [github-income-handbook](https://aipmandy.github.io/github-income-handbook/): 用 GitHub 赚钱 · 从 0 到第一笔收入的保姆级攻略 | AI酋长Andy
+- [global-opportunity-radar](https://aipmandy.github.io/global-opportunity-radar/): 全球机会雷达 — 世界在变化，机会在哪里？
+- [GoodPaper](https://aipmandy.github.io/GoodPaper/): GoodPaper — 论文格式检查与基础自动排版｜AI 酋长 Andy
+- [google-ai-income-handbook](https://aipmandy.github.io/google-ai-income-handbook/): Google AI 赚钱保姆级实战攻略 · AI 酋长 Andy
+- [grok-bot-handbook](https://aipmandy.github.io/grok-bot-handbook/): Grok Bot 保姆级使用攻略｜26 章中文开源指南 · AI酋长Andy
+- [how-to-become-an-executive](https://aipmandy.github.io/how-to-become-an-executive/): 普通人成为高管保姆级指南｜AI酋长Andy
+- [how-to-earn-usd-from-china](https://aipmandy.github.io/how-to-earn-usd-from-china/): 中国人赚美金保姆级攻略｜海外获客、接单、收美元与税务｜AI酋长Andy
 - [how-to-get-offer](https://aipmandy.github.io/how-to-get-offer/): A 30-day guide to targeting roles, writing a résumé, interviewing and negotiating an offer.
 - [how-to-job-hop-and-raise-salary](https://aipmandy.github.io/how-to-job-hop-and-raise-salary/): Job-change guide with templates for role selection, interviews, offer comparison and resignation.
 - [how-to-survive-unemployment](https://aipmandy.github.io/how-to-survive-unemployment/): A China-focused unemployment handbook with sources for benefits, job search and cash flow.
+- [HowToBeAnAICreator](https://aipmandy.github.io/HowToBeAnAICreator/): 人人都能成为 AI 博主 · AI 酋长 Andy
+- [HowToMakeMoneyOnYouTube](https://aipmandy.github.io/HowToMakeMoneyOnYouTube/): YouTube 不露脸赚钱保姆级教程 | AI 酋长 Andy
+- [infj-career-growth-guide](https://aipmandy.github.io/infj-career-growth-guide/): INFJ 升职加薪必看书影音指南｜41 部电影、书籍与电视剧
+- [infj-high-salary-guide](https://aipmandy.github.io/infj-high-salary-guide/): INFJ 职场拿高薪保姆级攻略｜AI 酋长 Andy
+- [intj-growth-guide](https://aipmandy.github.io/intj-growth-guide/): INTJ 成长必看书影音图鉴｜AI 酋长 Andy
+- [intj-high-salary-guide](https://aipmandy.github.io/intj-high-salary-guide/): INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy
+- [local-business-ai-growth-handbook](https://aipmandy.github.io/local-business-ai-growth-handbook/): 免费教程首页 · 本地生意 AI 获客保姆级攻略
+- [muse-guide](https://aipmandy.github.io/muse-guide/): Muse 保姆级使用攻略 · AI 酋长 Andy
+- [NolanVideo](https://aipmandy.github.io/NolanVideo/): NolanVideo — 先做导演，再用 AI
+- [one-person-ai-income-guide](https://aipmandy.github.io/one-person-ai-income-guide/): 一个人，一台电脑，靠 AI 赚钱｜AI酋长Andy
+- [OpenAndy](https://aipmandy.github.io/OpenAndy/): OpenAndy · 把我自己开源
+- [OSWebsite](https://aipmandy.github.io/OSWebsite/): OSWebsite — Your corner of the internet, reimagined.
+- [rea-guide-cn](https://aipmandy.github.io/rea-guide-cn/): REA 逆向万物·保姆级攻略｜AI 酋长 Andy
+- [restaurant-ai-customer-acquisition-handbook](https://aipmandy.github.io/restaurant-ai-customer-acquisition-handbook/): 首页｜餐饮行业 AI 获客保姆级攻略
+- [seo-handbook](https://aipmandy.github.io/seo-handbook/): 从零做到可验证增长｜SEO保姆级教程
+- [sunxue-practical-guide](https://aipmandy.github.io/sunxue-practical-guide/): 孙学实操攻略 · AI 酋长 Andy
+- [threads-income-handbook](https://aipmandy.github.io/threads-income-handbook/): Threads 赚钱保姆级攻略 2026｜从零起号到真实成交 - AI酋长Andy
+- [wechat-account-launch-handbook](https://aipmandy.github.io/wechat-account-launch-handbook/): 微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy
+- [workbuddy-handbook](https://aipmandy.github.io/workbuddy-handbook/): WorkBuddy 从零到精通｜免费保姆级实战手册 · AI酋长Andy
+- [x-income-handbook](https://aipmandy.github.io/x-income-handbook/): X 赚钱保姆级攻略 2026 · AI酋长Andy
+- [xiaohongshu-income-handbook](https://aipmandy.github.io/xiaohongshu-income-handbook/): 小红书起号与变现：30天照做实操手册｜AI酋长Andy
+- [FreeLocalAI](https://aipmandy.github.io/FreeLocalAI/): Browse local AI models and shortlist them by use case and hardware budget.

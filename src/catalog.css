@@ -133,6 +133,7 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
 .icon-button { min-width: 2.75rem; min-height: 2.75rem; border: 0; border-radius: .6rem; background: transparent; color: var(--muted); font-size: 1.5rem; }
 .icon-button:hover { background: var(--tint); color: var(--brand); }
 .mobile-guide { display: none; }
+.storage-notice { margin-top: .6rem; padding-inline-start: .65rem; border-inline-start: 2px solid var(--brand); color: var(--ink); font-size: .9rem; }
 .coverage { margin-top: .8rem; color: var(--muted); font-size: .9rem; }
 
 .spotlight {

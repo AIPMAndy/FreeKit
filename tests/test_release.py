@@ -18,6 +18,8 @@ class Page(HTMLParser):
         super().__init__()
         self.lang = None
         self.cards = {}
+        self.card_actions = {}
+        self.card = None
         self.links = []
         self.robots = None
         self.schema = None
@@ -29,7 +31,11 @@ class Page(HTMLParser):
         if tag == "html":
             self.lang = attrs["lang"]
         if tag == "article" and "data-name" in attrs:
-            self.cards[attrs["data-name"]] = attrs
+            self.card = attrs["data-name"]
+            self.cards[self.card] = attrs
+            self.card_actions[self.card] = []
+        if self.card and tag == "a" and "project-action" in attrs.get("class", "").split():
+            self.card_actions[self.card].append(attrs)
         if tag == "link":
             self.links.append(attrs)
         if tag == "meta" and attrs.get("name") == "robots":
@@ -42,6 +48,8 @@ class Page(HTMLParser):
             self.schema = json.loads(data)
 
     def handle_endtag(self, tag):
+        if tag == "article":
+            self.card = None
         if tag == "script":
             self.in_schema = False
 
@@ -49,6 +57,7 @@ class Page(HTMLParser):
 class ReleaseTest(unittest.TestCase):
     def setUp(self):
         self.rows = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
+        self.website_checks = json.loads((ROOT / "website-audit.json").read_text(encoding="utf-8"))["entries"]
 
     def test_both_languages_expose_the_same_projects_and_canonicals(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -69,6 +78,14 @@ class ReleaseTest(unittest.TestCase):
                 self.assertIn('id="coverage" type="range"', source)
                 self.assertEqual(page.lang, lang)
                 self.assertSetEqual(set(page.cards), expected)
+                for row in self.rows:
+                    name = row["name"]
+                    actions = page.card_actions[name]
+                    self.assertEqual(page.cards[name]["data-website-status"], self.website_checks[name]["status"])
+                    expected_actions = [row["online_url"], row["url"]] if row.get("online_url") else [row["url"]]
+                    self.assertEqual([a["href"] for a in actions], expected_actions, name)
+                    self.assertIn("primary", actions[0]["class"].split())
+                    self.assertTrue(all("primary" not in a["class"].split() for a in actions[1:]))
                 self.assertEqual(
                     [link["href"] for link in page.links if link.get("rel") == "canonical"],
                     [PAGES_URL + subdir],
@@ -80,6 +97,9 @@ class ReleaseTest(unittest.TestCase):
                     expected_online,
                 )
                 self.assertIn("JSONL", page.cards["FreeJSONL"]["data-terms"])
+                self.assertEqual(page.cards["FreePublish"]["data-kind"], "tool")
+                self.assertEqual(page.cards["AI-Awareness-Club"]["data-kind"], "site")
+                self.assertEqual(page.cards["ai-era-survival-guide"]["data-kind"], "guide")
             sitemap = ElementTree.parse(out / "sitemap.xml")
             self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], [PAGES_URL, PAGES_URL + "en/"])
             self.assertTrue((out / "favicon.png").read_bytes().startswith(b"\x89PNG"))
@@ -95,9 +115,18 @@ class ReleaseTest(unittest.TestCase):
 
     def test_source_tool_is_separate_from_repository_inventory(self):
         hosted = next(row for row in self.rows if row.get("source_path"))
-        validate_rows([hosted])
+        validate_rows([hosted], self.website_checks)
         self.assertEqual(compare([], [hosted])["no_longer_eligible_or_missing"], [])
         with self.assertRaises(ValueError):
-            validate_rows([dict(hosted, source_path="../jsonl-validator")])
+            validate_rows([dict(hosted, source_path="../jsonl-validator")], self.website_checks)
         with self.assertRaises(ValueError):
-            validate_rows([dict(hosted, online_url="https://example.org/")])
+            validate_rows([dict(hosted, online_url="https://example.org/")], self.website_checks)
+
+    def test_link_needs_project_specific_page_evidence(self):
+        project = next(row for row in self.rows if row["name"] == "FreeLocalAI")
+        bad_check = {"FreeLocalAI": {"status": "verified", "selected": {
+            "http": 200, "final": project["online_url"], "type": project["entry_type"],
+            "title": "Generic template", "content_signal": "",
+        }}}
+        with self.assertRaises(ValueError):
+            validate_rows([project], bad_check)

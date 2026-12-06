@@ -18,8 +18,22 @@ KINDS = {
     "directory": ("资源库", "Directory"),
     "guide": ("指南", "Guide"),
     "skill": ("Skill", "Skill"),
-    "unreviewed": ("待复核", "Pending review"),
+    "site": ("项目站", "Project website"),
+    "unreviewed": ("未分类", "Uncategorized"),
 }
+
+WEBSITE_STATUS = {
+    "verified": ("入口已核验", "Public site verified"),
+    "source_only": ("仅源码", "Source only"),
+    "restricted": ("访问受限", "Access restricted"),
+    "pending": ("网站待核", "Site pending verification"),
+}
+ENTRY_ACTION = {
+    "tool": ("打开工具", "Open tool"),
+    "guide": ("在线阅读", "Read online"),
+    "site": ("访问网站", "Visit website"),
+}
+SOURCE_ACTION = ("查看源码", "View source")
 
 COPY = {
     "TITLE": ("FreeKit · 星觉科技免费工具与公开项目", "FreeKit | Free online tools and public projects by AI Chief Andy"),
@@ -53,13 +67,13 @@ COPY = {
     "GUIDE_INTRO": ("从三项常见任务开始，说明和操作入口都在这里。", "Start with a common task and open the tool that handles it."),
     "ONLINE_QUESTION": ("怎样找到可以直接打开的工具？", "How do I find projects I can open online?"),
     "ONLINE_ANSWER": (
-        "在类型筛选中选择「在线入口」。目录链接经过匿名访问检查，工具的具体操作和数据处理方式请查看项目说明。",
-        "Choose Available online in the Type filter. The catalog's direct links were checked without signing in. See each project for its workflow and data handling.",
+        "在类型筛选中选择「在线入口」。已核验的工具、官网和在线指南都会打开对应项目。各项目的具体操作和许可请查看原说明。",
+        "Choose Available online in the Type filter to see verified public tools, project websites and guides. See each project for its workflow and license.",
     ),
     "LICENSE_QUESTION": ("可以复用这些项目吗？", "Can I reuse these projects?"),
     "LICENSE_ANSWER": (
-        "查看每个项目仓库的许可证和内容授权。待复核条目提供公开仓库入口，适用条款以原项目为准。",
-        "Check the repository for its code license and any separate terms for content. Pending entries link to the public repository for review.",
+        "各项目的代码许可和内容授权以源码库中的说明为准。",
+        "Check each project’s repository for its code license and any separate terms for content.",
     ),
     "CONTACT_BODY": (
         "AI 酋长 Andy / 星觉科技。企业 AI 获客、项目合作或个人 AI 陪跑，可从官网了解服务，也可添加微信联系。",
@@ -94,6 +108,10 @@ SCREEN_COPY = {
     "results": COPY["RESULTS"],
     "favorite": ("收藏", "Favorite"),
     "unfavorite": ("取消收藏", "Remove favorite"),
+    "storageStatus": (
+        "浏览器存储不可用或收藏记录损坏，收藏或语言偏好仅在本次会话有效。原收藏记录会保留。",
+        "Browser storage is unavailable or saved favorites are invalid. Favorites or language settings are session-only. Invalid saved data is preserved.",
+    ),
     "copied": ("已复制微信号 AIPMAndy。", "Copied WeChat ID AIPMAndy."),
     "copyHelp": ("请手动复制微信号 AIPMAndy。", "Copy the WeChat ID AIPMAndy manually."),
 }
