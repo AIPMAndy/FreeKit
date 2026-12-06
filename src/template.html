@@ -39,7 +39,7 @@
     </div>
   </header>
 
-  <main class="wrap" id="main">
+  <main class="wrap" id="main" tabindex="-1">
     <div class="hero">
       <section class="hero-main" aria-labelledby="page-title">
         <p class="maker">@@MAKER@@</p>
@@ -57,8 +57,8 @@
         <div class="brand-entries" role="group" aria-label="@@OFFICIAL_LINKS@@">
           <div class="wechat-entry" data-wechat>
             <span>@@WECHAT@@ <code>AIPMAndy</code></span>
-            <button class="small-button js-only" type="button" aria-label="@@COPY@@">@@COPY_SHORT@@</button>
-            <span class="copy-feedback" role="status"></span>
+            <button class="small-button js-only" type="button" aria-label="@@COPY@@" aria-describedby="hero-copy-status">@@COPY_SHORT@@</button>
+            <span class="copy-feedback" id="hero-copy-status" role="status"></span>
           </div>
           <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">@@PERSONAL_SITE@@</a>
           <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@COMPANY_SITE@@</a>
@@ -147,8 +147,8 @@
         <p>@@CONTACT_BODY@@</p>
         <div class="wechat-entry" data-wechat>
           <span>@@WECHAT@@ <code>AIPMAndy</code></span>
-          <button class="small-button js-only" type="button">@@COPY@@</button>
-          <span class="copy-feedback" role="status"></span>
+          <button class="small-button js-only" type="button" aria-describedby="footer-copy-status">@@COPY@@</button>
+          <span class="copy-feedback" id="footer-copy-status" role="status"></span>
         </div>
       </div>
       <nav class="official-links" aria-label="@@OFFICIAL_LINKS@@">

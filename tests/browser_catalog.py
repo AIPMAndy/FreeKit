@@ -11,6 +11,8 @@ from threading import Thread
 
 from playwright.sync_api import expect, sync_playwright
 
+from live_catalog import verify_files
+
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
 TOTAL = len(ROWS)
@@ -33,6 +35,8 @@ def test_layout(browser, url, width):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     page.keyboard.press("Tab")
     expect(page.locator(".skip")).to_be_focused()
+    page.keyboard.press("Enter")
+    expect(page.locator("#main")).to_be_focused()
     page.keyboard.press("Control+k")
     expect(page.locator("#q")).to_be_focused()
     page.locator("#q").fill(FIRST["name"])
@@ -91,23 +95,107 @@ def test_storage(browser, url, mode):
     print(f"PASS {mode} storage warning, session favorites and language navigation")
 
 
+def test_legacy_favorites(browser, url):
+    fixture = ROOT / "tests/fixtures/legacy-favorites-v02.json"
+    snapshot = json.loads(fixture.read_text(encoding="utf-8"))
+    keys = set(snapshot["keys"])
+    assert len(snapshot["keys"]) == len(keys) == 138
+    ctx = browser.new_context()
+    page = ctx.new_page()
+    page.goto(url)
+    # Seed the exact JSON array stored by public v0.2, then boot the new page.
+    page.evaluate(
+        """(snapshot) => {
+            localStorage.setItem(snapshot.storage_key, JSON.stringify(snapshot.keys));
+        }""",
+        snapshot,
+    )
+    page.reload()
+    saved = page.locator('.project:has(.star[aria-pressed="true"])')
+    expect(saved).to_have_count(138)
+    assert set(saved.evaluate_all("(cards) => cards.map(card => card.dataset.name)")) == keys
+    page.locator("#favorites").click()
+    expect(page.locator(".project:visible")).to_have_count(138)
+    page.locator("#language").click()
+    expect(page.locator("html")).to_have_attribute("lang", "en")
+    expect(page.locator(".project:visible")).to_have_count(138)
+    assert set(saved.evaluate_all("(cards) => cards.map(card => card.dataset.name)")) == keys
+    original = page.evaluate("(key) => JSON.parse(localStorage.getItem(key))", snapshot["storage_key"])
+    assert original == snapshot["keys"]
+
+    page.locator('.project[data-name="FreeCover"] .star').click()
+    expect(page.locator(".project:visible")).to_have_count(137)
+    page.reload()
+    expect(saved).to_have_count(137)
+    assert set(saved.evaluate_all("(cards) => cards.map(card => card.dataset.name)")) == keys - {"FreeCover"}
+    ctx.close()
+    print("PASS v0.2 favorites: 138/138 restored across locales, changes retained after refresh")
+
+
+def test_clipboard(browser, url):
+    ctx = browser.new_context(permissions=["clipboard-read", "clipboard-write"])
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    for suffix, expected in (
+        ("", ("复制微信号", "已复制微信号 AIPMAndy。", "请手动复制微信号 AIPMAndy。")),
+        ("en/", ("Copy WeChat ID", "Copied WeChat ID AIPMAndy.", "Copy the WeChat ID AIPMAndy manually.")),
+    ):
+        page.goto(url + suffix)
+        section = page.locator(".brand-entries [data-wechat]")
+        button = section.get_by_role("button", name=expected[0], exact=True)
+        status = section.get_by_role("status")
+        expect(button).to_have_attribute("aria-describedby", "hero-copy-status")
+        expect(status).to_have_attribute("id", "hero-copy-status")
+        button.press("Enter")
+        expect(status).to_have_text(expected[1])
+        expect(button).to_be_focused()
+        assert page.evaluate("() => navigator.clipboard.readText()") == "AIPMAndy"
+
+        # A block with no return value installs the rejection for the next click.
+        page.evaluate(
+            """() => {
+                navigator.clipboard.writeText = async () => { throw new Error('denied'); };
+                document.execCommand = () => false;
+            }"""
+        )
+        button.press("Enter")
+        expect(status).to_have_text(expected[2])
+        expect(button).to_be_focused()
+        assert page.evaluate("() => getSelection().toString()") == "AIPMAndy"
+
+        footer_button = page.locator("footer [data-wechat] button")
+        expect(footer_button).to_have_attribute("aria-describedby", "footer-copy-status")
+        footer_button.press("Enter")
+        expect(page.locator("#footer-copy-status")).to_have_text(expected[2])
+        expect(footer_button).to_be_focused()
+
+    assert not errors, errors
+    ctx.close()
+    print("PASS WeChat: native clipboard success, denied fallback, live feedback and keyboard focus in both languages")
+
+
 def main():
-    generated = [ROOT / "index.html", ROOT / "en/index.html"]
+    generated = [ROOT / path for path in ("index.html", "en/index.html", "sitemap.xml", "llms.txt", "favicon.png")]
     before = [file.read_bytes() for file in generated]
     subprocess.run([sys.executable, "-B", str(ROOT / "scripts/build.py")], check=True)
-    assert before == [file.read_bytes() for file in generated], "Generated pages differ from source"
+    assert before == [file.read_bytes() for file in generated], "Generated output differs from the checkout"
     handler = functools.partial(QuietHandler, directory=str(ROOT))
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
             url = f"http://127.0.0.1:{server.server_port}/"
+            verify_files(url)
+            print(f"PASS isolated directory: {TOTAL} projects, {ONLINE} verified online entries")
             with sync_playwright() as pw:
                 browser = pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
                 for width in (320, 390, 1280):
                     test_layout(browser, url, width)
                 for mode in ("blocked", "corrupt"):
                     test_storage(browser, url, mode)
+                test_legacy_favorites(browser, url)
+                test_clipboard(browser, url)
                 browser.close()
         finally:
             server.shutdown()

@@ -4,13 +4,15 @@ import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from unittest.mock import patch
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from audit_catalog import compare
-from build import PAGES_URL, build, validate_rows
+from build import ANDY_URL, AUDIT_FILE, PAGES_URL, build, validate_rows
+from package import package
 
 
 class Page(HTMLParser):
@@ -22,6 +24,8 @@ class Page(HTMLParser):
         self.card = None
         self.links = []
         self.robots = None
+        self.author = None
+        self.og_url = None
         self.schema = None
         self.in_schema = False
         self.feed(html)
@@ -38,8 +42,13 @@ class Page(HTMLParser):
             self.card_actions[self.card].append(attrs)
         if tag == "link":
             self.links.append(attrs)
-        if tag == "meta" and attrs.get("name") == "robots":
-            self.robots = attrs["content"]
+        if tag == "meta":
+            if attrs.get("name") == "robots":
+                self.robots = attrs["content"]
+            if attrs.get("name") == "author":
+                self.author = attrs["content"]
+            if attrs.get("property") == "og:url":
+                self.og_url = attrs["content"]
         if tag == "script" and attrs.get("type") == "application/ld+json":
             self.in_schema = True
 
@@ -69,6 +78,10 @@ class ReleaseTest(unittest.TestCase):
                 source = (out / subdir / "index.html").read_text(encoding="utf-8")
                 page = Page(source)
                 self.assertEqual(page.robots, "index,follow")
+                self.assertEqual(page.og_url, PAGES_URL + subdir)
+                self.assertEqual(page.schema["author"]["url"], ANDY_URL)
+                self.assertEqual(page.author, page.schema["author"]["name"])
+                self.assertEqual(page.schema["citation"], PAGES_URL + AUDIT_FILE)
                 hero = source.split('<section class="hero-main"', 1)[1].split("</section>", 1)[0]
                 self.assertIn("AIPMAndy</code>", hero)
                 self.assertIn('href="https://metaver.vip/"', hero)
@@ -103,6 +116,7 @@ class ReleaseTest(unittest.TestCase):
             sitemap = ElementTree.parse(out / "sitemap.xml")
             self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], [PAGES_URL, PAGES_URL + "en/"])
             self.assertTrue((out / "favicon.png").read_bytes().startswith(b"\x89PNG"))
+            self.assertEqual((out / AUDIT_FILE).read_bytes(), (ROOT / AUDIT_FILE).read_bytes())
 
     def test_preview_does_not_emit_production_indexing_signals(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -112,6 +126,37 @@ class ReleaseTest(unittest.TestCase):
             self.assertEqual(page.robots, "noindex,nofollow")
             self.assertIsNone(page.schema)
             self.assertFalse((out / "sitemap.xml").exists())
+
+    def test_default_and_nested_deployment_packages(self):
+        with tempfile.TemporaryDirectory() as tmp, patch("package.ROOT", Path(tmp)):
+            out = Path(tmp) / "dist"
+            package()
+            home = Page((out / "index.html").read_text(encoding="utf-8"))
+            self.assertEqual(home.schema["url"], PAGES_URL)
+            self.assertTrue((out / "sitemap.xml").exists())
+            self.assertFalse((out / "robots.txt").exists())
+
+            alternative = "https://example.org/"
+            package(alternative)
+            self.assertIn(f"Sitemap: {alternative}sitemap.xml", (out / "robots.txt").read_text())
+            en = Page((out / "en/index.html").read_text(encoding="utf-8"))
+            self.assertEqual(en.schema["url"], alternative + "en/")
+            self.assertEqual(en.schema["citation"], alternative + AUDIT_FILE)
+
+            package(preview=True)
+            for file in ("robots.txt", "sitemap.xml", AUDIT_FILE):
+                self.assertFalse((out / file).exists())
+
+    def test_alternative_base_cannot_close_the_json_ld_script(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            base = "https://example.org/</script>/"
+            build(out, base)
+            html = (out / "index.html").read_text(encoding="utf-8")
+            page = Page(html)
+            self.assertEqual(page.schema["url"], base)
+            self.assertEqual(page.og_url, base)
+            self.assertIn(r"\u003c/script>", html)
 
     def test_source_tool_is_separate_from_repository_inventory(self):
         hosted = next(row for row in self.rows if row.get("source_path"))

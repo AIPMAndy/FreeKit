@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Package a preview or a static deployment for a configured HTTPS URL."""
+"""Package a preview or a static deployment, defaulting to the official Pages URL."""
 
 import argparse
 import os
 from urllib.parse import urlsplit
 
-from build import ROOT, build, public_base
+from build import AUDIT_FILE, PAGES_URL, ROOT, build, public_base
 
 HEADERS = """/*
   X-Content-Type-Options: nosniff
@@ -15,7 +15,8 @@ HEADERS = """/*
 """
 
 
-def package(site, preview):
+def package(site=PAGES_URL, preview=False):
+    site = public_base(site) if site and not preview else None
     out = ROOT / "dist"
     build(out, site, preview)
     if site and not preview and urlsplit(site).path == "/":
@@ -25,6 +26,7 @@ def package(site, preview):
         (out / "robots.txt").unlink(missing_ok=True)
     if preview or not site:
         (out / "sitemap.xml").unlink(missing_ok=True)
+        (out / AUDIT_FILE).unlink(missing_ok=True)
     (out / "_headers").write_text(HEADERS, encoding="utf-8")
     (out / ".nojekyll").touch()
 
@@ -34,5 +36,4 @@ if __name__ == "__main__":
     parser.add_argument("--preview", action="store_true", help="Build a noindex candidate for local QA")
     args = parser.parse_args()
     configured = os.environ.get("FREEKIT_SITE_URL", "").strip()
-    site = public_base(configured) if configured and not args.preview else None
-    package(site, args.preview)
+    package(configured or PAGES_URL, args.preview)

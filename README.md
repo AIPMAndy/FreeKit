@@ -47,12 +47,14 @@ FreeKit 目录仓当前无单独 LICENSE。项目的代码许可与内容授权�
 
 GitHub Pages 已使用本仓的 `main` 分支和根目录。根目录生成文件的 canonical 为当前 Pages 地址。GitHub Pages 项目受站点根目录的 robots.txt 管理，页面本身声明可索引；项目站点地图包含中英两个入口。合并候选会触发 Pages 发布，应在发布后重新核对双语页面、站点地图和匿名访问。
 
-为已授权的其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。
+默认打包使用现有 GitHub Pages 地址。为已授权的其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。
 
 ```sh
 FREEKIT_SITE_URL=https://freekit.andyaipm.chatgpt.site/ python3 -B scripts/package.py
 ```
 
 独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口是 GitHub Pages。现有 Sites 的 `/robots.txt` 和 `/sitemap.xml` 在匿名核验中均返回首页 HTML，正式索引使用 Pages。
+
+上线后的独立核验可从获准发布的提交运行 `python3 -B tests/live_catalog.py`。它逐字节比对匿名访问的中英文首页、站点地图和核验记录，并检查 origin 根目录的 robots 响应。候选 CI 在本地测试服务器运行相同的文件比对和浏览器回归。
 
 AI 酋长 Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`

@@ -20,6 +20,8 @@ PAGES_URL = "https://aipmandy.github.io/FreeKit/"
 REPO_ROOT = "https://github.com/AIPMAndy/"
 COMPANY_URL = "https://www.a6no1.cn/"
 ANDY_URL = "https://metaver.vip/"
+AUTHOR_NAMES = ("AI 酋长 Andy", "AI Chief Andy")
+AUDIT_FILE = "website-audit.json"
 LANGUAGES = (("zh-CN", "", "zh_CN"), ("en", "en/", "en_US"))
 KEY = re.compile(r"[A-Za-z0-9._-]+")
 PLACEHOLDER = re.compile(r"@@([A-Z_]+)@@")
@@ -150,6 +152,12 @@ def seo_head(site, lang, online, preview):
         return robots
     code, suffix, _ = LANGUAGES[lang]
     url = site + suffix
+    author = {
+        "@type": "Person",
+        "name": AUTHOR_NAMES[lang],
+        "url": ANDY_URL,
+        "sameAs": [REPO_ROOT.rstrip("/")],
+    }
     alternatives = "\n  ".join(
         f'<link rel="alternate" hreflang="{alt}" href="{escape(site + path)}">'
         for alt, path, _ in LANGUAGES
@@ -161,13 +169,14 @@ def seo_head(site, lang, online, preview):
         "name": COPY["TITLE"][lang],
         "description": COPY["DESCRIPTION"][lang],
         "inLanguage": code,
+        "author": author,
+        "citation": site + AUDIT_FILE,
         "isPartOf": {"@type": "WebSite", "name": "FreeKit", "url": site},
         "publisher": {
             "@type": "Organization",
             "name": ("星觉科技", "Xingjue Technology")[lang],
             "url": COMPANY_URL,
-            "founder": {"@type": "Person", "name": ("AI 酋长 Andy", "AI Chief Andy")[lang],
-                        "url": ANDY_URL, "sameAs": [REPO_ROOT.rstrip("/")]},
+            "founder": author,
         },
         "mainEntity": {
             "@type": "ItemList",
@@ -183,6 +192,7 @@ def seo_head(site, lang, online, preview):
         f'{robots}\n  <link rel="canonical" href="{escape(url)}">\n  {alternatives}\n  '
         f'<link rel="alternate" hreflang="x-default" href="{escape(site)}">\n  '
         f'<meta property="og:url" content="{escape(url)}">\n  '
+        f'<meta name="author" content="{escape(author["name"])}">\n  '
         f'<meta property="og:locale:alternate" content="{LANGUAGES[1 - lang][2]}">\n  '
         f'<script type="application/ld+json">{json_script(schema)}</script>'
     )
@@ -251,7 +261,9 @@ def favicon():
 
 def build(out=ROOT, site_url=PAGES_URL, preview=False):
     rows = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
-    website_checks = json.loads((ROOT / "website-audit.json").read_text(encoding="utf-8"))["entries"]
+    audit_path = ROOT / AUDIT_FILE
+    audit_bytes = audit_path.read_bytes()
+    website_checks = json.loads(audit_bytes)["entries"]
     if set(website_checks) != {row["name"] for row in rows}:
         raise ValueError("Website audit must cover the catalog exactly")
     validate_rows(rows, website_checks)
@@ -295,6 +307,8 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         page.write_text(PLACEHOLDER.sub(lambda match: values[match[1]], template), encoding="utf-8")
     if site:
         (out / "sitemap.xml").write_text(sitemap(site), encoding="utf-8")
+        if (out / AUDIT_FILE).resolve() != audit_path:
+            (out / AUDIT_FILE).write_bytes(audit_bytes)
     (out / "llms.txt").write_text(llms_text(site, online), encoding="utf-8")
     (out / "favicon.png").write_bytes(favicon())
     print(f"Built two language pages, {len(rows)} projects, {len(online)} public links")
