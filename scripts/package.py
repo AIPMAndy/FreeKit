@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deployment-only directory. Canonical URL is optional, never guessed."""
+"""Build a deployment-only directory. Use the official Pages canonical unless an alternative is explicitly configured."""
 import html, os, shutil, subprocess, sys
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -18,7 +18,7 @@ if base:
  # Replace the existing official canonical and structured-data URL together.
  s=s.replace('rel="canonical" href="https://aipmandy.github.io/FreeKit/"',f'rel="canonical" href="{escaped}"').replace('property="og:url" content="https://aipmandy.github.io/FreeKit/"',f'property="og:url" content="{escaped}"')
  import json
- s=s.replace('"url":"https://aipmandy.github.io/FreeKit/"','"url":'+json.dumps(base))
+ s=s.replace('"url":"https://aipmandy.github.io/FreeKit/"','"url":'+json.dumps(base).replace('<', '\\u003c'))
 
  (site/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{escaped}</loc></url></urlset>\n')
  # robots.txt is authoritative only when placed at origin root, not GitHub project subpaths.
