@@ -18,11 +18,11 @@ python3 -m http.server 8000
 
 The catalog lives in `projects.json`, the page template in `src/template.html`. Run `python3 tests/test_catalog.py` to test the listing eligibility rules. Run `python3 scripts/audit_catalog.py` to compare the catalog against public repositories; changes are review-only and are not published automatically.
 
-Run the reproducible browser regression with `python3 -m pip install playwright==1.51.0`, `python3 -m playwright install chromium`, then `python3 tests/browser_catalog.py`. It rebuilds the actual catalog and checks keyboard, search, filters, favorites, storage failures, language, and 360/390/1280px layouts. It is not a production or real-device audit.
+Run the reproducible browser regression with `python3 -m pip install playwright==1.51.0`, `python3 -m playwright install chromium`, then `python3 tests/browser_catalog.py`. It rebuilds the actual catalog and checks keyboard, search, filters, favorites, storage failures, language, and 360/390/1280px layouts. This default run is a local-file test, not a real-device audit. For the published Pages site, run `FREEKIT_LIVE=1 python3 tests/browser_catalog.py` against a checkout of the deployed commit. The live mode waits for HTTP 200 and exact SHA-256 matches for the homepage, project data and review evidence, then repeats the browser checks against the deployed homepage (including response byte comparison). The main-branch CI runs both modes. A successful deployment alone is not proof that the public URL serves the intended bytes.
 
 ## Publish
 
-For the first release, use the dedicated repository's Settings → Pages → Deploy from a branch → main → /(root). The checked-in `index.html` and `.nojekyll` require no server, external package or build action. The proposed GitHub Pages address is https://aipmandy.github.io/FreeKit/; confirm publication and HTTP behavior before promoting it.
+For the first release, use the dedicated repository's Settings → Pages → Deploy from a branch → main → /(root). The checked-in `index.html` and `.nojekyll` require no server, external package or build action. The Pages deployment log for [ab54ffa](https://github.com/AIPMAndy/FreeKit/actions/runs/47638128643) reports https://aipmandy.github.io/FreeKit/ as the environment URL. Public HTTP and browser validation is tracked separately in the catalog CI; do not infer it from the deployment status alone.
 
 Alternatively, run `python3 scripts/package.py` to generate `dist/` for a separately authorized static host. Set FREEKIT_SITE_URL only to the actual deployment URL to generate canonical metadata and a sitemap.
 
