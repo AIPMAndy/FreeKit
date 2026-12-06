@@ -2,14 +2,14 @@
   "checked_at_utc": "2026-12-06T14:19:20Z",
   "scope_base": "ceb6c9ec8ffb2c9c6403f25809bed395cceecf0d",
   "upstream_catalog_behavior": "ab54ffad9c2c9cf83290c5437321953bfbafb2b6",
-  "catalog_size": 142,
+  "catalog_size": 144,
   "owner_public_repositories_observed": 151,
-  "public_sources_reviewed": 142,
-  "anonymous_url_checks": 160,
+  "public_sources_reviewed": 144,
+  "anonymous_url_checks": 162,
   "chromium_confirmations": 12,
   "counts": {
     "verified": 83,
-    "source_only": 56,
+    "source_only": 58,
     "restricted": 0,
     "pending": 3
   },
@@ -30,7 +30,7 @@
     ],
     "github_pages": {
       "enabled_in_scope": 77,
-      "deployment_api_checks": 9
+      "deployment_api_checks": 11
     },
     "sites": "Available public FreeDesign and student-guide Sites mirrors were checked."
   },
@@ -4956,6 +4956,116 @@
           "Pages host source tree"
         ]
       }
+    },
+    "Apple-Style-Video-Skill": {
+      "repository": "https://github.com/AIPMAndy/Apple-Style-Video-Skill",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/Apple-Style-Video-Skill/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "0120a353e0b11a410482be37bc2ccb7edd12240a68125e6fc981852950c3ee1f"
+      },
+      "additional_source_files": {
+        "LICENSE": {
+          "url": "https://github.com/AIPMAndy/Apple-Style-Video-Skill/blob/main/LICENSE",
+          "sha256": "42b278fd30af44b439664bb0f6f83a3fbb3c3974254704d0db9ce801f8cece6e",
+          "http": 200,
+          "bytes": 1061,
+          "mit": true
+        },
+        "SKILL.md": {
+          "url": "https://github.com/AIPMAndy/Apple-Style-Video-Skill/blob/main/SKILL.md",
+          "sha256": "5ad81abd80c15d6b3afdd38f6043ffb06b883389e99b1fc8461dedf9920db677",
+          "http": 200,
+          "bytes": 9283
+        }
+      },
+      "deployment_review": {
+        "url": "https://api.github.com/repos/AIPMAndy/Apple-Style-Video-Skill/deployments?per_page=5",
+        "http": 200,
+        "deployments": 0
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/Apple-Style-Video-Skill/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "README 与 SKILL.md 可读。作者官网、社媒和通用技能规范为参考或品牌入口，未找到独立项目站。"
+    },
+    "FreeFootage": {
+      "repository": "https://github.com/AIPMAndy/FreeFootage",
+      "repo_homepage": null,
+      "pages_enabled": false,
+      "source_review": {
+        "url": "https://github.com/AIPMAndy/FreeFootage/blob/main/README.md",
+        "http": 200,
+        "kind": "readme",
+        "sha256": "80d8a9c3b4f684530156f9aa4017e69e8dacc2fa574d11e3fc70993e4ece6c7f"
+      },
+      "additional_source_files": {
+        "LICENSE": {
+          "url": "https://github.com/AIPMAndy/FreeFootage/blob/main/LICENSE",
+          "sha256": "746cc47c77c366f5b062a1a013d433e026d0d5a7b35fe98bdc3a72ba91cc2b93",
+          "http": 200,
+          "bytes": 1081,
+          "mit": true
+        },
+        "freefootage/__main__.py": {
+          "url": "https://github.com/AIPMAndy/FreeFootage/blob/main/freefootage/__main__.py",
+          "sha256": "64198e8135688d1457f94eb956491a93482dc8cdeafeaa60e85ac96c1bc0c264",
+          "http": 200,
+          "bytes": 1300
+        },
+        "freefootage/mcp.py": {
+          "url": "https://github.com/AIPMAndy/FreeFootage/blob/main/freefootage/mcp.py",
+          "sha256": "62750e7aafdfa934ee2d36f78ad38f267412f802cf9b47bc0cc830989a51c4b6",
+          "http": 200,
+          "bytes": 3992
+        }
+      },
+      "deployment_review": {
+        "url": "https://api.github.com/repos/AIPMAndy/FreeFootage/deployments?per_page=5",
+        "http": 200,
+        "deployments": 0
+      },
+      "observed": [
+        {
+          "url": "https://aipmandy.github.io/FreeFootage/",
+          "from": [
+            "GitHub Pages URL check"
+          ],
+          "http": 404
+        }
+      ],
+      "status": "source_only",
+      "note": "README、命令行与 MCP 源码可读。Wikimedia Commons 是素材上游，现有使用方式为本地，未找到独立网站。"
     }
+  },
+  "inventory_changes": {
+    "catalog_at_start": 142,
+    "added_source_only": [
+      "Apple-Style-Video-Skill",
+      "FreeFootage"
+    ],
+    "excluded_new_repositories": [
+      {
+        "repository": "https://github.com/AIPMAndy/FreeAIWorld",
+        "contents_api": "https://api.github.com/repos/AIPMAndy/FreeAIWorld/contents",
+        "contents_http": 200,
+        "files": [
+          ".gitignore"
+        ],
+        "pages_url": "https://aipmandy.github.io/FreeAIWorld/",
+        "pages_http": 404,
+        "reason": "Repository contains only a .gitignore file."
+      }
+    ]
   }
 }

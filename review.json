@@ -44,10 +44,10 @@
   ],
   "website_audit": {
     "checked_at_utc": "2026-12-06T14:19:20Z",
-    "catalog_size": 142,
+    "catalog_size": 144,
     "counts": {
       "verified": 83,
-      "source_only": 56,
+      "source_only": 58,
       "restricted": 0,
       "pending": 3
     },
@@ -58,7 +58,14 @@
     },
     "previous_verified": 13,
     "newly_recovered": 70,
-    "public_sources_reviewed": 142,
-    "evidence_file": "website-audit.json"
+    "public_sources_reviewed": 144,
+    "evidence_file": "website-audit.json",
+    "added_source_only": [
+      "Apple-Style-Video-Skill",
+      "FreeFootage"
+    ],
+    "excluded_since_catalog_snapshot": {
+      "FreeAIWorld": "Repository contains only a .gitignore file."
+    }
   }
 }

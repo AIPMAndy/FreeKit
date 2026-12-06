@@ -2912,5 +2912,50 @@
     "website_status": "verified",
     "entry_type": "tool",
     "website_title": "JSONL Validator & Lossless JSON Converter | FreeJSONL"
+  },
+  {
+    "name": "Apple-Style-Video-Skill",
+    "category": "design",
+    "zh": "用移情、聚焦和印象三个步骤写产品视频简报、分镜和审片清单。",
+    "en": "Develop a product-video brief, shot plan and review checklist for an AI agent.",
+    "url": "https://github.com/AIPMAndy/Apple-Style-Video-Skill",
+    "featured": false,
+    "description_status": "readme_reviewed",
+    "online_status": "no_verified_url",
+    "kind": "skill",
+    "license": "MIT",
+    "reviewed_on": "2026-12-06",
+    "tags": [
+      "产品视频",
+      "分镜",
+      "审片清单",
+      "storyboard",
+      "product video"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "source_only"
+  },
+  {
+    "name": "FreeFootage",
+    "category": "design",
+    "zh": "通过本地命令行或 MCP 搜索 Wikimedia Commons 视频素材，查看许可、作者和署名信息。",
+    "en": "Search Wikimedia Commons stock video from a local CLI or MCP server and verify licensing and attribution.",
+    "url": "https://github.com/AIPMAndy/FreeFootage",
+    "featured": false,
+    "description_status": "readme_reviewed",
+    "online_status": "no_verified_url",
+    "kind": "tool",
+    "license": "MIT",
+    "reviewed_on": "2026-12-06",
+    "tags": [
+      "视频素材",
+      "许可核验",
+      "素材搜索",
+      "stock video",
+      "Wikimedia Commons",
+      "MCP"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "source_only"
   }
 ]

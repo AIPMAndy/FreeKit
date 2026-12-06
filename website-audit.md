@@ -1,14 +1,16 @@
 # FreeKit 公开入口逐项核验
 
-核验时间 2026-12-06T14:19:20Z。范围为原候选的 142 个项目。共读取 142 个公开 README 或托管源码，匿名检查 160 个候选 URL。
+核验时间 2026-12-06T14:19:20Z。从原候选的 142 个项目逐项复核，并补入两个有源码和许可的新公开仓库。目录共 144 项，读取了 144 个公开 README 或托管源码，匿名检查目录内的 162 个候选 URL。
 
 已核验 83 个项目入口（21 个网页工具、50 个在线阅读页、12 个项目站）。原候选 13 个入口均保留，新增 70 个项目直达入口。
 
-仅源码 56 项，待核 3 项，明确访问受限 0 项。一个项目计一个主入口。Sites 镜像和项目子页单独记录，按同一项目归并。
+仅源码 58 项，待核 3 项，明确访问受限 0 项。一个项目计一个主入口。Sites 镜像和项目子页单独记录，按同一项目归并。
 
 用仓库主页字段、README、GitHub Pages 开启标记及重点部署记录、托管源与两张 sitemap、现有公开 Sites 交叉定位。通过匿名 GET 核对最终页的项目归属、标题与正文。动态页面和有待判断的项目另用 Chromium 验证。技能介绍页和在线指南使用各自的入口类型。仓库资料、参考教程、社媒、状态徽章和无关跳转仅作线索。
 
 候选的所有卡片保留源码入口。逐项候选 URL、最终响应与内容信号可读回 [website-audit.json](website-audit.json)。本轮确认落地页可匿名打开及正文归属，并实际渲染 12 个外部页面。各外部项目的完整功能留待单独验收。
+
+同期 151 个公开仓库与目录的边界亦已核对。Apple-Style-Video-Skill 和 FreeFootage 有实际源码、使用说明及 MIT 许可，作为源码条目加入。FreeAIWorld 当时只有 `.gitignore`，不入目录。[仓库内容](https://api.github.com/repos/AIPMAndy/FreeAIWorld/contents)
 
 ## 候选版浏览器验收
 
@@ -166,6 +168,8 @@
 | [youzi-trading-skill](https://github.com/AIPMAndy/youzi-trading-skill) | [已读](https://github.com/AIPMAndy/youzi-trading-skill/blob/main/README.md) | [404](https://aipmandy.github.io/youzi-trading-skill/) |
 | [FreeBuffett](https://github.com/AIPMAndy/FreeBuffett) | [已读](https://github.com/AIPMAndy/FreeBuffett/blob/main/README.md) | [404](https://aipmandy.github.io/FreeBuffett/) |
 | [FreeSiteFactory](https://github.com/AIPMAndy/FreeSiteFactory) | [已读](https://github.com/AIPMAndy/FreeSiteFactory/blob/main/README.md) | [404](https://aipmandy.github.io/FreeSiteFactory/) |
+| [Apple-Style-Video-Skill](https://github.com/AIPMAndy/Apple-Style-Video-Skill) | [已读](https://github.com/AIPMAndy/Apple-Style-Video-Skill/blob/main/README.md) | [Pages 404](https://aipmandy.github.io/Apple-Style-Video-Skill/) · [无部署](https://api.github.com/repos/AIPMAndy/Apple-Style-Video-Skill/deployments?per_page=5) |
+| [FreeFootage](https://github.com/AIPMAndy/FreeFootage) | [已读](https://github.com/AIPMAndy/FreeFootage/blob/main/README.md) | [Pages 404](https://aipmandy.github.io/FreeFootage/) · [无部署](https://api.github.com/repos/AIPMAndy/FreeFootage/deployments?per_page=5) |
 
 ## 待核的候选
 
