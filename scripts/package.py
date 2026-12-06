@@ -15,10 +15,16 @@ if base:
  if u.scheme!='https' or not u.hostname or u.username or u.password or u.query or u.fragment:raise SystemExit('FREEKIT_SITE_URL must be the configured public HTTPS base URL')
  base=base.rstrip('/')+'/'
  escaped=html.escape(base,quote=True)
- s=s.replace('</head>',f'<link rel="canonical" href="{escaped}"><meta property="og:url" content="{escaped}"></head>')
+ # Replace the existing official canonical and structured-data URL together.
+ s=s.replace('rel="canonical" href="https://aipmandy.github.io/FreeKit/"',f'rel="canonical" href="{escaped}"').replace('property="og:url" content="https://aipmandy.github.io/FreeKit/"',f'property="og:url" content="{escaped}"')
+ import json
+ s=s.replace('"url":"https://aipmandy.github.io/FreeKit/"','"url":'+json.dumps(base))
+
  (site/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{escaped}</loc></url></urlset>\n')
  # robots.txt is authoritative only when placed at origin root, not GitHub project subpaths.
  if u.path in ('','/'):(site/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n')
+else:
+ shutil.copyfile(root/'sitemap.xml',site/'sitemap.xml')
 (site/'index.html').write_text(s)
 (site/'_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Cache-Control: public, max-age=300, stale-while-revalidate=60\n')
 (site/'.nojekyll').touch()
