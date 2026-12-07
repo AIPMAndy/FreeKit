@@ -368,3 +368,28 @@ h1 { max-width: 11em; font-size: clamp(2.55rem, 5.4vw, 5rem); line-height: 1.06;
   .example { grid-template-columns: 1fr; }
   .project { min-height: 0; }
 }
+
+/* Follow the system appearance; preserve the existing layout and readable badge pairs. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --canvas: #17171d;
+    --paper: #22232b;
+    --ink: #f3f2f6;
+    --muted: #b9b6c3;
+    --line: #44444f;
+    --brand: #ffabb9;
+    --tint: #382733;
+  }
+  .brand-mark { background: #a72039; }
+  .search { border-color: #777582; box-shadow: none; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--canvas); border-color: var(--ink); }
+  .project:hover { border-color: #85818f; box-shadow: none; }
+  .wechat-entry code, .example-image { background: #2d2e38; }
+  .example-sensitive::after { background: #0c0c11; }
+  .service-cta, .service-cta:hover { color: #fff; background: #a72039; }
+  .spotlight { border-color: #5c4c5a; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

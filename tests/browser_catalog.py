@@ -25,13 +25,15 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
-def test_layout(browser, url, width):
-    ctx = browser.new_context(viewport={"width": width, "height": 820}, reduced_motion="reduce")
+def test_layout(browser, url, width, theme="light"):
+    ctx = browser.new_context(viewport={"width": width, "height": 820}, color_scheme=theme, reduced_motion="reduce")
     page = ctx.new_page()
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(url)
     expect(page.locator(".project:visible")).to_have_count(TOTAL)
+    assert page.evaluate("getComputedStyle(document.documentElement).colorScheme") == theme
+    assert page.locator(".project").first.evaluate("(e)=>getComputedStyle(e).backgroundColor") == ("rgb(34, 35, 43)" if theme == "dark" else "rgb(255, 255, 255)")
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     page.keyboard.press("Tab")
     expect(page.locator(".skip")).to_be_focused()
@@ -70,7 +72,7 @@ def test_layout(browser, url, width):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     assert not errors, errors
     ctx.close()
-    print(f"PASS {width}px directory, primary URLs, filters, favorites, keyboard, locales and no overflow")
+    print(f"PASS {width}px {theme} directory, primary URLs, filters, favorites, keyboard, locales and no overflow")
 
 
 def test_storage(browser, url, mode):
@@ -190,8 +192,9 @@ def main():
             print(f"PASS isolated directory: {TOTAL} projects, {ONLINE} verified online entries")
             with sync_playwright() as pw:
                 browser = pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
-                for width in (320, 390, 1280):
+                for width in (320, 360, 390, 1280):
                     test_layout(browser, url, width)
+                    test_layout(browser, url, width, "dark")
                 for mode in ("blocked", "corrupt"):
                     test_storage(browser, url, mode)
                 test_legacy_favorites(browser, url)
