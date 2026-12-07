@@ -1,25 +1,39 @@
 #!/usr/bin/env python3
-"""Build a deployment-only directory. Canonical URL is optional, never guessed."""
-import html, os, shutil, subprocess, sys
-from pathlib import Path
+"""Package a preview or a static deployment, defaulting to the official Pages URL."""
+
+import argparse
+import os
 from urllib.parse import urlsplit
-root=Path(__file__).resolve().parents[1]
-subprocess.run([sys.executable,str(root/'scripts/build.py')],check=True)
-site=root/'dist';site.mkdir(exist_ok=True)
-for p in site.iterdir():
- if p.is_file():p.unlink()
- else:raise SystemExit(f'Unexpected directory: {p}')
-s=(root/'index.html').read_text();base=os.environ.get('FREEKIT_SITE_URL','').strip()
-if base:
- u=urlsplit(base)
- if u.scheme!='https' or not u.hostname or u.username or u.password or u.query or u.fragment:raise SystemExit('FREEKIT_SITE_URL must be the configured public HTTPS base URL')
- base=base.rstrip('/')+'/'
- escaped=html.escape(base,quote=True)
- s=s.replace('</head>',f'<link rel="canonical" href="{escaped}"><meta property="og:url" content="{escaped}"></head>')
- (site/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{escaped}</loc></url></urlset>\n')
- # robots.txt is authoritative only when placed at origin root, not GitHub project subpaths.
- if u.path in ('','/'):(site/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n')
-(site/'index.html').write_text(s)
-(site/'_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Cache-Control: public, max-age=300, stale-while-revalidate=60\n')
-(site/'.nojekyll').touch()
-print('Packaged',', '.join(sorted(p.name for p in site.iterdir())))
+
+from build import AUDIT_FILE, PAGES_URL, ROOT, build, public_base
+
+HEADERS = """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Cache-Control: public, max-age=300, stale-while-revalidate=60
+"""
+
+
+def package(site=PAGES_URL, preview=False):
+    site = public_base(site) if site and not preview else None
+    out = ROOT / "dist"
+    build(out, site, preview)
+    if site and not preview and urlsplit(site).path == "/":
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
+    else:
+        # Origin-root robots are useful only when publishing at the origin root.
+        (out / "robots.txt").unlink(missing_ok=True)
+    if preview or not site:
+        (out / "sitemap.xml").unlink(missing_ok=True)
+        (out / AUDIT_FILE).unlink(missing_ok=True)
+    (out / "_headers").write_text(HEADERS, encoding="utf-8")
+    (out / ".nojekyll").touch()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--preview", action="store_true", help="Build a noindex candidate for local QA")
+    args = parser.parse_args()
+    configured = os.environ.get("FREEKIT_SITE_URL", "").strip()
+    package(configured or PAGES_URL, args.preview)

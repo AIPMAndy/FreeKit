@@ -2,19 +2,30 @@
   {
     "name": "FreeCover",
     "category": "design",
-    "zh": "社交媒体封面编辑与导出；已核对项目首页，编辑器仍待实测。",
-    "en": "Social media cover design; homepage retrieved, editor still untested.",
+    "zh": "制作小红书、公众号、X 等社媒封面，在线编辑和导出图片。",
+    "en": "Design and export social covers for Xiaohongshu, WeChat and X in the browser.",
     "url": "https://github.com/AIPMAndy/FreeCover",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "0ec71c93d4f0475494d6a32a0decda2bea240c25",
     "license_sha": "70905976f1b1a4f52bddabbbe514df52c872ec60",
-    "online_url": "https://aipmandy.github.io/FreeCover/",
+    "online_url": "https://aipmandy.github.io/FreeCover/editor.html",
     "online_candidate": "https://aipmandy.github.io/FreeCover/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "小红书封面",
+      "公众号封面",
+      "社媒封面",
+      "cover maker",
+      "social media thumbnail"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "FreeCover 在线封面编辑器 · 免费制作小红书 / 公众号 / X 封面"
   },
   {
     "name": "FreeFound",
@@ -24,14 +35,18 @@
     "url": "https://github.com/AIPMAndy/FreeFound",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "guide",
     "license": "MIT",
     "readme_sha": "b3b62639d50e560117a543cc3a2dae842f6e3e4d",
     "license_sha": "abdc2e4d8f45736cdcf264053efaca16f6b86c83",
     "online_url": "https://aipmandy.github.io/FreeFound/",
     "online_candidate": "https://aipmandy.github.io/FreeFound/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "guide",
+    "website_title": "FreeFound — 先做产品，再谈融资"
   },
   {
     "name": "FreeGIF",
@@ -41,14 +56,24 @@
     "url": "https://github.com/AIPMAndy/FreeGIF",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "4344ed947a384daf3be6f04b1fed03bd8dfc797d",
     "license_sha": "7e65ceace93ebbe7a68286c6df4db597c8f256ff",
     "online_url": "https://aipmandy.github.io/FreeGIF/",
     "online_candidate": "https://aipmandy.github.io/FreeGIF/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "动图",
+      "GIF动画",
+      "gif maker",
+      "animated GIF"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "FreeGIF · 免费开源动图工厂"
   },
   {
     "name": "FreePhoto",
@@ -58,14 +83,30 @@
     "url": "https://github.com/AIPMAndy/FreePhoto",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "tool",
     "license": "GPL-3.0",
     "readme_sha": "c348e52c2eaae5a3ea88bea46d8c0d027d2b45a0",
     "license_sha": "3b2213b331643f35fd31953b9e6c84d102ece84a",
     "online_url": "https://aipmandy.github.io/FreePhoto/",
     "online_candidate": "https://aipmandy.github.io/FreePhoto/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "图片压缩",
+      "图片转换",
+      "图片改尺寸",
+      "压图",
+      "去 EXIF",
+      "image compression",
+      "image resize",
+      "PNG",
+      "JPG",
+      "WebP"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "FreePhoto｜免费在线图片压缩、格式转换、调整尺寸 · 本地处理不上传"
   },
   {
     "name": "FreeRedact",
@@ -75,14 +116,27 @@
     "url": "https://github.com/AIPMAndy/FreeRedact",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "38fdc1a406c12899df3a748520f898cd21149f86",
     "license_sha": "c19db53d1f6e7ef1394b5e89cd1c961ef6d30885",
     "online_url": "https://aipmandy.github.io/FreeRedact/",
     "online_candidate": "https://aipmandy.github.io/FreeRedact/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "截图打码",
+      "截图遮挡",
+      "敏感信息",
+      "隐私",
+      "redact screenshot",
+      "redaction",
+      "mask"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "FreeRedact｜免费在线截图打码工具 · 截图隐私遮挡，本地处理不上传"
   },
   {
     "name": "FreeToken",
@@ -92,14 +146,27 @@
     "url": "https://github.com/AIPMAndy/FreeToken",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "directory",
     "license": "MIT",
     "readme_sha": "4c863d3d9755ea793cdf08d4834c80be81da53b2",
     "license_sha": "2a7c37c99286ffa4a0fd09c7b823e33696496b68",
     "online_url": "https://aipmandy.github.io/FreeToken/",
     "online_candidate": "https://aipmandy.github.io/FreeToken/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "免费 API",
+      "免费 Token",
+      "API额度",
+      "LLM API",
+      "free API tiers",
+      "OpenRouter",
+      "Gemini"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "site",
+    "website_title": "FreeToken｜免费 AI API 与视频生成额度大全"
   },
   {
     "name": "FreeWatermark",
@@ -109,14 +176,24 @@
     "url": "https://github.com/AIPMAndy/FreeWatermark",
     "featured": true,
     "description_status": "readme_reviewed",
-    "online_status": "page_retrieved",
+    "online_status": "content_verified",
     "kind": "tool",
     "license": "MIT",
     "readme_sha": "2f14bb1e47bc74a9eebb12bac70c29aba49f3068",
     "license_sha": "419f8689027c07b07c2771cda4dd633528dea7a9",
     "online_url": "https://aipmandy.github.io/FreeWatermark/",
     "online_candidate": "https://aipmandy.github.io/FreeWatermark/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "加水印",
+      "批量水印",
+      "LOGO",
+      "image watermark"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "FreeWatermark｜免费在线图片加水印 · 手机可用 · 本地处理"
   },
   {
     "name": "FreeAcademia",
@@ -126,14 +203,18 @@
     "url": "https://github.com/AIPMAndy/FreeAcademia",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "not_confirmed",
+    "online_status": "content_verified",
     "kind": "directory",
     "license": "MIT",
     "readme_sha": "2aef588c26c86cff16964a3a91d16a8609f46b4e",
     "license_sha": "1aef4d606e3722385b990b7da47e39552b3a850b",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeAcademia/",
     "online_candidate": "https://aipmandy.github.io/FreeAcademia/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "FreeAcademia · Free 学术 | AI 科研资源与资助指南"
   },
   {
     "name": "FreeAPI",
@@ -150,24 +231,37 @@
     "license_sha": "70905976f1b1a4f52bddabbbe514df52c872ec60",
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "source_only"
   },
   {
     "name": "FreeDesign",
     "category": "design",
-    "zh": "面向开发者的 UI 组件、设计系统与设计工具索引。",
-    "en": "Design resources, UI libraries and design systems for developers.",
+    "zh": "精选开发者设计灵感、UI 组件、设计系统和实用设计资源。",
+    "en": "Browse design inspiration, UI components and design systems for developers.",
     "url": "https://github.com/AIPMAndy/FreeDesign",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "no_verified_url",
+    "online_status": "content_verified",
     "kind": "directory",
     "license": "MIT",
     "readme_sha": "1de4685fbd2608e110738008bc4e27b9e2b9e7e0",
     "license_sha": "11620721c8de7fd966d42f9d2c3e523975e2d1d1",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/inspiration/",
     "online_candidate": null,
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "设计灵感",
+      "设计资源",
+      "设计系统",
+      "Figma",
+      "design inspiration",
+      "UI kit"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "site",
+    "website_title": "灵感库 · FreeDesign | AI酋长Andy"
   },
   {
     "name": "FreeDocs",
@@ -184,7 +278,8 @@
     "license_sha": "70905976f1b1a4f52bddabbbe514df52c872ec60",
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "source_only"
   },
   {
     "name": "FreeESP32",
@@ -194,14 +289,18 @@
     "url": "https://github.com/AIPMAndy/FreeESP32",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "not_confirmed",
+    "online_status": "content_verified",
     "kind": "guide",
     "license": "MIT",
     "readme_sha": "601f138056a69b744a89aa8ae8b54ec885831be3",
     "license_sha": "96f7a785b0467a2bbc20116fab54e83bf73ba9c2",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeESP32/",
     "online_candidate": "https://aipmandy.github.io/FreeESP32/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "FreeESP32 — 从零开始做 AI 硬件 | AI 酋长 Andy"
   },
   {
     "name": "FreeNAS",
@@ -211,14 +310,18 @@
     "url": "https://github.com/AIPMAndy/FreeNAS",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "not_confirmed",
+    "online_status": "content_verified",
     "kind": "guide",
     "license": "MIT",
     "readme_sha": "45699ed4ec2a62e4b7b54684669ae5a7ef5a47c9",
     "license_sha": "bc93ca7adf1393ae058a68a81c8fd57851f30e61",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeNAS/",
     "online_candidate": "https://aipmandy.github.io/FreeNAS/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "FreeNAS · AI 时代的 NAS 私有数据中心实战手册"
   },
   {
     "name": "FreePassword",
@@ -235,7 +338,8 @@
     "license_sha": "c98ae2764d7fffbbd8d5f68f407e5a5683bd4c32",
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "source_only"
   },
   {
     "name": "LivePPT",
@@ -245,31 +349,46 @@
     "url": "https://github.com/AIPMAndy/LivePPT",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "not_confirmed",
+    "online_status": "content_verified",
     "kind": "skill",
     "license": "MIT",
     "readme_sha": "32fbb9a87483ff1843363c5eed6571a4e66eb844",
     "license_sha": "05d08f9b4f300b591dcf6823d93b7ad9d64d3b4b",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/LivePPT/",
     "online_candidate": "https://aipmandy.github.io/LivePPT/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "LivePPT — Markdown 转交互式 HTML 演示页"
   },
   {
     "name": "MDskill-Web",
     "category": "design",
-    "zh": "Markdown 排版主题与公众号内容格式化。",
-    "en": "Markdown styling themes and WeChat article formatting.",
+    "zh": "用 Markdown 排版主题预览内容，复制到微信公众号或导出。",
+    "en": "Style Markdown with ready-made themes and copy formatted content to WeChat or export it.",
     "url": "https://github.com/AIPMAndy/MDskill-Web",
     "featured": false,
     "description_status": "readme_reviewed",
-    "online_status": "not_confirmed",
+    "online_status": "content_verified",
     "kind": "tool",
     "license": "Apache-2.0",
     "readme_sha": "85f64ca47a66c5f5afaac814f6fe6e47d7bb8cda",
     "license_sha": "5ad66e511dd0bb572a653e547f5ec31ff96e58f4",
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/MDskill-Web/",
     "online_candidate": "https://aipmandy.github.io/MDskill-Web/",
-    "reviewed_on": "2026-12-04"
+    "reviewed_on": "2026-12-04",
+    "tags": [
+      "Markdown排版",
+      "公众号排版",
+      "微信编辑器",
+      "markdown editor",
+      "wechat formatter"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "MDskill-Web｜免费 Markdown 排版与微信公众号编辑器"
   },
   {
     "name": "3d-dev-skill",
@@ -286,7 +405,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "AI-Awareness-Club",
@@ -296,14 +416,18 @@
     "url": "https://github.com/AIPMAndy/AI-Awareness-Club",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/AI-Awareness-Club/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "AI醒觉社（AI Awareness Club）｜让 AI 成为利人利己的力量"
   },
   {
     "name": "ai-china-content-commerce-handbook",
@@ -313,14 +437,18 @@
     "url": "https://github.com/AIPMAndy/ai-china-content-commerce-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/ai-china-content-commerce-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "AI 做中国内容电商｜免费保姆级开源实战教程"
   },
   {
     "name": "ai-cross-border-ecommerce-playbook",
@@ -330,14 +458,18 @@
     "url": "https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/ai-cross-border-ecommerce-playbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "AI 跨境电商赚钱实战手册 · AI 酋长 Andy"
   },
   {
     "name": "ai-era-survival-guide",
@@ -347,14 +479,18 @@
     "url": "https://github.com/AIPMAndy/ai-era-survival-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/ai-era-survival-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "AI时代不被淘汰保姆级攻略｜AI酋长Andy"
   },
   {
     "name": "ai-invest-agent",
@@ -371,7 +507,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "ai-knowledge-paid-acquisition-handbook",
@@ -381,14 +518,18 @@
     "url": "https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/ai-knowledge-paid-acquisition-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy"
   },
   {
     "name": "aitoken",
@@ -398,14 +539,18 @@
     "url": "https://github.com/AIPMAndy/aitoken",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/aitoken/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "AI 会员选购指南（2026 年 12 月）｜aitoken"
   },
   {
     "name": "Andy-Content-Checker",
@@ -422,7 +567,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "andy-follows",
@@ -439,7 +585,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "andy-invest-skill",
@@ -456,7 +603,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "andy-ip-skill",
@@ -473,7 +621,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "andy-liquid",
@@ -483,14 +632,18 @@
     "url": "https://github.com/AIPMAndy/andy-liquid",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/Andy-Video-Skill/skills/andy-liquid.html",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "andy-liquid · Andy-Video-Skill"
   },
   {
     "name": "andy-manim-video",
@@ -500,14 +653,18 @@
     "url": "https://github.com/AIPMAndy/andy-manim-video",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/Andy-Video-Skill/skills/andy-manim-video.html",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "andy-manim-video · Andy-Video-Skill"
   },
   {
     "name": "andy-mao-strategy",
@@ -524,7 +681,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "pending"
   },
   {
     "name": "Andy-Photo-Skill",
@@ -541,7 +699,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "pending"
   },
   {
     "name": "andy-product-skill",
@@ -558,7 +717,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "pending"
   },
   {
     "name": "Andy-Relay",
@@ -575,7 +735,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "Andy-Video-Skill",
@@ -585,14 +746,18 @@
     "url": "https://github.com/AIPMAndy/Andy-Video-Skill",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/Andy-Video-Skill/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "Andy-Video-Skill | Open-Source Video Workflows"
   },
   {
     "name": "Andy-Writing-Skill",
@@ -609,7 +774,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "AndyImage",
@@ -626,7 +792,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "AndyIPTest",
@@ -636,14 +803,18 @@
     "url": "https://github.com/AIPMAndy/AndyIPTest",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/AndyIPTest/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "AndyIPTest — IP 检测、DNS 泄漏、网络环境工具导航"
   },
   {
     "name": "andyline",
@@ -660,7 +831,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "AndySoul",
@@ -677,7 +849,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "andytici",
@@ -694,7 +867,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "AndyYoung",
@@ -704,14 +878,18 @@
     "url": "https://github.com/AIPMAndy/AndyYoung",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/AndyYoung/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Andy 年轻秘法 · AndyYoung"
   },
   {
     "name": "anthropic-claude-code-agent-handbook",
@@ -721,14 +899,18 @@
     "url": "https://github.com/AIPMAndy/anthropic-claude-code-agent-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/anthropic-claude-code-agent-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Claude Code 中文教程：Agent 实践图鉴｜AI酋长Andy"
   },
   {
     "name": "antigravity-guide",
@@ -738,14 +920,18 @@
     "url": "https://github.com/AIPMAndy/antigravity-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/antigravity-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Antigravity 保姆级实战教程｜AI 酋长 Andy"
   },
   {
     "name": "awesome-openclaw-skills-CN",
@@ -762,7 +948,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "awesome-openclaw-use-cases-cn",
@@ -779,7 +966,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "BPClaw",
@@ -796,7 +984,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "CEOskill",
@@ -813,7 +1002,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "changying-index-fund-skill",
@@ -830,7 +1020,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "chatgpt-income-handbook",
@@ -840,14 +1031,18 @@
     "url": "https://github.com/AIPMAndy/chatgpt-income-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/chatgpt-income-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "ChatGPT 商业实践手册｜从第一份服务到完整交付 · AI酋长Andy"
   },
   {
     "name": "ChiefMotto",
@@ -864,7 +1059,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "ChiefMusic",
@@ -881,7 +1077,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "china-overseas-network-guide",
@@ -891,14 +1088,18 @@
     "url": "https://github.com/AIPMAndy/china-overseas-network-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/china-overseas-network-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy"
   },
   {
     "name": "chinese-international-student-ai-jobs",
@@ -908,14 +1109,18 @@
     "url": "https://github.com/AIPMAndy/chinese-international-student-ai-jobs",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/chinese-international-student-ai-jobs/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "中国留学生 AI 岗位求职保姆级攻略 · AI酋长Andy"
   },
   {
     "name": "chinese-international-student-business-jobs",
@@ -925,14 +1130,18 @@
     "url": "https://github.com/AIPMAndy/chinese-international-student-business-jobs",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/chinese-international-student-business-jobs/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "中国留学生商科岗位求职保姆级攻略 · AI酋长Andy"
   },
   {
     "name": "chinese-international-student-career-guide",
@@ -942,14 +1151,18 @@
     "url": "https://github.com/AIPMAndy/chinese-international-student-career-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/chinese-international-student-career-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "中国留学生求职全局保姆级攻略 | AI酋长Andy"
   },
   {
     "name": "chinese-international-student-product-jobs",
@@ -959,14 +1172,18 @@
     "url": "https://github.com/AIPMAndy/chinese-international-student-product-jobs",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/chinese-international-student-product-jobs/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "中国留学生产品求职 · 实战工作台 | AI酋长Andy"
   },
   {
     "name": "chinese-x-creators",
@@ -976,14 +1193,18 @@
     "url": "https://github.com/AIPMAndy/chinese-x-creators",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/chinese-x-creators/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "中文 X 创作者商业化图鉴：中文 X（推特）创作者收入与商业模式研究 | AI 酋长 Andy"
   },
   {
     "name": "ClearSkill",
@@ -1000,7 +1221,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "copyflow",
@@ -1017,7 +1239,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "daichan-skill",
@@ -1034,7 +1257,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "DissSkill",
@@ -1051,7 +1275,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "dna-memory",
@@ -1068,7 +1293,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "DNASkill",
@@ -1085,7 +1311,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "doubao-work-handbook",
@@ -1095,14 +1322,18 @@
     "url": "https://github.com/AIPMAndy/doubao-work-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/doubao-work-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "豆包工作保姆级实战攻略 · 从零开始让 AI 真正交付工作 | AI 酋长 Andy"
   },
   {
     "name": "embodied-ai-product-manager-guide",
@@ -1112,14 +1343,18 @@
     "url": "https://github.com/AIPMAndy/embodied-ai-product-manager-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/embodied-ai-product-manager-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "具身智能产品经理保姆级攻略｜AI酋长Andy"
   },
   {
     "name": "fablelearning",
@@ -1136,7 +1371,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "FanZhuanSkill",
@@ -1153,7 +1389,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "fde-handbook",
@@ -1163,14 +1400,18 @@
     "url": "https://github.com/AIPMAndy/fde-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/fde-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "FDE 保姆级攻略 | AI 酋长 Andy"
   },
   {
     "name": "FIREClaw",
@@ -1187,7 +1428,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "FreeBody",
@@ -1197,14 +1439,18 @@
     "url": "https://github.com/AIPMAndy/FreeBody",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeBody/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeBody — 人体 × Agent"
   },
   {
     "name": "FreeCat",
@@ -1214,14 +1460,18 @@
     "url": "https://github.com/AIPMAndy/FreeCat",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeCat/room.html",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeCat — Stay a little"
   },
   {
     "name": "FreeCloud",
@@ -1231,14 +1481,18 @@
     "url": "https://github.com/AIPMAndy/FreeCloud",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeCloud/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "FreeCloud · 发现值得入手的云优惠"
   },
   {
     "name": "FreeDanKoe",
@@ -1255,7 +1509,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "FreeGEO",
@@ -1265,14 +1520,18 @@
     "url": "https://github.com/AIPMAndy/FreeGEO",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeGEO/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeGEO — AI 搜索增长工作台"
   },
   {
     "name": "FreeGrant",
@@ -1282,14 +1541,18 @@
     "url": "https://github.com/AIPMAndy/FreeGrant",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeGrant/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeGrant | 中国创业者政策红利保姆级攻略"
   },
   {
     "name": "FreeGroup",
@@ -1299,14 +1562,18 @@
     "url": "https://github.com/AIPMAndy/FreeGroup",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeGroup/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "FreeGroup｜免费 AI 学习群入口，按主题选群直接加入"
   },
   {
     "name": "FreeLaunch",
@@ -1316,14 +1583,18 @@
     "url": "https://github.com/AIPMAndy/FreeLaunch",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeLaunch/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeLaunch · 发售工作台"
   },
   {
     "name": "FreeLife",
@@ -1333,14 +1604,18 @@
     "url": "https://github.com/AIPMAndy/FreeLife",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeLife/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeLife · 家庭消费省钱攻略"
   },
   {
     "name": "FreeMacOn",
@@ -1350,14 +1625,18 @@
     "url": "https://github.com/AIPMAndy/FreeMacOn",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeMacOn/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "FreeMacOn — 合上 Mac，让 AI 继续工作。"
   },
   {
     "name": "FreePQC",
@@ -1374,7 +1653,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "FreePublish",
@@ -1384,14 +1664,18 @@
     "url": "https://github.com/AIPMAndy/FreePublish",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreePublish/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreePublish · 安全多平台内容审核与发布工作台｜AI 酋长 Andy"
   },
   {
     "name": "FreeRiemann",
@@ -1408,7 +1692,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "FreeWealth",
@@ -1418,14 +1703,18 @@
     "url": "https://github.com/AIPMAndy/FreeWealth",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/FreeWealth/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeWealth · 财富实验室"
   },
   {
     "name": "GaoMiDuSkill",
@@ -1442,7 +1731,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "Gemini-Canvas-Video-Kit",
@@ -1452,14 +1742,18 @@
     "url": "https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/Gemini-Canvas-Video-Kit/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "Gemini Canvas Video Kit · 一句话做完整视频"
   },
   {
     "name": "gemini-handbook",
@@ -1469,14 +1763,18 @@
     "url": "https://github.com/AIPMAndy/gemini-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/gemini-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Gemini 保姆级实战攻略｜从零到能交付 · AI酋长Andy"
   },
   {
     "name": "geo-handbook",
@@ -1486,14 +1784,18 @@
     "url": "https://github.com/AIPMAndy/geo-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/geo-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "GEO Handbook｜从零开始做 GEO · GEO Handbook"
   },
   {
     "name": "github-income-handbook",
@@ -1503,14 +1805,18 @@
     "url": "https://github.com/AIPMAndy/github-income-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/github-income-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "用 GitHub 赚钱 · 从 0 到第一笔收入的保姆级攻略 | AI酋长Andy"
   },
   {
     "name": "github-pages-deploy-skill",
@@ -1527,7 +1833,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "global-opportunity-radar",
@@ -1537,14 +1844,18 @@
     "url": "https://github.com/AIPMAndy/global-opportunity-radar",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/global-opportunity-radar/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "全球机会雷达 — 世界在变化，机会在哪里？"
   },
   {
     "name": "GoodPaper",
@@ -1554,14 +1865,18 @@
     "url": "https://github.com/AIPMAndy/GoodPaper",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/GoodPaper/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "GoodPaper — 论文格式检查与基础自动排版｜AI 酋长 Andy"
   },
   {
     "name": "google-ai-income-handbook",
@@ -1571,14 +1886,18 @@
     "url": "https://github.com/AIPMAndy/google-ai-income-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/google-ai-income-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Google AI 赚钱保姆级实战攻略 · AI 酋长 Andy"
   },
   {
     "name": "goskill",
@@ -1595,7 +1914,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "grok-bot-handbook",
@@ -1605,14 +1925,18 @@
     "url": "https://github.com/AIPMAndy/grok-bot-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/grok-bot-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Grok Bot 保姆级使用攻略｜26 章中文开源指南 · AI酋长Andy"
   },
   {
     "name": "how-to-become-an-executive",
@@ -1622,14 +1946,18 @@
     "url": "https://github.com/AIPMAndy/how-to-become-an-executive",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/how-to-become-an-executive/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "普通人成为高管保姆级指南｜AI酋长Andy"
   },
   {
     "name": "how-to-earn-usd-from-china",
@@ -1639,65 +1967,103 @@
     "url": "https://github.com/AIPMAndy/how-to-earn-usd-from-china",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/how-to-earn-usd-from-china/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "中国人赚美金保姆级攻略｜海外获客、接单、收美元与税务｜AI酋长Andy"
   },
   {
     "name": "how-to-get-offer",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "涵盖定位、简历、内推、面试和谈薪的社招行动指南，附 30 天执行表。",
+    "en": "A 30-day guide to targeting roles, writing a résumé, interviewing and negotiating an offer.",
     "url": "https://github.com/AIPMAndy/how-to-get-offer",
     "featured": false,
-    "description_status": "provisional",
-    "online_status": "unverified",
-    "kind": "unreviewed",
-    "license": null,
-    "readme_sha": null,
-    "license_sha": null,
-    "online_url": null,
+    "description_status": "readme_reviewed",
+    "online_status": "content_verified",
+    "kind": "guide",
+    "license": "MIT",
+    "readme_sha": "a211e40d628fe9487fdbee7ccac7555205734ca8",
+    "license_sha": "b6065f0c4eefe91377b691fe436778107d657e97",
+    "online_url": "https://aipmandy.github.io/how-to-get-offer/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "社招",
+      "简历",
+      "面试",
+      "内推",
+      "resume",
+      "job search"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "guide",
+    "website_title": "社招拿 Offer 保姆级指南｜AI 酋长 Andy"
   },
   {
     "name": "how-to-job-hop-and-raise-salary",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "10 章跳槽指南与可复制模板，覆盖选岗、面试、谈薪、比较 Offer 和离职。",
+    "en": "Job-change guide with templates for role selection, interviews, offer comparison and resignation.",
     "url": "https://github.com/AIPMAndy/how-to-job-hop-and-raise-salary",
     "featured": false,
-    "description_status": "provisional",
-    "online_status": "unverified",
-    "kind": "unreviewed",
-    "license": null,
-    "readme_sha": null,
-    "license_sha": null,
-    "online_url": null,
+    "description_status": "readme_reviewed",
+    "online_status": "content_verified",
+    "kind": "guide",
+    "license": "MIT",
+    "readme_sha": "16ca0b9c146fdc958c4fe502a4a2be7dbb17012e",
+    "license_sha": "b6065f0c4eefe91377b691fe436778107d657e97",
+    "online_url": "https://aipmandy.github.io/how-to-job-hop-and-raise-salary/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "跳槽",
+      "涨薪",
+      "谈薪",
+      "Offer",
+      "salary negotiation"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "guide",
+    "website_title": "普通人跳槽涨薪保姆级指南｜AI酋长Andy"
   },
   {
     "name": "how-to-survive-unemployment",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "中国职场失业行动手册，整理补偿、社保、求职与家庭现金流的核查入口。",
+    "en": "A China-focused unemployment handbook with sources for benefits, job search and cash flow.",
     "url": "https://github.com/AIPMAndy/how-to-survive-unemployment",
     "featured": false,
-    "description_status": "provisional",
-    "online_status": "unverified",
-    "kind": "unreviewed",
-    "license": null,
-    "readme_sha": null,
-    "license_sha": null,
-    "online_url": null,
+    "description_status": "readme_reviewed",
+    "online_status": "content_verified",
+    "kind": "guide",
+    "license": "MIT",
+    "readme_sha": "c63db9753e5f0e9baf5b208bcd7ddd3f57b62251",
+    "license_sha": "00895b08f70c7b148a377d955469d5046eb1f49f",
+    "online_url": "https://aipmandy.github.io/how-to-survive-unemployment/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "失业",
+      "裁员",
+      "劳动",
+      "social benefits",
+      "layoff"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "verified",
+    "entry_type": "guide",
+    "website_title": "失业了咋办？Andy 给你保姆级攻略｜失业怎么办、被裁员后怎么办 · 开源版"
   },
   {
     "name": "HowToBeAnAICreator",
@@ -1707,14 +2073,18 @@
     "url": "https://github.com/AIPMAndy/HowToBeAnAICreator",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/HowToBeAnAICreator/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "人人都能成为 AI 博主 · AI 酋长 Andy"
   },
   {
     "name": "HowToMakeMoneyOnYouTube",
@@ -1724,14 +2094,18 @@
     "url": "https://github.com/AIPMAndy/HowToMakeMoneyOnYouTube",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/HowToMakeMoneyOnYouTube/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "YouTube 不露脸赚钱保姆级教程 | AI 酋长 Andy"
   },
   {
     "name": "HTMLskill",
@@ -1748,7 +2122,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "infj-career-growth-guide",
@@ -1758,14 +2133,18 @@
     "url": "https://github.com/AIPMAndy/infj-career-growth-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/infj-career-growth-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "INFJ 升职加薪必看书影音指南｜41 部电影、书籍与电视剧"
   },
   {
     "name": "infj-high-salary-guide",
@@ -1775,14 +2154,18 @@
     "url": "https://github.com/AIPMAndy/infj-high-salary-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/infj-high-salary-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "INFJ 职场拿高薪保姆级攻略｜AI 酋长 Andy"
   },
   {
     "name": "intj-growth-guide",
@@ -1792,14 +2175,18 @@
     "url": "https://github.com/AIPMAndy/intj-growth-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/intj-growth-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "INTJ 成长必看书影音图鉴｜AI 酋长 Andy"
   },
   {
     "name": "intj-high-salary-guide",
@@ -1809,14 +2196,18 @@
     "url": "https://github.com/AIPMAndy/intj-high-salary-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/intj-high-salary-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy"
   },
   {
     "name": "IPClaw-for-Seniors",
@@ -1833,7 +2224,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "IPClaw-Speech",
@@ -1850,7 +2242,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "IPClawForHealth",
@@ -1867,7 +2260,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "jobskill",
@@ -1884,7 +2278,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "KnowMe",
@@ -1901,7 +2296,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "local-business-ai-growth-handbook",
@@ -1911,14 +2307,18 @@
     "url": "https://github.com/AIPMAndy/local-business-ai-growth-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/local-business-ai-growth-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "免费教程首页 · 本地生意 AI 获客保姆级攻略"
   },
   {
     "name": "MDskill",
@@ -1935,7 +2335,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "MDtoAll",
@@ -1952,7 +2353,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "mindskill",
@@ -1969,7 +2371,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "muse-guide",
@@ -1979,14 +2382,18 @@
     "url": "https://github.com/AIPMAndy/muse-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/muse-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Muse 保姆级使用攻略 · AI 酋长 Andy"
   },
   {
     "name": "NolanVideo",
@@ -1996,14 +2403,18 @@
     "url": "https://github.com/AIPMAndy/NolanVideo",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/NolanVideo/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "NolanVideo — 先做导演，再用 AI"
   },
   {
     "name": "obsidian-mdskill",
@@ -2020,7 +2431,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "one-person-ai-income-guide",
@@ -2030,14 +2442,18 @@
     "url": "https://github.com/AIPMAndy/one-person-ai-income-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/one-person-ai-income-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "一个人，一台电脑，靠 AI 赚钱｜AI酋长Andy"
   },
   {
     "name": "OpenAndy",
@@ -2047,14 +2463,18 @@
     "url": "https://github.com/AIPMAndy/OpenAndy",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/OpenAndy/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "site",
+    "website_title": "OpenAndy · 把我自己开源"
   },
   {
     "name": "openclaw-doctor",
@@ -2071,7 +2491,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "OSWebsite",
@@ -2081,14 +2502,18 @@
     "url": "https://github.com/AIPMAndy/OSWebsite",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/OSWebsite/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "OSWebsite — Your corner of the internet, reimagined."
   },
   {
     "name": "PPTskill",
@@ -2105,7 +2530,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "rea-guide-cn",
@@ -2115,14 +2541,18 @@
     "url": "https://github.com/AIPMAndy/rea-guide-cn",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/rea-guide-cn/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "REA 逆向万物·保姆级攻略｜AI 酋长 Andy"
   },
   {
     "name": "restaurant-ai-customer-acquisition-handbook",
@@ -2132,14 +2562,18 @@
     "url": "https://github.com/AIPMAndy/restaurant-ai-customer-acquisition-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/restaurant-ai-customer-acquisition-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "首页｜餐饮行业 AI 获客保姆级攻略"
   },
   {
     "name": "safeskill",
@@ -2156,7 +2590,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "seo-handbook",
@@ -2166,14 +2601,18 @@
     "url": "https://github.com/AIPMAndy/seo-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/seo-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "从零做到可验证增长｜SEO保姆级教程"
   },
   {
     "name": "soskill",
@@ -2190,7 +2629,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "sunxue-practical-guide",
@@ -2200,14 +2640,18 @@
     "url": "https://github.com/AIPMAndy/sunxue-practical-guide",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/sunxue-practical-guide/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "孙学实操攻略 · AI 酋长 Andy"
   },
   {
     "name": "teach-rd-product-handbook",
@@ -2224,7 +2668,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "threads-income-handbook",
@@ -2234,14 +2679,18 @@
     "url": "https://github.com/AIPMAndy/threads-income-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/threads-income-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "Threads 赚钱保姆级攻略 2026｜从零起号到真实成交 - AI酋长Andy"
   },
   {
     "name": "wechat-account-launch-handbook",
@@ -2251,14 +2700,18 @@
     "url": "https://github.com/AIPMAndy/wechat-account-launch-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/wechat-account-launch-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy"
   },
   {
     "name": "wechat-explosive-article-skill",
@@ -2275,7 +2728,8 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
   },
   {
     "name": "workbuddy-handbook",
@@ -2285,14 +2739,18 @@
     "url": "https://github.com/AIPMAndy/workbuddy-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/workbuddy-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "WorkBuddy 从零到精通｜免费保姆级实战手册 · AI酋长Andy"
   },
   {
     "name": "x-income-handbook",
@@ -2302,14 +2760,18 @@
     "url": "https://github.com/AIPMAndy/x-income-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/x-income-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "X 赚钱保姆级攻略 2026 · AI酋长Andy"
   },
   {
     "name": "xiaohongshu-income-handbook",
@@ -2319,14 +2781,18 @@
     "url": "https://github.com/AIPMAndy/xiaohongshu-income-handbook",
     "featured": false,
     "description_status": "provisional",
-    "online_status": "unverified",
+    "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
     "readme_sha": null,
     "license_sha": null,
-    "online_url": null,
+    "online_url": "https://aipmandy.github.io/xiaohongshu-income-handbook/",
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "verified",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "guide",
+    "website_title": "小红书起号与变现：30天照做实操手册｜AI酋长Andy"
   },
   {
     "name": "youzi-trading-skill",
@@ -2343,6 +2809,153 @@
     "license_sha": null,
     "online_url": null,
     "online_candidate": null,
-    "reviewed_on": null
+    "reviewed_on": null,
+    "website_status": "source_only"
+  },
+  {
+    "name": "FreeBuffett",
+    "url": "https://github.com/AIPMAndy/FreeBuffett",
+    "featured": false,
+    "online_status": "not_checked",
+    "category": "research",
+    "kind": "tool",
+    "zh": "巴菲特股东信资料索引与本地决策笔记，可从仓库离线使用。",
+    "en": "Source-linked Buffett letter index and a local decision journal.",
+    "license": "MIT",
+    "description_status": "readme_reviewed",
+    "readme_sha": "aa6fed2376d75b8af4eae2c37b75174b9f31ba2d",
+    "license_sha": "4b9f8566ee432bab6969ba71b81f5c4672ec1372",
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "股东信",
+      "巴菲特",
+      "Berkshire Hathaway",
+      "decision journal"
+    ],
+    "website_status": "source_only"
+  },
+  {
+    "name": "FreeLocalAI",
+    "url": "https://github.com/AIPMAndy/FreeLocalAI",
+    "featured": false,
+    "online_status": "content_verified",
+    "category": "ai",
+    "kind": "tool",
+    "zh": "浏览本地 AI 模型，按用途和硬件预算预筛，可从仓库离线使用。",
+    "en": "Browse local AI models and shortlist them by use case and hardware budget.",
+    "license": "MIT",
+    "description_status": "readme_reviewed",
+    "readme_sha": "41f5e5231ec56e3aa076885fd650545e788f7c28",
+    "license_sha": "e2135746eabc4b01a52c5f7dc731126477f23492",
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "Ollama",
+      "本地大模型",
+      "Mac",
+      "显存",
+      "local LLM",
+      "VRAM"
+    ],
+    "website_status": "verified",
+    "online_url": "https://aipmandy.github.io/FreeLocalAI/",
+    "online_checked_on": "2026-12-06",
+    "entry_type": "tool",
+    "website_title": "FreeLocalAI · 本地 AI 模型筛选与部署教程"
+  },
+  {
+    "name": "FreeSiteFactory",
+    "url": "https://github.com/AIPMAndy/FreeSiteFactory",
+    "featured": false,
+    "online_status": "not_checked",
+    "category": "dev",
+    "kind": "tool",
+    "zh": "静态工具网站的打包、自检和发布验收工具。",
+    "en": "Build, check and verify standalone static tool sites.",
+    "license": "MIT",
+    "description_status": "readme_reviewed",
+    "readme_sha": "6782be16e9e0dec816603a6814c98705e9eb9271",
+    "license_sha": "a3bcc6407ecb21507b9af146009d79fab1872b01",
+    "reviewed_on": "2026-12-05",
+    "tags": [
+      "站点工厂",
+      "GitHub Pages",
+      "static site",
+      "web publishing"
+    ],
+    "website_status": "source_only"
+  },
+  {
+    "name": "FreeJSONL",
+    "category": "dev",
+    "kind": "tool",
+    "zh": "在浏览器校验 JSONL 与 NDJSON，定位错误行，并在转换时保留大整数精度。",
+    "en": "Validate JSONL and NDJSON by line and convert to JSON while preserving large integers.",
+    "url": "https://github.com/AIPMAndy/AIPMAndy.github.io/tree/main/jsonl-validator",
+    "source_path": "jsonl-validator",
+    "source_sha": "59ec1add782061cce7631fe94f15aa3bd2f5a2e5",
+    "featured": true,
+    "description_status": "source_reviewed",
+    "license": null,
+    "reviewed_on": "2026-12-05",
+    "online_status": "content_verified",
+    "online_checked_on": "2026-12-06",
+    "online_url": "https://aipmandy.github.io/jsonl-validator/",
+    "tags": [
+      "JSONL校验",
+      "JSONL转换",
+      "NDJSON",
+      "数据校验",
+      "validator",
+      "JSON Lines",
+      "large integers"
+    ],
+    "website_status": "verified",
+    "entry_type": "tool",
+    "website_title": "JSONL Validator & Lossless JSON Converter | FreeJSONL"
+  },
+  {
+    "name": "Apple-Style-Video-Skill",
+    "category": "design",
+    "zh": "用移情、聚焦和印象三个步骤写产品视频简报、分镜和审片清单。",
+    "en": "Develop a product-video brief, shot plan and review checklist for an AI agent.",
+    "url": "https://github.com/AIPMAndy/Apple-Style-Video-Skill",
+    "featured": false,
+    "description_status": "readme_reviewed",
+    "online_status": "no_verified_url",
+    "kind": "skill",
+    "license": "MIT",
+    "reviewed_on": "2026-12-06",
+    "tags": [
+      "产品视频",
+      "分镜",
+      "审片清单",
+      "storyboard",
+      "product video"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "source_only"
+  },
+  {
+    "name": "FreeFootage",
+    "category": "design",
+    "zh": "通过本地命令行或 MCP 搜索 Wikimedia Commons 视频素材，查看许可、作者和署名信息。",
+    "en": "Search Wikimedia Commons stock video from a local CLI or MCP server and verify licensing and attribution.",
+    "url": "https://github.com/AIPMAndy/FreeFootage",
+    "featured": false,
+    "description_status": "readme_reviewed",
+    "online_status": "no_verified_url",
+    "kind": "tool",
+    "license": "MIT",
+    "reviewed_on": "2026-12-06",
+    "tags": [
+      "视频素材",
+      "许可核验",
+      "素材搜索",
+      "stock video",
+      "Wikimedia Commons",
+      "MCP"
+    ],
+    "online_checked_on": "2026-12-06",
+    "website_status": "source_only"
   }
 ]

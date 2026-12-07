@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+</urlset>

@@ -1,0 +1,177 @@
+import json
+import sys
+import tempfile
+import unittest
+from html.parser import HTMLParser
+from pathlib import Path
+from unittest.mock import patch
+from xml.etree import ElementTree
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from audit_catalog import compare
+from build import ANDY_URL, AUDIT_FILE, PAGES_URL, build, validate_rows
+from package import package
+
+
+class Page(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.lang = None
+        self.cards = {}
+        self.card_actions = {}
+        self.card = None
+        self.links = []
+        self.robots = None
+        self.author = None
+        self.og_url = None
+        self.schema = None
+        self.in_schema = False
+        self.feed(html)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "html":
+            self.lang = attrs["lang"]
+        if tag == "article" and "data-name" in attrs:
+            self.card = attrs["data-name"]
+            self.cards[self.card] = attrs
+            self.card_actions[self.card] = []
+        if self.card and tag == "a" and "project-action" in attrs.get("class", "").split():
+            self.card_actions[self.card].append(attrs)
+        if tag == "link":
+            self.links.append(attrs)
+        if tag == "meta":
+            if attrs.get("name") == "robots":
+                self.robots = attrs["content"]
+            if attrs.get("name") == "author":
+                self.author = attrs["content"]
+            if attrs.get("property") == "og:url":
+                self.og_url = attrs["content"]
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self.in_schema = True
+
+    def handle_data(self, data):
+        if self.in_schema:
+            self.schema = json.loads(data)
+
+    def handle_endtag(self, tag):
+        if tag == "article":
+            self.card = None
+        if tag == "script":
+            self.in_schema = False
+
+
+class ReleaseTest(unittest.TestCase):
+    def setUp(self):
+        self.rows = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
+        self.website_checks = json.loads((ROOT / "website-audit.json").read_text(encoding="utf-8"))["entries"]
+
+    def test_both_languages_expose_the_same_projects_and_canonicals(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            build(out)
+            expected = {row["name"] for row in self.rows}
+            expected_online = {row["online_url"] for row in self.rows if row.get("online_url")}
+            for subdir, lang in (("", "zh-CN"), ("en/", "en")):
+                source = (out / subdir / "index.html").read_text(encoding="utf-8")
+                page = Page(source)
+                self.assertEqual(page.robots, "index,follow")
+                self.assertEqual(page.og_url, PAGES_URL + subdir)
+                self.assertEqual(page.schema["author"]["url"], ANDY_URL)
+                self.assertEqual(page.author, page.schema["author"]["name"])
+                self.assertEqual(page.schema["citation"], PAGES_URL + AUDIT_FILE)
+                hero = source.split('<section class="hero-main"', 1)[1].split("</section>", 1)[0]
+                self.assertIn("AIPMAndy</code>", hero)
+                self.assertIn('href="https://metaver.vip/"', hero)
+                self.assertIn('href="https://www.a6no1.cn/"', hero)
+                self.assertEqual(source.count('class="service-cta"'), 1)
+                self.assertIn('href="https://metaver.vip/services#creator"', source)
+                self.assertIn('id="coverage" type="range"', source)
+                self.assertEqual(page.lang, lang)
+                self.assertSetEqual(set(page.cards), expected)
+                for row in self.rows:
+                    name = row["name"]
+                    actions = page.card_actions[name]
+                    self.assertEqual(page.cards[name]["data-website-status"], self.website_checks[name]["status"])
+                    expected_actions = [row["online_url"], row["url"]] if row.get("online_url") else [row["url"]]
+                    self.assertEqual([a["href"] for a in actions], expected_actions, name)
+                    self.assertIn("primary", actions[0]["class"].split())
+                    self.assertTrue(all("primary" not in a["class"].split() for a in actions[1:]))
+                self.assertEqual(
+                    [link["href"] for link in page.links if link.get("rel") == "canonical"],
+                    [PAGES_URL + subdir],
+                )
+                alternates = {link.get("hreflang"): link["href"] for link in page.links if "hreflang" in link}
+                self.assertEqual(alternates, {"zh-CN": PAGES_URL, "en": PAGES_URL + "en/", "x-default": PAGES_URL})
+                self.assertSetEqual(
+                    {item["url"] for item in page.schema["mainEntity"]["itemListElement"]},
+                    expected_online,
+                )
+                self.assertIn("JSONL", page.cards["FreeJSONL"]["data-terms"])
+                self.assertEqual(page.cards["FreePublish"]["data-kind"], "tool")
+                self.assertEqual(page.cards["AI-Awareness-Club"]["data-kind"], "site")
+                self.assertEqual(page.cards["ai-era-survival-guide"]["data-kind"], "guide")
+            sitemap = ElementTree.parse(out / "sitemap.xml")
+            self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], [PAGES_URL, PAGES_URL + "en/"])
+            self.assertTrue((out / "favicon.png").read_bytes().startswith(b"\x89PNG"))
+            self.assertEqual((out / AUDIT_FILE).read_bytes(), (ROOT / AUDIT_FILE).read_bytes())
+
+    def test_preview_does_not_emit_production_indexing_signals(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            build(out, PAGES_URL, preview=True)
+            page = Page((out / "index.html").read_text(encoding="utf-8"))
+            self.assertEqual(page.robots, "noindex,nofollow")
+            self.assertIsNone(page.schema)
+            self.assertFalse((out / "sitemap.xml").exists())
+
+    def test_default_and_nested_deployment_packages(self):
+        with tempfile.TemporaryDirectory() as tmp, patch("package.ROOT", Path(tmp)):
+            out = Path(tmp) / "dist"
+            package()
+            home = Page((out / "index.html").read_text(encoding="utf-8"))
+            self.assertEqual(home.schema["url"], PAGES_URL)
+            self.assertTrue((out / "sitemap.xml").exists())
+            self.assertFalse((out / "robots.txt").exists())
+
+            alternative = "https://example.org/"
+            package(alternative)
+            self.assertIn(f"Sitemap: {alternative}sitemap.xml", (out / "robots.txt").read_text())
+            en = Page((out / "en/index.html").read_text(encoding="utf-8"))
+            self.assertEqual(en.schema["url"], alternative + "en/")
+            self.assertEqual(en.schema["citation"], alternative + AUDIT_FILE)
+
+            package(preview=True)
+            for file in ("robots.txt", "sitemap.xml", AUDIT_FILE):
+                self.assertFalse((out / file).exists())
+
+    def test_alternative_base_cannot_close_the_json_ld_script(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            base = "https://example.org/</script>/"
+            build(out, base)
+            html = (out / "index.html").read_text(encoding="utf-8")
+            page = Page(html)
+            self.assertEqual(page.schema["url"], base)
+            self.assertEqual(page.og_url, base)
+            self.assertIn(r"\u003c/script>", html)
+
+    def test_source_tool_is_separate_from_repository_inventory(self):
+        hosted = next(row for row in self.rows if row.get("source_path"))
+        validate_rows([hosted], self.website_checks)
+        self.assertEqual(compare([], [hosted])["no_longer_eligible_or_missing"], [])
+        with self.assertRaises(ValueError):
+            validate_rows([dict(hosted, source_path="../jsonl-validator")], self.website_checks)
+        with self.assertRaises(ValueError):
+            validate_rows([dict(hosted, online_url="https://example.org/")], self.website_checks)
+
+    def test_link_needs_project_specific_page_evidence(self):
+        project = next(row for row in self.rows if row["name"] == "FreeLocalAI")
+        bad_check = {"FreeLocalAI": {"status": "verified", "selected": {
+            "http": 200, "final": project["online_url"], "type": project["entry_type"],
+            "title": "Generic template", "content_signal": "",
+        }}}
+        with self.assertRaises(ValueError):
+            validate_rows([project], bad_check)

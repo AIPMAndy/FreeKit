@@ -1,41 +1,60 @@
-# FreeKit · 星觉公开项目导航
+# FreeKit · 星觉科技公开工具库
 
-FreeKit v0.2 brings together 138 public AIPMAndy projects in a static, bilingual catalog with search, filters and local favorites.
+FreeKit 收录 AI 酋长 Andy 和星觉科技的在线工具、资源库和实践指南。中文和 English 各有独立静态页面。搜索支持项目名、中文用途和英文关键词。分类、类型和收藏可同时筛选。
 
-## 如何使用 / Usage
+[GitHub Pages](https://aipmandy.github.io/FreeKit/) · [现有 ChatGPT Sites](https://freekit.andyaipm.chatgpt.site/) · [English source](en/index.html)
 
-按名称或分类搜索；可叠加项目类型和已核对页面筛选，并收藏常用项目。收藏与语言偏好保存在当前浏览器的 localStorage（浏览器禁用存储或清除站点数据时可能无法保留），不会同步到其他设备。存储不可用或收藏数据损坏时页面会提示当前会话限制，不覆盖损坏的收藏记录。点击项目名或源码进入相应仓库；只有历史页面已核对的条目才提供直接页面入口。
+## 使用
 
-此导航不是 138 个项目的功能认证，也不是所有项目的统一开源许可证。核对日期见 [review.json](review.json)，每个项目的许可及证据见 [projects.json](projects.json)。
+1. 在搜索框输入用途或项目名，例如 `截图打码`、`image compression` 或 `JSONL`。桌面用 `Ctrl+K` / `⌘K` 聚焦搜索。
+2. 将类型选为「在线入口」可直接打开对应页面。用星标收藏项目，用页眉的「收藏」查看保存的条目。收藏保存在当前网站的浏览器存储。
+3. 搜索下方可复制微信号，并直接访问 Andy 个人官网和星觉科技公司官网。使用指南下有图片转换、JSONL 校验和截图遮挡演示。内容创作者可继续查看官网的个人 AI + IP 陪跑。
 
-## Run locally
+## 本地运行与核对
 
-Open `index.html` directly or serve the repository locally:
+需要 Python 3，无需安装前端依赖。可以直接打开已生成的 `index.html`，也可以在仓库根目录运行。
+
 ```sh
 python3 scripts/build.py
 python3 -m http.server 8000
 ```
 
-The catalog lives in `projects.json`, the page template in `src/template.html`. Run `python3 tests/test_catalog.py` to test the listing eligibility rules. Run `python3 scripts/audit_catalog.py` to compare the catalog against public repositories; changes are review-only and are not published automatically.
+`projects.json` 保存目录。模板、样式和交互位于 `src/`，生成器输出 `index.html`、`en/index.html`、`favicon.png`、`sitemap.xml` 和 `llms.txt`。更新源文件后一起提交生成文件。
 
-Run the reproducible browser regression with `python3 -m pip install playwright==1.51.0`, `python3 -m playwright install chromium`, then `python3 tests/browser_catalog.py`. It rebuilds the actual catalog and checks keyboard, search, filters, favorites, storage failures, language, and 360/390/1280px layouts. It is not a production or real-device audit.
+```sh
+python3 -B -m unittest discover -s tests
+python3 -B scripts/audit_catalog.py
+python3 -B scripts/package.py --preview
+```
 
-## Publish
+目录审计使用公开 GitHub API，输出候选和移除项供人工核对。预览输出在 `dist/`，包含两种语言和 `noindex`。
 
-For the first release, use the dedicated repository's Settings → Pages → Deploy from a branch → main → /(root). The checked-in `index.html` and `.nojekyll` require no server, external package or build action. The proposed GitHub Pages address is https://aipmandy.github.io/FreeKit/; confirm publication and HTTP behavior before promoting it.
+## 公开入口核验
 
-Alternatively, run `python3 scripts/package.py` to generate `dist/` for a separately authorized static host. Set FREEKIT_SITE_URL only to the actual deployment URL to generate canonical metadata and a sitemap.
+2026-12-06 UTC 复查原候选的 142 项，并补入两个有实际源码的新项目。当前目录共 144 项。逐项读取公开 README 或托管源码，结合 GitHub 主页及 Pages 记录、托管目录、sitemap 和现有公开 Sites，匿名检查目录内的 162 个候选 URL 核对项目归属及页面正文。
 
-## Review boundaries
+本轮找回 70 个项目入口，加上原候选的 13 个，现有 **83 个已核验入口**。其中 21 个网页工具、50 个在线阅读页、12 个项目站。另有 58 项仅找到公开源码、3 项待核、0 项明确访问受限。
 
-The 2026-12-04 audit found 140 eligible public repositories, excluded the profile and hosting-source repositories, and retained 138 projects. 16 README/license pairs were reviewed; seven project pages were retrievable, not independently functionally tested. The remaining 122 entries are provisional public repository links, not a guarantee of verified functionality or open-source licensing. FreeCover editor is unverified. See `review.json`.
+核验通过的卡片用主按钮打开对应网站，源码放在同卡片。其余卡片打开源码，并展示状态。[逐项核验清单](website-audit.md) · [结构化证据](website-audit.json)
 
-The archived in-memory Chromium test report records 20 checks, not a live production audit. No paid infrastructure, credentials, private repositories, or other sites are needed for this release.
+## 许可与收藏
 
-## License and contributions / 许可与贡献
+FreeKit 目录仓当前无单独 LICENSE。项目的代码许可与内容授权详见各原仓。历史抽查与 v0.2 测试可查看 [review.json](review.json) 和 [test-results.json](test-results.json)。
 
-At the audited revision, FreeKit has no root `LICENSE` file; public access alone does not grant an open-source license. Check each linked project's own license before reuse. To report an incorrect entry, include its public repository URL, evidence and review date in an issue or pull request; do not add private repositories or unverified live links.
+收藏保存在当前浏览器。浏览器存储受限或收藏记录损坏时，页面会说明本次会话的存储限制。可用现有浏览器回归脚本 `python3 -B tests/browser_catalog.py` 复现桌面、移动和存储检查，需已有 Playwright 与 Chromium。
 
-## 作者与联系 / Author
+## 部署
 
-AI 酋长 Andy · 微信 `AIPMAndy` · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · [咨询与服务](https://metaver.vip/services)。
+GitHub Pages 已使用本仓的 `main` 分支和根目录。根目录生成文件的 canonical 为当前 Pages 地址。GitHub Pages 项目受站点根目录的 robots.txt 管理，页面本身声明可索引；项目站点地图包含中英两个入口。合并候选会触发 Pages 发布，应在发布后重新核对双语页面、站点地图和匿名访问。
+
+默认打包使用现有 GitHub Pages 地址。为已授权的其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。
+
+```sh
+FREEKIT_SITE_URL=https://freekit.andyaipm.chatgpt.site/ python3 -B scripts/package.py
+```
+
+独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口是 GitHub Pages。现有 Sites 的 `/robots.txt` 和 `/sitemap.xml` 在匿名核验中均返回首页 HTML，正式索引使用 Pages。
+
+上线后的独立核验可从获准发布的提交运行 `python3 -B tests/live_catalog.py`。它逐字节比对匿名访问的中英文首页、站点地图和核验记录，并检查 origin 根目录的 robots 响应。候选 CI 在本地测试服务器运行相同的文件比对和浏览器回归。
+
+AI 酋长 Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`

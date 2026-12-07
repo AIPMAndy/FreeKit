@@ -8,7 +8,7 @@ def eligible(r):
  return (r.get('owner',{}).get('login','').lower()=='aipmandy' and r.get('private') is False and r.get('visibility')=='public' and r.get('fork') is False and r.get('archived') is False and r.get('name','').lower() not in EXCLUDED)
 def compare(repos, catalog):
  actual={r['name'].lower():r['name'] for r in repos if eligible(r)}
- known={r['name'].lower():r['name'] for r in catalog}
+ known={r['name'].lower():r['name'] for r in catalog if not r.get('source_path')}
  return {'new_candidates':sorted(actual[n] for n in actual.keys()-known.keys()),'no_longer_eligible_or_missing':sorted(known[n] for n in known.keys()-actual.keys()),'matched':len(actual.keys()&known.keys()),'eligible':len(actual),'action':'Review candidates and removals manually before publishing. No catalog file was modified.'}
 def fetch():
  out=[]
