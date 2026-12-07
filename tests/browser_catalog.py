@@ -22,6 +22,12 @@ with sync_playwright() as p:
         expect(page.locator(".tool:visible")).to_have_count(138)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.locator(".tool").first.evaluate("(e) => getComputedStyle(e).transitionDuration === '0s'")
+        page.locator('[data-jump="ai"]').click()
+        expect(page.locator('.filter[data-cat="ai"]')).to_have_attribute("aria-pressed", "true")
+        assert page.locator(".tool:visible").count() > 0
+        assert page.locator(".tool:visible").count() < 138
+        page.locator('.filter[data-cat="all"]').click()
+        page.reload()
         page.keyboard.press("Tab")
         expect(page.locator(".skip")).to_be_focused()
         page.keyboard.press("Control+k")
@@ -55,7 +61,7 @@ with sync_playwright() as p:
         page.locator('#copy-wechat').click()
         expect(page.locator('#copy-status')).to_have_text('Copied')
         assert page.evaluate('window.__copied') == 'AIPMAndy'
-        page.evaluate("navigator.clipboard.writeText=async()=>{throw new Error('denied')}")
+        page.evaluate("() => { navigator.clipboard.writeText=async()=>{throw new Error('denied')}; }")
         page.locator('#copy-wechat').click()
         expect(page.locator('#copy-status')).to_contain_text('manually')
         expect(page.locator('#copy-wechat')).to_be_focused()
