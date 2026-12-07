@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 before = (ROOT / "index.html").read_bytes()
 subprocess.run([sys.executable, str(ROOT / "scripts/build.py")], check=True)
 assert before == (ROOT / "index.html").read_bytes(), "Generated index differs from source"
-url = (ROOT / "index.html").as_uri()
+url = os.getenv("FREEKIT_TEST_URL") or (ROOT / "index.html").as_uri()
 with sync_playwright() as p:
     browser = p.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH") or None)
     for width in (360, 390, 1280):
@@ -22,6 +22,12 @@ with sync_playwright() as p:
         expect(page.locator(".tool:visible")).to_have_count(138)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.locator(".tool").first.evaluate("(e) => getComputedStyle(e).transitionDuration === '0s'")
+        page.locator('[data-jump="ai"]').click()
+        expect(page.locator('.filter[data-cat="ai"]')).to_have_attribute("aria-pressed", "true")
+        assert page.locator(".tool:visible").count() > 0
+        assert page.locator(".tool:visible").count() < 138
+        page.locator('.filter[data-cat="all"]').click()
+        page.reload()
         page.keyboard.press("Tab")
         expect(page.locator(".skip")).to_be_focused()
         page.keyboard.press("Control+k")
@@ -47,6 +53,18 @@ with sync_playwright() as p:
         expect(page.locator("html")).to_have_attribute("lang", "en")
         for href in ("https://metaver.vip/", "https://www.a6no1.cn/", "https://metaver.vip/services"):
             expect(page.locator(f"footer a[href='{href}']")).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        expect(page.locator('link[rel=canonical]')).to_have_attribute('href', 'https://aipmandy.github.io/FreeKit/')
+        assert page.locator('script[type="application/ld+json"]').evaluate('(e) => JSON.parse(e.textContent).author.name') == 'AI 酋长 Andy'
+        # Deterministically exercise both clipboard outcomes without writing a real user's clipboard.
+        page.evaluate("Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async v=>{window.__copied=v}}})")
+        page.locator('#copy-wechat').click()
+        expect(page.locator('#copy-status')).to_have_text('Copied')
+        assert page.evaluate('window.__copied') == 'AIPMAndy'
+        page.evaluate("() => { navigator.clipboard.writeText=async()=>{throw new Error('denied')}; }")
+        page.locator('#copy-wechat').click()
+        expect(page.locator('#copy-status')).to_contain_text('manually')
+        expect(page.locator('#copy-wechat')).to_be_focused()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert not errors, errors
         ctx.close()

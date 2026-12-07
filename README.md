@@ -22,9 +22,9 @@ Run the reproducible browser regression with `python3 -m pip install playwright=
 
 ## Publish
 
-For the first release, use the dedicated repository's Settings → Pages → Deploy from a branch → main → /(root). The checked-in `index.html` and `.nojekyll` require no server, external package or build action. The proposed GitHub Pages address is https://aipmandy.github.io/FreeKit/; confirm publication and HTTP behavior before promoting it.
+For the first release, use the dedicated repository's Settings → Pages → Deploy from a branch → main → /(root). The checked-in `index.html` and `.nojekyll` require no server, external package or build action. GitHub Pages reported a successful deployment of commit `ab54ffad9c2c9cf83290c5437321953bfbafb2b6` at https://aipmandy.github.io/FreeKit/ ([deployment log](https://github.com/AIPMAndy/FreeKit/actions/runs/47638128643)). Independent public HTTP/byte and online browser verification are separate checks. Main CI now checks the published index and sitemap against the committed bytes before online browser regression. The origin-level robots policy belongs to the hosting repository, not this project subpath.
 
-Alternatively, run `python3 scripts/package.py` to generate `dist/` for a separately authorized static host. Set FREEKIT_SITE_URL only to the actual deployment URL to generate canonical metadata and a sitemap.
+Alternatively, run `python3 scripts/package.py` to generate `dist/` for a separately authorized static host. The default canonical and sitemap point to the official Pages URL; set FREEKIT_SITE_URL only to the actual authorized alternative deployment URL to replace canonical metadata and generate its sitemap.
 
 ## Review boundaries
 
