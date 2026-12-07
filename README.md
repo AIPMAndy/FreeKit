@@ -55,6 +55,6 @@ FREEKIT_SITE_URL=https://freekit.andyaipm.chatgpt.site/ python3 -B scripts/packa
 
 独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口是 GitHub Pages。现有 Sites 的 `/robots.txt` 和 `/sitemap.xml` 在匿名核验中均返回首页 HTML，正式索引使用 Pages。
 
-上线后的独立核验可从获准发布的提交运行 `python3 -B tests/live_catalog.py`。它逐字节比对匿名访问的中英文首页、站点地图和核验记录，并检查 origin 根目录的 robots 响应。候选 CI 在本地测试服务器运行相同的文件比对和浏览器回归。
+上线后的独立核验可从获准发布的提交运行 `python3 -B tests/live_catalog.py`。它逐字节比对匿名访问的中英文首页、站点地图和核验记录，并检查 origin 根目录的 robots 响应。候选 CI 在本地测试服务器运行相同的文件比对和浏览器回归；跟随系统深浅色，覆盖 320/360/390/1280px。合并后主线 CI 使用 `tests/public_browser.py` 等待精确发布字节，再在真实公网 URL 上运行 360/390/1280px 深浅色回归；不将本地 HTTP 或部署状态视为线上验收。
 
 AI 酋长 Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`
