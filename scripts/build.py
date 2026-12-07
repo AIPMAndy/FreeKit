@@ -4,9 +4,8 @@
 import html
 import json
 import re
-import struct
-import zlib
 from pathlib import Path
+from shutil import copyfile, copytree
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
@@ -83,6 +82,10 @@ def validate_rows(rows, website_checks):
         known.add(slug)
 
 
+def icon(name):
+    return f'<span class="ui-icon icon-{name}" aria-hidden="true"></span>'
+
+
 def project_card(row, lang):
     name = row["name"]
     category = row["category"]
@@ -115,9 +118,9 @@ def project_card(row, lang):
     return (
         f'<article class="project" data-name="{escape(name)}" data-category="{category}"'
         f' data-kind="{kind}" data-online="{str(bool(live)).lower()}" data-website-status="{row["website_status"]}" data-terms="{escape(terms)}">\n'
-        f'  <div class="project-top"><span class="project-badge {category}">{escape(badge)}</span>'
+        f'  <div class="project-top"><span class="project-badge {category}">{icon(category)}{escape(badge)}</span>'
         f' <button class="star js-only" type="button" aria-pressed="false"'
-        f' aria-label="{SCREEN_COPY["favorite"][lang]} {escape(name)}">☆</button></div>\n'
+        f' aria-label="{SCREEN_COPY["favorite"][lang]} {escape(name)}">{icon("favorite")}</button></div>\n'
         f'  <h3><a href="{escape(live or row["url"])}" {OPEN_LINK}>{escape(name)}</a></h3>\n'
         f'{details}'
         f'  <div class="project-foot"><span class="project-status">{escape(status)}</span>{links}</div>\n'
@@ -128,10 +131,10 @@ def project_card(row, lang):
 def quick_links(by_name, lang):
     return "\n".join(
         f'<li><a href="{escape(by_name[name]["online_url"])}" {OPEN_LINK}>'
-        f'<span class="quick-icon {by_name[name]["category"]}" aria-hidden="true">{icon}</span>'
+        f'<span class="tool-art art-{art}" aria-hidden="true"></span>'
         f'<span><strong>{escape(name)}</strong><span class="quick-summary">{escape(summary[lang])}</span>'
         f'</span></a></li>'
-        for name, icon, summary in QUICK_LINKS
+        for name, art, summary in QUICK_LINKS
     )
 
 
@@ -234,31 +237,6 @@ def llms_text(site, online):
     return "\n".join(body) + "\n"
 
 
-def favicon():
-    """Generate a small PNG version of the FreeKit mark."""
-    size = 32
-    pixels = bytearray()
-    for row in range(size):
-        pixels.append(0)
-        for col in range(size):
-            x, y = col - 15.5, row - 15.5
-            outside = max(abs(x) - 9.5, 0) ** 2 + max(abs(y) - 9.5, 0) ** 2 > 36
-            petals = min(abs(x), abs(y), abs(x - y) * .707, abs(x + y) * .707) < 1.35
-            if outside:
-                rgba = (0, 0, 0, 0)
-            elif petals and x * x + y * y <= 91:
-                rgba = (215, 244, 139, 255)
-            else:
-                rgba = (167, 32, 57, 255)
-            pixels.extend(rgba)
-
-    def chunk(kind, data):
-        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
-
-    header = struct.pack(">IIBBBBB", size, size, 8, 6, 0, 0, 0)
-    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(pixels)) + chunk(b"IEND", b"")
-
-
 def build(out=ROOT, site_url=PAGES_URL, preview=False):
     rows = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
     audit_path = ROOT / AUDIT_FILE
@@ -276,25 +254,26 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     js = (ROOT / "src/catalog.js").read_text(encoding="utf-8").rstrip()
 
     for lang, (code, suffix, locale) in enumerate(LANGUAGES):
+        root = "../" if lang else "./"
         values = {key: escape(pair[lang]) for key, pair in COPY.items()}
         values["COVERAGE"] = COPY["COVERAGE"][lang].format(total=len(rows), online=len(online))
         values["RESULTS"] = COPY["RESULTS"][lang].format(count=len(rows))
         values.update({
             "LANG": code,
             "OG_LOCALE": locale,
-            "ROOT": "../" if lang else "./",
+            "ROOT": root,
             "LANG_LINK": "../" if lang else "./en/",
             "OTHER_LANG": LANGUAGES[1 - lang][0],
             "LANG_LABEL": "简体中文" if lang else "English",
             "HEAD": seo_head(site, lang, online, preview),
-            "STYLE": css,
+            "STYLE": css.replace("@@ROOT@@", root),
             "SCRIPT": js,
             "UI_COPY": json_script({key: pair[lang] for key, pair in SCREEN_COPY.items()}),
             "QUICK_LINKS": quick_links(by_name, lang),
             "RECIPES": recipes(by_name, lang),
             "CATEGORIES": "\n".join(
                 f'<button class="chip" type="button" data-category="{key}"'
-                f' aria-pressed="{str(key == "all").lower()}">{escape(pair[lang])}</button>'
+                f' aria-pressed="{str(key == "all").lower()}">{icon(key)}{escape(pair[lang])}</button>'
                 for key, pair in CATEGORIES.items()
             ),
             "KINDS": "\n".join(
@@ -310,7 +289,9 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         if (out / AUDIT_FILE).resolve() != audit_path:
             (out / AUDIT_FILE).write_bytes(audit_bytes)
     (out / "llms.txt").write_text(llms_text(site, online), encoding="utf-8")
-    (out / "favicon.png").write_bytes(favicon())
+    if out.resolve() != ROOT:
+        copyfile(ROOT / "favicon.png", out / "favicon.png")
+        copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
     print(f"Built two language pages, {len(rows)} projects, {len(online)} public links")
 
 

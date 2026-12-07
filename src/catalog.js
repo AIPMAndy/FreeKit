@@ -6,7 +6,6 @@
   const categories = [...document.querySelectorAll('button[data-category]')];
   const kind = $('#kind');
   const favoritesButton = $('#favorites');
-  const favoritesMark = favoritesButton.querySelector('[aria-hidden]');
   const language = $('#language');
   const grid = $('#projects');
   const results = $('#results');
@@ -60,7 +59,6 @@
 
   function paintFavorite(project) {
     const saved = favorites.has(project.name);
-    project.star.textContent = saved ? '★' : '☆';
     project.star.setAttribute('aria-pressed', String(saved));
     project.star.setAttribute('aria-label',
       (saved ? labels.unfavorite : labels.favorite) + ' ' + project.el.dataset.name);
@@ -98,7 +96,6 @@
     empty.hidden = visible > 0;
     clear.hidden = search.value.length === 0;
     favoritesButton.setAttribute('aria-pressed', String(favoritesOnly));
-    favoritesMark.textContent = favoritesOnly ? '★' : '☆';
   }
 
   function selectCategory(value) {

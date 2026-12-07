@@ -117,9 +117,9 @@ SCREEN_COPY = {
 }
 
 QUICK_LINKS = (
-    ("FreePhoto", "P", ("压缩图片、变更格式", "Compress and convert images")),
-    ("FreeJSONL", "J", ("校验 JSONL 和 NDJSON", "Validate JSONL and NDJSON")),
-    ("FreeToken", "AI", ("查看 AI API 免费额度", "Find free AI API tiers")),
+    ("FreePhoto", "photo", ("压缩图片、变更格式", "Compress and convert images")),
+    ("FreeJSONL", "jsonl", ("校验 JSONL 和 NDJSON", "Validate JSONL and NDJSON")),
+    ("FreeToken", "token", ("查看 AI API 免费额度", "Find free AI API tiers")),
 )
 
 RECIPES = (

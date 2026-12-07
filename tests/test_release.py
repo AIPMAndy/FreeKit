@@ -77,6 +77,10 @@ class ReleaseTest(unittest.TestCase):
             for subdir, lang in (("", "zh-CN"), ("en/", "en")):
                 source = (out / subdir / "index.html").read_text(encoding="utf-8")
                 page = Page(source)
+                media_root = "../" if subdir else "./"
+                self.assertIn(f'src="{media_root}assets/brand-mark.webp"', source)
+                self.assertIn(f'mask: url("{media_root}assets/ui-icons.webp")', source)
+                self.assertIn(f'background: url("{media_root}assets/tool-art.webp")', source)
                 self.assertEqual(page.robots, "index,follow")
                 self.assertEqual(page.og_url, PAGES_URL + subdir)
                 self.assertEqual(page.schema["author"]["url"], ANDY_URL)
@@ -116,6 +120,8 @@ class ReleaseTest(unittest.TestCase):
             sitemap = ElementTree.parse(out / "sitemap.xml")
             self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], [PAGES_URL, PAGES_URL + "en/"])
             self.assertTrue((out / "favicon.png").read_bytes().startswith(b"\x89PNG"))
+            for asset in ("favicon.png", "assets/brand-mark.webp", "assets/tool-art.webp", "assets/ui-icons.webp"):
+                self.assertEqual((out / asset).read_bytes(), (ROOT / asset).read_bytes())
             self.assertEqual((out / AUDIT_FILE).read_bytes(), (ROOT / AUDIT_FILE).read_bytes())
 
     def test_preview_does_not_emit_production_indexing_signals(self):
