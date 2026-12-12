@@ -13,7 +13,7 @@ from threading import Thread
 from playwright.sync_api import expect, sync_playwright
 
 from live_catalog import ASSETS, verify_files
-from photo_flow import exercise
+from photo_flow import check_png_fallback, exercise
 
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
@@ -270,6 +270,7 @@ def main():
                 test_clipboard(browser, url)
                 test_toolbox(browser, url)
                 exercise(browser, url)
+                check_png_fallback(browser, url)
                 browser.close()
         finally:
             server.shutdown()
