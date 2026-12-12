@@ -12,4 +12,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
   </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/compress-image/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/en/compress-image/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/redact-screenshot/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/en/redact-screenshot/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/validate-jsonl/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
+  <url>
+    <loc>https://aipmandy.github.io/FreeKit/en/validate-jsonl/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeKit/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeKit/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeKit/" />
+  </url>
 </urlset>

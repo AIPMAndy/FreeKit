@@ -6,10 +6,13 @@ FreeKit 收录 AI 酋长 Andy 和星觉科技的在线工具、资源库和实�
 
 ## 使用
 
-1. 点「开始使用」跳至常用任务，目录同时筛出 21 个网页工具。首屏可选 JPG 或 PNG 下载转换后的样图。样图由 OpenAI ImageGen 生成，浏览器在本机转换，不读取用户文件。处理自己的图片请打开 FreePhoto。
-2. 在搜索框输入用途或项目名，例如 `截图打码`、`image compression` 或 `JSONL`。桌面用 `Ctrl+K` / `⌘K` 聚焦搜索。
-3. 将类型选为「在线入口」可直接打开对应页面。用星标收藏项目，用页眉的「收藏」查看保存的条目。收藏保存在当前网站的浏览器存储。
-4. 首屏按钮下可复制微信号，并直接访问 Andy 个人官网和星觉科技公司官网。使用指南下有图片转换、JSONL 校验和截图遮挡演示。内容创作者可继续查看官网的个人 AI + IP 陪跑。
+1. 首屏搜索支持任务名、项目名和中英文关键词。用方向键选择建议，回车直达项目。按 ⌘K 或 Ctrl+K 可以直接搜索完整目录。
+2. 点工具箱上的照片、色板和代码括号，分别试用图片转换、遮挡范围预览和逐行校验。图片转换只使用内置样图，JSONL 文本只在本地处理。
+3. 常用工具可以直接打开。点「查看全部 21 款工具」会筛出网页工具。分类和类型可以叠加，复制筛选链接时排除搜索词和收藏记录。切换中英文会保留筛选。浏览器记住主动选择的语言。
+4. 首页、实操页和失效链接页均提供微信 AIPMAndy、[X @AIPMAndy](https://x.com/AIPMAndy)、个人官网、公司官网和 GitHub。微信复制失败时可以手动复制选中的文字。页面内只记录本次打开期间的匿名动作计数，未接入第三方统计。
+5. 图片压缩、截图遮挡和 JSONL 校验各有独立中英文示例和分享封面。视觉素材包含由 OpenAI ImageGen 制作的工具箱和原有雪山样图。
+
+6. 在「收藏 → 迁移收藏」导出 JSON，到另一台设备或新域名手动导入。只合并当前目录里的项目名，不包含搜索词。不同域名无法直接读取旧浏览器的收藏。迁移前，原站需先提供带导出功能的版本。
 
 ## 本地运行与核对
 
@@ -46,12 +49,12 @@ FreeKit 目录仓当前无单独 LICENSE。项目的代码许可与内容授权�
 
 ## 部署
 
-GitHub Pages 已使用本仓的 `main` 分支和根目录。根目录生成文件的 canonical 为当前 Pages 地址。GitHub Pages 项目受站点根目录的 robots.txt 管理，页面本身声明可索引；项目站点地图包含中英两个入口。合并候选会触发 Pages 发布，应在发布后重新核对双语页面、站点地图和匿名访问。
+GitHub Pages 已使用本仓的 `main` 分支和根目录。根目录生成文件的 canonical 为当前 Pages 地址。GitHub Pages 项目受站点根目录的 robots.txt 管理，页面本身声明可索引；项目站点地图包含中英文目录和六个实操页。合并候选会触发 Pages 发布，应在发布后重新核对双语页面、站点地图和匿名访问。
 
-默认打包使用现有 GitHub Pages 地址。为已授权的其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。
+默认打包使用现有 GitHub Pages 地址，本地构建不改变公开解析。为已授权的其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。
 
 ```sh
-FREEKIT_SITE_URL=https://freekit.andyaipm.chatgpt.site/ python3 -B scripts/package.py
+FREEKIT_SITE_URL=https://example.org/ python3 -B scripts/package.py
 ```
 
 独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口是 GitHub Pages。现有 Sites 的 `/robots.txt` 和 `/sitemap.xml` 在匿名核验中均返回首页 HTML，正式索引使用 Pages。

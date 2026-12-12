@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,follow">
+  <title>找不到这个页面 · FreeKit</title>
+  <meta name="description" content="换个关键词，在 FreeKit 目录里查找工具或教程。">
+  <link rel="icon" href="/FreeKit/favicon.png">
+  <script>
+    try {
+      const language = localStorage.getItem('freekit.lang');
+      if (language === 'en' || (!language && /^en\b/i.test(navigator.language))) document.documentElement.lang = 'en';
+    } catch {
+      if (/^en\b/i.test(navigator.language)) document.documentElement.lang = 'en';
+    }
+  </script>
+  <style>
+    *{box-sizing:border-box}
+    html{font:16px/1.5 "Helvetica Neue",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#171715;background:white}
+    body{display:flex;flex-direction:column;width:min(1110px,90%);min-height:100vh;min-height:100svh;margin:auto}
+    html[lang=en] [data-cn],html[lang=zh-CN] [data-en],[hidden]{display:none!important}
+    a{color:inherit;text-decoration:none}
+    button,input{font:inherit;color:inherit;background:none;border:none}
+    a,button{display:inline-flex;align-items:center;min-height:44px;cursor:pointer}
+    a:hover{text-decoration:underline;text-underline-offset:4px}
+    :focus-visible{outline:3px solid #aa3200;outline-offset:3px}
+    header,footer,.brand,form{display:flex;align-items:center;gap:12px}
+    header{padding:14px 0;justify-content:space-between;border-bottom:1px solid #e5e5e1}
+    .brand{font-weight:700;font-size:25px;letter-spacing:-1px;gap:7px}
+    #locale{font-size:14px;font-weight:650}
+    html[lang=en] .cn,html[lang=zh-CN] .en{color:#686866}
+    main{display:grid;grid-template-columns:1fr 46%;gap:4%;align-items:center;flex:1;padding:45px 0}
+    section{min-width:0}
+    .code{font:650 1rem ui-monospace,monospace;color:#ab3600;letter-spacing:.05em}
+    h1{font-size:clamp(2.2rem,4.5vw,4.3rem);line-height:1.12;letter-spacing:-.045em;text-wrap:balance;margin:1.2rem 0}
+    h1::after{content:'';display:inline-block;width:.16em;height:.16em;border-radius:50%;background:#ff5b10;margin-left:.12em}
+    p{color:#595955;font-size:1.08rem;margin:0 0 1.5rem}
+    form{padding:5px 5px 5px 14px;border:1px solid #c5c5c2;border-radius:12px;margin-bottom:8px;box-shadow:0 5px 20px #15151209}
+    input{min-height:44px;flex:1;min-width:0}
+    form button{padding:0 16px;background:#171715;color:white;border-radius:8px;font-weight:600}
+    #catalog{font-weight:550;font-size:.94rem;color:#9f3100}
+    main img{display:block;width:100%;height:auto}
+    footer{border-top:1px solid #e5e5e1;padding:17px 0 max(env(safe-area-inset-bottom),20px);flex-wrap:wrap;column-gap:25px;row-gap:0;font-size:.94rem}
+    code{font:600 .94rem "Helvetica Neue",sans-serif;-webkit-user-select:all;user-select:all}
+    .wechat-entry{display:flex;align-items:center;position:relative;gap:8px;min-height:44px}
+    #copy-wechat{min-width:44px;justify-content:center;color:#9f3100;font-weight:600}
+    #copy-status:not(:empty){position:absolute;bottom:100%;left:0;padding:6px 10px;border-radius:6px;width:max-content;max-width:min(270px,85vw);background:#171715;color:white;font-size:.875rem;pointer-events:none}
+    @media(max-width:740px){
+      body{width:calc(100% - 40px)}
+      header{padding:9px 0}
+      .brand{font-size:21px}
+      main{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:18px;padding:32px 0 20px}
+      main img{width:min(75%,310px);align-self:center}
+      h1{font-size:clamp(2.1rem,8.9vw,3rem);margin:12px 0}
+      p{font-size:1rem;margin-bottom:1.2rem}
+      footer{column-gap:15px;font-size:.87rem}
+      .wechat-entry{flex-basis:100%}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/FreeKit/"><img src="/FreeKit/assets/brand-mark.webp" width="35" height="35" alt="">FreeKit</a>
+    <button id="locale" type="button" aria-label="CN / EN · 切换语言" hidden><span class="cn">CN</span>  /  <span class="en">EN</span></button>
+  </header>
+  <main>
+    <section>
+      <div class="code">404 / FreeKit</div>
+      <h1><span data-cn>找不到这个页面</span><span data-en>Page not found</span></h1>
+      <p><span data-cn>链接可能已失效。试试搜工具名或任务。</span><span data-en>This link may be out of date. Search by tool name or task.</span></p>
+      <form role="search" hidden>
+        <input id="query" type="search" maxlength="150" enterkeyhint="search" aria-label="搜索 FreeKit" placeholder="试试「图片压缩」" autocomplete="off">
+        <button type="submit"><span data-cn>搜索</span><span data-en>Search</span></button>
+      </form>
+      <a href="/FreeKit/#catalog" id="catalog"><span data-cn>查看所有项目</span><span data-en>Browse all projects</span> →</a>
+      <noscript><a href="/FreeKit/en/#catalog" lang="en">Browse all projects →</a></noscript>
+    </section>
+    <img src="/FreeKit/assets/toolbox-768.webp" alt="">
+  </main>
+  <footer>
+    <div class="wechat-entry" data-wechat>
+      <span><span data-cn>微信</span><span data-en>WeChat</span> <code>AIPMAndy</code></span>
+      <button id="copy-wechat" type="button" aria-describedby="copy-status" hidden><span data-cn>复制</span><span data-en>Copy</span></button>
+      <span id="copy-status" role="status"></span>
+    </div>
+    <a href="https://x.com/AIPMAndy" rel="me noopener noreferrer" target="_blank">X @AIPMAndy</a>
+    <a href="https://metaver.vip/"><span data-cn>个人官网</span><span data-en>Andy’s website</span></a>
+    <a href="https://www.a6no1.cn/"><span data-cn>公司官网</span><span data-en>Company website</span></a>
+    <a href="https://github.com/AIPMAndy">GitHub ↗</a>
+  </footer>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const catalog = document.getElementById('catalog');
+      const language = document.getElementById('locale');
+      const query = document.getElementById('query');
+      const form = query.form;
+      const brand = document.querySelector('.brand');
+      const mount = brand.getAttribute('href');
+      const messages = {"zh-CN":{"copied":"已复制微信号 AIPMAndy。","copyHelp":"请手动复制微信号 AIPMAndy。"},"en":{"copied":"Copied WeChat ID AIPMAndy.","copyHelp":"Copy the WeChat ID AIPMAndy manually."}};
+      const copyButton = document.getElementById('copy-wechat');
+      let labels;
+        async function copyWeChat(handle) {
+    try {
+      await navigator.clipboard.writeText(handle.textContent);
+      return true;
+    } catch {
+      const selection = window.getSelection();
+      if (!selection) return false;
+      const range = document.createRange();
+      range.selectNodeContents(handle);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      try {
+        if (!document.execCommand('copy')) return false;
+        selection.removeAllRanges();
+        return true;
+      } catch {
+        return false;
+      }
+    }
+  }
+
+  document.querySelectorAll('[data-wechat]').forEach((entry) => {
+    const feedback = entry.querySelector('[role="status"]');
+    let hideFeedback;
+    entry.querySelector('button').addEventListener('click', async () => {
+      const copied = await copyWeChat(entry.querySelector('code'));
+      clearTimeout(hideFeedback);
+      feedback.textContent = copied ? labels.copied : labels.copyHelp;
+      hideFeedback = setTimeout(() => { feedback.textContent = ''; }, copied ? 3200 : 8500);
+    });
+  });
+
+      function render() {
+        const en = root.lang === 'en';
+        labels = messages[root.lang];
+        copyButton.setAttribute('aria-label', en ? 'Copy WeChat ID' : '复制微信号');
+        document.getElementById('copy-status').textContent = '';
+        document.title = (en ? 'Page not found' : '找不到这个页面') + ' · FreeKit';
+        document.querySelector('meta[name=description]').content = en ? 'Find a tool or guide in the FreeKit directory.' : '在 FreeKit 目录里查找工具或教程。';
+        brand.href = mount + (en ? 'en/' : '');
+        catalog.href = brand.href + '#catalog';
+        language.setAttribute('aria-label', en ? 'CN / EN · Switch language' : 'CN / EN · 切换语言');
+        query.placeholder = en ? 'Try “compress images”' : '试试「图片压缩」';
+        query.setAttribute('aria-label', en ? 'Search FreeKit' : '搜索 FreeKit');
+      }
+      language.addEventListener('click', () => {
+        root.lang = root.lang === 'en' ? 'zh-CN' : 'en';
+        try { localStorage.setItem('freekit.lang', root.lang === 'en' ? 'en' : 'zh'); } catch {}
+        render();
+      });
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const q = query.value.trim();
+        location.assign(q ? brand.href + '#filter?' + new URLSearchParams({q}) : catalog.href);
+      });
+      render();
+      language.hidden = form.hidden = copyButton.hidden = false;
+    })();
+  </script>
+</body>
+</html>
