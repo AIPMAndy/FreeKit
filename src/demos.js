@@ -1,6 +1,6 @@
   // Static directory URLs stay canonical on the web and also work in a downloaded copy.
   if (location.protocol === 'file:') {
-    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language').forEach(link => {
+    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language, .photo-entry a, .open-compressor').forEach(link => {
       const url = new URL(link.href);
       if (url.pathname.endsWith('/')) url.pathname += 'index.html';
       link.href = url.href;

@@ -16,6 +16,8 @@ ASSETS = (
     ("assets/toolbox-768.webp", "assets/toolbox-768.webp", ("image/webp",)),
     ("assets/share-cn.jpg", "assets/share-cn.jpg", ("image/jpeg",)),
     ("assets/share-en.jpg", "assets/share-en.jpg", ("image/jpeg",)),
+    ("assets/share-compress-image-cn.jpg", "assets/share-compress-image-cn.jpg", ("image/jpeg",)),
+    ("assets/share-compress-image-en.jpg", "assets/share-compress-image-en.jpg", ("image/jpeg",)),
     ("sitemap.xml", "sitemap.xml", ("application/xml", "text/xml")),
     ("website-audit.json", "website-audit.json", ("application/json",)),
 ) + tuple((prefix + slug + "/", prefix + slug + "/index.html", ("text/html",))

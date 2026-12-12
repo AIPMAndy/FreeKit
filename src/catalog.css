@@ -144,6 +144,10 @@ kbd { white-space: nowrap; font: 500 .8rem/1.6 "Helvetica Neue",sans-serif; colo
 .brand-entries a { min-height: 44px; gap: .24rem; }
 .brand-entries a::after,.spotlight li a::after,.project-action.primary::after { content: "↗"; font-family: system-ui,sans-serif; }
 .instrument { margin: 0; min-width: 0; }
+.photo-entry { display: flex; justify-content: center; margin-top: -.65rem; position: relative; }
+.photo-entry a,.open-compressor { display: inline-flex; gap: .5rem; align-items: center; min-height: 44px; font-weight: 560; font-size: .94rem; color: var(--brand); }
+.photo-entry a:hover,.open-compressor:hover { text-decoration: underline; text-underline-offset: .25em; }
+.open-compressor { margin-right: 1rem; }
 .kit-scene { position: relative; width: 100%; isolation: isolate; }
 .kit-scene img { width: 100%; height: auto; display: block; mask-image: linear-gradient(to top,transparent 0,#000 3.5%,#000 99%,transparent),linear-gradient(to left,transparent,#000 4%,#000 96%,transparent); mask-composite: intersect; }
 .pin { width: 46px; height: 46px; display: flex; position: absolute; align-items: center; justify-content: center; translate: -50% -50%; border-radius: 50%; font: 450 24px/1 system-ui; }

@@ -12,8 +12,8 @@
 - WeChat: AIPMAndy
 
 ## Interactive guides
-- [如何压缩图片，保留清晰度](https://aipmandy.github.io/FreeKit/compress-image/)
-- [Compress images without losing the details](https://aipmandy.github.io/FreeKit/en/compress-image/)
+- [压缩图片](https://aipmandy.github.io/FreeKit/compress-image/)
+- [Compress an image](https://aipmandy.github.io/FreeKit/en/compress-image/)
 - [发截图前，怎样遮住隐私](https://aipmandy.github.io/FreeKit/redact-screenshot/)
 - [Hide private details in a screenshot](https://aipmandy.github.io/FreeKit/en/redact-screenshot/)
 - [快速定位 JSONL 错误行](https://aipmandy.github.io/FreeKit/validate-jsonl/)

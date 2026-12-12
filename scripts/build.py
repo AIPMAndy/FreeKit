@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
 from lessons import LESSONS
+from photo_copy import PHOTO_COPY, PHOTO_STATUS
 from site_copy import (
     CATEGORIES, COPY, ENTRY_ACTION, KINDS, QUICK_LINKS, RECIPES, SCREEN_COPY,
     SOURCE_ACTION, WEBSITE_STATUS,
@@ -212,6 +213,14 @@ def seo_head(site, lang, online, preview, lesson=None):
                        "name": lesson["title"][lang], "description": lesson["intro"][lang]})
         del schema["mainEntity"]
         del schema["citation"]
+        if lesson["slug"] == "compress-image":
+            schema["mainEntity"] = {
+                "@type": "WebApplication", "name": lesson["title"][lang],
+                "url": url, "applicationCategory": "MultimediaApplication",
+                "operatingSystem": "Any", "isAccessibleForFree": True,
+                "inLanguage": code,
+            }
+            image_alt = f'FreeKit · {lesson["title"][lang]}'
     website = {"@context":"https://schema.org","@type":"WebSite","name":"FreeKit","url":site}
     identity = (f'<script type="application/ld+json">{json_script(website)}</script>'
                 if not lesson and not lang and urlsplit(site).path == "/" else "")
@@ -292,7 +301,8 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     css = (ROOT / "src/catalog.css").read_text(encoding="utf-8").rstrip()
     js = (ROOT / "src/catalog.js").read_text(encoding="utf-8").rstrip()
 
-    js = js.replace("  /* @@INTERACTIONS@@ */", (ROOT / "src/interactions.js").read_text(encoding="utf-8").rstrip())
+    metrics = (ROOT / "src/metrics.js").read_text(encoding="utf-8")
+    js = js.replace("  /* @@INTERACTIONS@@ */", metrics + (ROOT / "src/interactions.js").read_text(encoding="utf-8").rstrip())
 
     wechat_js = (ROOT / "src/wechat.js").read_text(encoding="utf-8")
     shared_js = wechat_js + (ROOT / "src/demos.js").read_text(encoding="utf-8")
@@ -300,6 +310,9 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     lessons_template = (ROOT / "src/lesson.html").read_text(encoding="utf-8")
     demos = {k: (ROOT / f"src/{k}.html").read_text(encoding="utf-8") for k in LESSONS}
     contact = (ROOT / "src/contact.html").read_text(encoding="utf-8")
+    controls, workspace, result = (part.strip() for part in (ROOT / "src/photo.html").read_text(encoding="utf-8").split("<!-- part -->"))
+    photo_css = (ROOT / "src/photo.css").read_text(encoding="utf-8")
+    photo_js = (ROOT / "src/photo.js").read_text(encoding="utf-8")
     icons = b64encode((ROOT / "assets/ui-icons.webp").read_bytes()).decode("ascii")
     def inline(source, values):
         text = PLACEHOLDER.sub(lambda match: values[match[1]], source)
@@ -355,6 +368,7 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
             dest.mkdir(parents=True,exist_ok=True)
             opposite = "../../" if lang else "../en/"
             info = dict(values, ROOT="../" + root, HOME="../",
+                        LESSON_CLASS="", LESSON_CONTROLS=values["CONTACT_LINKS"], RESULT_AREA="",
                         STYLE=css.replace("@@ROOT@@", "../" + root),
                         LANG_LINK=opposite + lesson["slug"] + "/",
                         HEAD=seo_head(site, lang, online, preview, lesson),
@@ -365,6 +379,13 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
                                       f'<p>{escape(step[2+lang])}</p></li>'
                                       for i,step in enumerate(lesson["steps"],1)),
                         OTHER_LESSONS=links("../",key))
+            if key == "image":
+                photo = dict(values, **{k: escape(v[lang]) for k,v in PHOTO_COPY.items()})
+                info.update(
+                    LESSON_CLASS=" photo-page", LESSON_CONTROLS=inline(controls, photo),
+                    LESSON_DEMO=inline(workspace, photo), RESULT_AREA=inline(result, photo),
+                    UI_COPY=json_script({k: v[lang] for k,v in {**SCREEN_COPY, **PHOTO_STATUS}.items()}),
+                    STYLE=info["STYLE"] + "\n" + photo_css, DEMO_JS=shared_js + metrics + photo_js)
             (dest/"index.html").write_text(inline(lessons_template,info),encoding="utf-8")
     if site:
         # Missing URLs can be arbitrarily deep. Resolve recovery links from the deployment root.

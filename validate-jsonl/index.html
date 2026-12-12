@@ -186,6 +186,10 @@ kbd { white-space: nowrap; font: 500 .8rem/1.6 "Helvetica Neue",sans-serif; colo
 .brand-entries a { min-height: 44px; gap: .24rem; }
 .brand-entries a::after,.spotlight li a::after,.project-action.primary::after { content: "↗"; font-family: system-ui,sans-serif; }
 .instrument { margin: 0; min-width: 0; }
+.photo-entry { display: flex; justify-content: center; margin-top: -.65rem; position: relative; }
+.photo-entry a,.open-compressor { display: inline-flex; gap: .5rem; align-items: center; min-height: 44px; font-weight: 560; font-size: .94rem; color: var(--brand); }
+.photo-entry a:hover,.open-compressor:hover { text-decoration: underline; text-underline-offset: .25em; }
+.open-compressor { margin-right: 1rem; }
 .kit-scene { position: relative; width: 100%; isolation: isolate; }
 .kit-scene img { width: 100%; height: auto; display: block; mask-image: linear-gradient(to top,transparent 0,#000 3.5%,#000 99%,transparent),linear-gradient(to left,transparent,#000 4%,#000 96%,transparent); mask-composite: intersect; }
 .pin { width: 46px; height: 46px; display: flex; position: absolute; align-items: center; justify-content: center; translate: -50% -50%; border-radius: 50%; font: 450 24px/1 system-ui; }
@@ -540,8 +544,9 @@ details p { max-width: 52em; color: var(--muted); }
       </section>
 
     </div>
+
     <ol class="steps"><li><span>01</span><h2>每行一个值</h2><p>把每条记录单独放在一行。两行之间用换行符隔开，不需要额外加逗号，也不需要在外面套一对方括号。</p></li><li><span>02</span><h2>从首个错误开始</h2><p>检查结尾多出来的逗号、漏掉的双引号，以及意外的空行。粘贴多行文本时，字符串里的换行要写成转义形式。</p></li><li><span>03</span><h2>再检查字段和数量</h2><p>通过语法检查只代表能解析。导入前仍要核对必填字段、类型和记录总数。处理文件时打开完整工具。</p></li></ol>
-    <nav class="lessons" aria-label="使用指南"><a href="../compress-image/">图片怎么压小</a><a href="../redact-screenshot/">截图安全打码</a></nav>
+    <nav class="lessons" aria-label="使用指南"><a href="../compress-image/">在线压缩图片</a><a href="../redact-screenshot/">截图安全打码</a></nav>
   </main>
   <script type="application/json" id="ui-copy">{"copiedFilter":"已复制分类和类型链接","pass":"{n} 行，JSON 格式均有效。","passOne":"1 行，JSON 格式有效。","invalid":"第 {n} 行不是有效的 JSON。","blank":"输入一行 JSON 即可开始。","openAll":"查看所有匹配项目","clearIntent":"没有匹配项目，清空搜索","savedEmpty":"还没有收藏","savedHelp":"点项目旁的星标，下次就能在这里找到它。","browse":"浏览全部项目","converting":"正在转换为 {format}…","menu":"菜单","collapse":"收起菜单","convertError":"请打开 FreePhoto","oneResult":"{count} 个项目","lessonCopied":"已复制教程链接","lessonManual":"请选择下方网址并复制","results":"{count} 个项目","favorite":"收藏","unfavorite":"取消收藏","importOK":"已新增 {count} 项收藏。","importInvalid":"请选择 FreeKit 导出的有效 JSON 文件，原收藏已保留。","storageStatus":"浏览器存储不可用或收藏记录损坏，收藏或语言偏好仅在本次会话有效。原收藏记录会保留。","copied":"已复制微信号 AIPMAndy。","copyHelp":"请手动复制微信号 AIPMAndy。"}</script>
   <script>
@@ -584,7 +589,7 @@ details p { max-width: 52em; color: var(--muted); }
   });
   // Static directory URLs stay canonical on the web and also work in a downloaded copy.
   if (location.protocol === 'file:') {
-    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language').forEach(link => {
+    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language, .photo-entry a, .open-compressor').forEach(link => {
       const url = new URL(link.href);
       if (url.pathname.endsWith('/')) url.pathname += 'index.html';
       link.href = url.href;
@@ -683,7 +688,8 @@ details p { max-width: 52em; color: var(--muted); }
   }
 
     document.documentElement.classList.add('enhanced');
-    if ($('#sample')) sampleConverter();
+    if ($('#photo-tool')) setupPhoto();
+    else if ($('#sample')) sampleConverter();
     setupJSONL();
     const guide = $('link[rel=canonical]');
     const copy = $('#copy-guide');

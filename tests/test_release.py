@@ -186,6 +186,14 @@ class ReleaseTest(unittest.TestCase):
             for file in ("robots.txt", "sitemap.xml", AUDIT_FILE):
                 self.assertFalse((out / file).exists())
 
+    def test_unapproved_channels_never_receive_a_package(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for channel in ("embedded", "wechat-game", "unconfirmed", ""):
+                with self.subTest(channel=channel):
+                    with self.assertRaises(ValueError):
+                        package(out=Path(tmp), channel=channel)
+                    self.assertEqual(list(Path(tmp).iterdir()), [])
+
     def test_alternative_base_cannot_close_the_json_ld_script(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)

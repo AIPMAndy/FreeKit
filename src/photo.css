@@ -1,0 +1,98 @@
+/* The controls read in the same order as the export. Keep the proof frame stable. */
+.photo-page .lesson-top {grid-template-columns:minmax(0, 40%) minmax(0,1fr);gap:6%;padding-block:clamp(32px,4.3vw,70px) 22px;align-items:center}
+.photo-page h1 {font-size:clamp(2.9rem,5.35vw,5.2rem);margin:1.25rem 0 .9rem}
+.photo-page h1::after {content:"";display:inline-block;vertical-align:baseline;width:.14em;height:.14em;background:var(--orange);border-radius:50%;margin-left:.04em}
+.photo-page .lesson-top>div>p {max-width:26em;font-size:clamp(1rem,1.35vw,1.18rem);line-height:1.58;text-wrap:balance}
+.photo-page .guide-links {justify-content:flex-start;gap:0 1.4rem}
+.scripting .photo-page .photo-controls.js-only:not([hidden]) {display:block!important}
+.photo-controls {margin:1.35rem 0 0}
+.input-line,.photo-page .primary-photo,.photo-choices,.workflow a,.photo-next a,.settings-share {display:flex;align-items:center;gap:12px}
+.input-line,.settings-share {flex-wrap:wrap;row-gap:0}
+.photo-page .primary-photo,.photo-page #copy-brief {background:var(--ink);color:var(--paper);padding:0 1.3rem;min-height:49px;border-radius:9px;font-size:1rem;font-weight:560;justify-content:center}
+.photo-page button,.photo-page select,.photo-page .workflow a,.photo-next a {min-height:44px}
+.photo-page #choose-photo:hover,.photo-page #save-sample:hover,.photo-page #copy-brief:hover {background:#393937}
+.photo-page #file-limits,.photo-page #size-tip,#opaque-note,.photo-page #settings-explain {color:var(--muted);font-size:.84rem;line-height:1.45}
+.photo-page #file-limits {margin-top:.54rem}
+.photo-page #photo-error:not(:empty),.photo-page #recipe-state:not(:empty),.photo-page #opaque-note:not(:empty) {margin-top:.55rem}
+#photo-error,#recipe-state,#recipe-output,#brief-status {font-size:.94rem;color:var(--brand);font-weight:520}
+.photo-choices {display:grid;grid-template-columns:max-content max-content minmax(0,1fr);margin-top:1.35rem;gap:.6rem 1.15rem;align-items:center}
+.photo-choices label,#format-list {font-size:.92rem;font-weight:550}
+.photo-page select,.photo-page input[type=text],#brief {font:inherit;font-size:1rem;max-width:100%;min-width:0;border:1px solid #ccc;background:white;color:var(--ink);border-radius:8px;padding:.6rem}
+.photo-choices .formats {grid-column:2/-1;justify-self:start}
+.photo-choices .formats button {padding:0 1em;min-width:54px}
+.photo-page #reset-photo,#share-recipe,.workflow a,.photo-next a {font-size:.92rem;font-weight:550;color:var(--brand)}
+.photo-page #reset-photo:hover,#share-recipe:hover,.workflow a:hover,.photo-next a:hover {text-decoration:underline;text-underline-offset:3px}
+#photo-tool {margin:0;min-width:0;align-self:center}
+.photo-compare {--split:50%;position:relative;isolation:isolate;aspect-ratio:3/2;overflow:hidden;user-select:none;background:repeating-conic-gradient(#f5f5f2 0% 25%,#ebebe8 25% 50%) 50%/18px 18px;border-radius:12px}
+.photo-compare img,.photo-compare input {position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:contain;pointer-events:none}
+#photo-output {clip-path:inset(0 0 0 var(--split))}
+.photo-compare:has(#photo-output:not([hidden])) #photo-original {clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.photo-compare:focus-within,.photo-compare.dragging {outline:3px solid var(--brand);outline-offset:4px}
+.photo-compare input {pointer-events:auto;cursor:ew-resize;opacity:0;z-index:2;touch-action:pan-y}
+.divider {position:absolute;left:var(--split);inset-block:0;width:2px;transform:translateX(-1px);background:white;box-shadow:0 0 3px #17171555;align-items:center;justify-content:center}
+.divider span {display:grid;place-items:center;flex-shrink:0;line-height:1;width:44px;height:44px;border-radius:50%;background:white;color:#151514;font:600 22px/1 system-ui;box-shadow:0 2px 8px #19141245}
+.proof-label {display:inline-flex;gap:.4em;align-items:center;position:absolute;top:16px;padding:.35rem .65rem;border-radius:5px;color:white;background:#1b1515d9;font-size:.83rem;font-weight:520;font-variant-numeric:tabular-nums}
+.proof-label b {font-weight:480}
+.before-tag {left:16px}.after-tag {right:16px}
+#proof-view[aria-busy=true] .divider,#proof-view:has(input:disabled) .divider,#proof-view:has(input:disabled) .after-tag {visibility:hidden}
+.scripting .photo-page .photo-info.js-only:not([hidden]) {display:grid!important}
+.photo-info {width:100%;grid-template-columns:minmax(0,1fr) max-content;align-items:center;gap:8px 16px;padding-top:1.1rem}
+.export-meta {font-variant-numeric:tabular-nums;min-height:64px}
+.export-meta>span,.export-meta output {font-size:.91rem;color:var(--muted);line-height:1.45}
+.export-meta>span::after {content:' · '}
+#difference {display:block;font-size:clamp(1rem,1.5vw,1.4rem);font-weight:600;letter-spacing:-.02em}
+#difference.positive {color:#12613f}
+.photo-page #save-sample {min-height:48px}
+.settings-share {grid-column:1/-1;border-top:1px solid var(--line);padding-top:5px}
+#recipe-address,#recipe-output:not(:empty) {width:100%;margin:.3rem 0;overflow-wrap:anywhere}
+#share-recipe:disabled {opacity:.6;cursor:default}
+.photo-next {display:flex;justify-content:flex-end}
+.workflow {border-top:1px solid var(--line);margin-top:1rem;padding:2.4rem 0 2rem;display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:start}
+.workflow>div {min-width:0;container-type:inline-size}
+.workflow h2 {font-size:clamp(1.5rem,2.12vw,2.25rem)}
+.workflow p {margin-top:.6rem;color:var(--muted);line-height:1.62}
+.workflow a {width:fit-content;margin-top:.3rem}
+.scripting #plan.js-only:not([hidden]) {display:block!important;border-bottom:1px solid var(--line)}
+#plan summary {padding:.45rem 0;display:flex;min-height:44px;justify-content:space-between}
+#plan summary::after {content:'+';font-weight:400;font-size:1.3rem}
+#plan[open] summary::after {content:'−'}
+#plan[open] {padding-bottom:1.2rem}
+#plan label {display:grid;gap:.3rem;margin:.6rem 0;font-weight:550;font-size:.92rem}
+#plan p {font-size:.91rem}
+#plan select,#brief {display:block;width:100%;font-weight:400}
+#brief {margin:.85rem 0;resize:vertical;line-height:1.5}
+#brief-status {display:block;margin-top:.45rem}
+@media(max-width:1020px){
+ .photo-page .lesson-top {grid-template-columns:1fr;gap:1.75rem;max-width:680px;margin:auto}
+ .photo-page .lesson-top>div>p {max-width:none}
+ .photo-page .lesson-top h1 {font-size:clamp(2.1rem,8.5vw,3.6rem);margin:.55rem 0}
+ .photo-page .lesson-top {padding-top:1rem;padding-bottom:0}
+ .photo-page .photo-controls {margin-top:1rem}
+ .photo-page .photo-choices {margin-top:.9rem}
+ .photo-page .guide-links {justify-content:space-between;gap:0 8px}
+ .photo-page .workflow {gap:1rem;grid-template-columns:1fr;padding-block:1.7rem}
+}
+@media(max-width:570px){
+ .photo-page .lesson-top {gap:1.1rem}
+ .photo-choices {gap:6px 12px;grid-template-columns:max-content 110px auto}
+ .photo-choices .formats {justify-self:stretch}
+ .photo-choices .formats button {flex:1;padding:0 .45em}
+ .proof-label {font-size:.76rem;padding:.24rem .42rem;top:9px}
+ .before-tag {left:9px}.after-tag {right:9px}
+ .photo-info {gap:5px 8px;padding-top:10px}
+ .photo-page #save-sample {padding:0 12px;font-size:.94rem}
+ .export-meta>span,.export-meta output {display:block;font-size:.83rem}
+ .export-meta>span::after {content:''}
+ .photo-page #difference {font-size:1rem}
+ .settings-share {gap:0 .6rem}
+ .photo-next {justify-content:flex-start;margin-top:.65rem}
+}
+@media(max-width:365px){
+ .photo-choices {grid-template-columns:max-content 105px 1fr;gap:4px 9px}
+ .photo-choices label,#format-list {font-size:.85rem}
+ .photo-page #size-tip {font-size:.75rem}
+ .photo-page #choose-photo {padding:0 .85rem}
+}
+@media(prefers-reduced-motion:no-preference) {
+ .photo-page .primary-photo {transition:background-color .15s}
+}

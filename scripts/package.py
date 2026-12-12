@@ -15,7 +15,10 @@ HEADERS = """/*
 """
 
 
-def package(site=PAGES_URL, preview=False, out=None):
+def package(site=PAGES_URL, preview=False, out=None, *, channel="standalone-web"):
+    # The directory, export screens and share cards are approved only for the independent site.
+    if channel != "standalone-web":
+        raise ValueError("FreeKit supports independent websites only. No embedded or game package was generated.")
     site = public_base(site) if site and not preview else None
     if out is None:
         out = ROOT / "dist"
@@ -37,4 +40,4 @@ if __name__ == "__main__":
     parser.add_argument("--preview", action="store_true", help="Build a noindex candidate for local QA")
     args = parser.parse_args()
     configured = os.environ.get("FREEKIT_SITE_URL", "").strip()
-    package(configured or PAGES_URL, args.preview)
+    package(configured or PAGES_URL, args.preview, channel=os.environ.get("FREEKIT_CHANNEL", "standalone-web"))

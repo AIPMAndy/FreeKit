@@ -27,7 +27,7 @@
   </script>
   <style>@@STYLE@@</style>
 </head>
-<body class="lesson">
+<body class="lesson@@LESSON_CLASS@@">
   <a class="skip" href="#main">@@SKIP@@</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -50,10 +50,11 @@
         <input id="guide-address" type="text" readonly hidden aria-label="@@SHARE_LESSON@@">
         <h1>@@LESSON_TITLE@@</h1>
         <p>@@LESSON_INTRO@@</p>
-        @@CONTACT_LINKS@@
+        @@LESSON_CONTROLS@@
       </div>
       @@LESSON_DEMO@@
     </div>
+@@RESULT_AREA@@
     <ol class="steps">@@STEPS@@</ol>
     <nav class="lessons" aria-label="@@GUIDE@@">@@OTHER_LESSONS@@</nav>
   </main>
@@ -67,7 +68,8 @@
     };
     @@DEMO_JS@@
     document.documentElement.classList.add('enhanced');
-    if ($('#sample')) sampleConverter();
+    if ($('#photo-tool')) setupPhoto();
+    else if ($('#sample')) sampleConverter();
     setupJSONL();
     const guide = $('link[rel=canonical]');
     const copy = $('#copy-guide');

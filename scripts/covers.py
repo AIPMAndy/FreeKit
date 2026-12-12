@@ -12,8 +12,12 @@ with sync_playwright() as pw:
     for lang,code in enumerate(("cn","en")):
         for lesson in [None,*LESSONS.values()]:
             suffix = lesson["slug"]+"-" if lesson else ""
+            if os.environ.get("COVER_SLUG") and suffix != os.environ["COVER_SLUG"] + "-":
+                continue
             title = escape(lesson["title"][lang]) if lesson else escape(COPY["HERO_TITLE"][lang])+"<br>"+escape(COPY["HERO_END"][lang])
             subtitle = lesson["product"] if lesson else ["免费网页工具箱","Browser toolbox"][lang]
+            if lesson and lesson["slug"] == "compress-image":
+                subtitle = ["本地处理 · 分享压图设置","On-device · Share settings"][lang]
             markup=f"""<!doctype html><meta charset="UTF-8"><style>
               *{{box-sizing:border-box}}body{{margin:0;background:white;color:#161614;font:600 36px 'Helvetica Neue','PingFang SC',sans-serif;letter-spacing:-1.8px;overflow:hidden}}
               main{{padding:54px 0 54px 64px;display:grid;grid-template-columns:480px 640px;align-items:center;height:630px;gap:8px}}
