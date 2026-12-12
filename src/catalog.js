@@ -271,9 +271,13 @@
   }
 
   document.querySelectorAll('[data-wechat]').forEach((entry) => {
+    const feedback = entry.querySelector('[role="status"]');
+    let hideFeedback;
     entry.querySelector('button').addEventListener('click', async () => {
       const copied = await copyWeChat(entry.querySelector('code'));
-      entry.querySelector('[role="status"]').textContent = copied ? labels.copied : labels.copyHelp;
+      clearTimeout(hideFeedback);
+      feedback.textContent = copied ? labels.copied : labels.copyHelp;
+      hideFeedback = setTimeout(() => { feedback.textContent = ''; }, copied ? 3200 : 8500);
     });
   });
 

@@ -81,6 +81,9 @@ def test_toolbox(browser, url):
     errors = []
     page.on("pageerror", lambda exc: errors.append(str(exc)))
     page.goto(url)
+    # The WeChat response must never intercept the next tap on the primary action.
+    page.locator(".brand-entries button").click()
+    expect(page.locator("#hero-copy-status")).not_to_be_empty()
     page.locator("#start").click()
     expect(page.locator("#kind")).to_have_value("webtool")
     visible = page.locator(".project:visible")

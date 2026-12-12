@@ -337,7 +337,21 @@ h1 span { display: block; color: #8d2343; }
 .brand-entries .wechat-entry { gap: .18rem; }
 .copy-feedback { flex: 0 0 100%; color: var(--brand); font-size: .875rem; }
 .copy-feedback:empty { position: absolute; }
-.brand-entries .copy-feedback:not(:empty) { position: absolute; z-index: 3; left: 0; bottom: 100%; white-space: nowrap; border: 1px solid var(--line); padding: .38rem .6rem; border-radius: .7rem; box-shadow: 0 5px 18px #29112218; background: white; }
+.brand-entries .copy-feedback:not(:empty) {
+  position: fixed;
+  z-index: 5;
+  left: 50%;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  padding: .65rem 1.05rem;
+  border-radius: 1rem;
+  color: white;
+  background: #281822;
+  box-shadow: 0 5px 18px #29112218;
+  pointer-events: none;
+}
 .footer .wechat-entry { margin-top: .75rem; }
 
 .example {
@@ -415,7 +429,7 @@ h1 span { display: block; color: #8d2343; }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
-  .hero-main { animation: arrive .62s cubic-bezier(.18,.75,.28,1) both; }
+  .hero-main { animation: arrive .62s cubic-bezier(.18,.75,.28,1); }
   .studio { animation: arrive .66s .065s cubic-bezier(.18,.75,.28,1) both; }
   .formats::before, .spotlight .tool-art, .project, .small-button, .start, .star, .chip, .spotlight a, #save-sample {
     transition: transform .3s cubic-bezier(.2,.7,.25,1), background-color .2s, box-shadow .28s, border-color .2s;
@@ -495,7 +509,6 @@ h1 span { display: block; color: #8d2343; }
   .brand-entries .wechat-entry { flex: 0 0 100%; justify-content: center; }
   .brand-entries .small-button { min-width: 2.75rem; justify-content: center; }
   .copy-short { display: inline; }
-  .brand-entries .copy-feedback:not(:empty) { left: 50%; transform: translateX(-50%); }
   .brand-entries a { min-height: 2.5rem; margin-top: -.35rem; }
   .studio { margin-inline: auto; width: min(100%, 27rem); }
   .photo-stack { --curve: 1.55rem; }
@@ -1820,9 +1833,13 @@ h1 span { display: block; color: #8d2343; }
   }
 
   document.querySelectorAll('[data-wechat]').forEach((entry) => {
+    const feedback = entry.querySelector('[role="status"]');
+    let hideFeedback;
     entry.querySelector('button').addEventListener('click', async () => {
       const copied = await copyWeChat(entry.querySelector('code'));
-      entry.querySelector('[role="status"]').textContent = copied ? labels.copied : labels.copyHelp;
+      clearTimeout(hideFeedback);
+      feedback.textContent = copied ? labels.copied : labels.copyHelp;
+      hideFeedback = setTimeout(() => { feedback.textContent = ''; }, copied ? 3200 : 8500);
     });
   });
 
