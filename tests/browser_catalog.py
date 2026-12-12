@@ -3,6 +3,7 @@
 import functools
 import json
 import os
+import re
 import subprocess
 import sys
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -71,6 +72,56 @@ def test_layout(browser, url, width):
     assert not errors, errors
     ctx.close()
     print(f"PASS {width}px directory, primary URLs, filters, favorites, keyboard, locales and no overflow")
+
+
+def test_toolbox(browser, url):
+    online_tools = {row["name"] for row in ROWS if row.get("entry_type") == "tool"}
+    ctx = browser.new_context(viewport={"width": 390, "height": 844}, reduced_motion="reduce")
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda exc: errors.append(str(exc)))
+    page.goto(url)
+    # The WeChat response must never intercept the next tap on the primary action.
+    page.locator(".brand-entries button").click()
+    expect(page.locator("#hero-copy-status")).not_to_be_empty()
+    page.locator("#start").click()
+    expect(page.locator("#kind")).to_have_value("webtool")
+    visible = page.locator(".project:visible")
+    assert set(visible.evaluate_all("cards => cards.map(c => c.dataset.name)")) == online_tools
+    page.locator('[data-category="design"].chip').click()
+    assert set(visible.evaluate_all("cards => cards.map(c => c.dataset.name)")) == {
+        row["name"] for row in ROWS if row["name"] in online_tools and row["category"] == "design"
+    }
+    page.locator(".find").click()
+    expect(page.locator("#q")).to_be_focused()
+    page.locator("#q").fill("FreePhoto")
+    expect(visible).to_have_count(1)
+    page.locator("#q").fill("no-such-tool-abcdef")
+    expect(page.locator("#empty")).to_be_visible()
+    page.locator("#reset").click()
+    expect(visible).to_have_count(TOTAL)
+    assert page.evaluate("document.getAnimations().length === 0")
+    for value, extension, signature in (("png", "png", b"\x89PNG"), ("jpeg", "jpg", b"\xff\xd8\xff")):
+        page.locator(f'[data-format="{value}"]').click()
+        save = page.locator("#save-sample")
+        expect(save).to_have_attribute("download", "FreeKit." + extension)
+        expect(save).to_have_attribute("href", re.compile("^blob:"))
+        with page.expect_download() as pending:
+            save.click()
+        assert pending.value.path().read_bytes().startswith(signature)
+    assert not errors, errors
+    ctx.close()
+    ctx = browser.new_context(java_script_enabled=False, viewport={"width": 320, "height": 740})
+    page = ctx.new_page()
+    page.goto(url)
+    expect(page.locator(".project:visible")).to_have_count(TOTAL)
+    expect(page.locator(".spotlight a:visible")).to_have_count(4)
+    expect(page.locator("#start")).to_have_attribute("href", "#tools")
+    expect(page.locator("#q")).to_be_hidden()
+    expect(page.locator(".converter")).to_be_hidden()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    ctx.close()
+    print("PASS tool launch, combined filters, empty state, sample exports, reduced motion and no-JS")
 
 
 def test_storage(browser, url, mode):
@@ -196,6 +247,7 @@ def main():
                     test_storage(browser, url, mode)
                 test_legacy_favorites(browser, url)
                 test_clipboard(browser, url)
+                test_toolbox(browser, url)
                 browser.close()
         finally:
             server.shutdown()

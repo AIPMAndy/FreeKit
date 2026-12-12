@@ -14,6 +14,7 @@ CATEGORIES = {
 KINDS = {
     "all": ("所有类型", "All types"),
     "online": ("在线入口", "Available online"),
+    "webtool": ("网页工具", "Browser tools"),
     "tool": ("工具", "Tool"),
     "directory": ("资源库", "Directory"),
     "guide": ("指南", "Guide"),
@@ -36,9 +37,9 @@ ENTRY_ACTION = {
 SOURCE_ACTION = ("查看源码", "View source")
 
 COPY = {
-    "TITLE": ("FreeKit · 星觉科技免费工具与公开项目", "FreeKit | Free online tools and public projects by AI Chief Andy"),
+    "TITLE": ("FreeKit · 免费网页工具箱与公开项目 · 星觉科技", "FreeKit | Free online tools and public projects by AI Chief Andy"),
     "DESCRIPTION": (
-        "FreeKit 是 AI 酋长 Andy 和星觉科技的工具库。用中英文搜索图片压缩、截图打码、JSONL 校验、AI 免费额度、设计资源和实用指南。",
+        "在 FreeKit 免费压缩图片、给截图打码或校验 JSONL，无需安装软件。按用途搜索 AI 酋长 Andy 和星觉科技的网页工具、公开项目与实用指南。",
         "Find free tools for image compression, screenshot redaction and JSONL validation. Browse AI resources, developer tools and guides by AI Chief Andy.",
     ),
     "SKIP": ("跳到正文", "Skip to content"),
@@ -48,16 +49,25 @@ COPY = {
     "CONTACT": ("联系 Andy", "Contact Andy"),
     "FAVORITES": ("收藏", "Favorites"),
     "MAKER": ("AI 酋长 Andy · 星觉科技", "AI Chief Andy · Xingjue Technology"),
-    "HERO_TITLE": ("找到趁手的好工具。", "Find the right tool."),
+    "HERO_TITLE": ("打开就能用的", "Your toolbox."),
+    "HERO_END": ("网页工具箱。", "In a browser."),
     "HERO_DESCRIPTION": (
-        "压缩图片、校验 JSONL、查找 AI 免费额度。星觉科技的在线工具、资源库和实用指南，从这里开始。",
-        "Compress an image, validate JSONL or look up free AI API tiers. Explore online tools, resource directories and practical guides.",
+        "压缩图片、截图打码、校验 JSONL。",
+        "Compress photos, redact screenshots and catch JSONL errors.",
     ),
+    "INSTALL": ("免费使用，无需安装软件。", "Free to use, no installation required."),
+    "BEGIN": ("开始使用", "Get started"),
+    "FIND": ("搜索工具", "Find a tool"),
+    "DEMO": ("样图转格式", "Convert sample"),
+    "FORMAT": ("选择图片格式", "Image format"),
+    "DOWNLOAD": ("下载", "Save"),
+    "SAMPLE_ALT": ("转格式示例图，晨光照在云间的雪山上", "Sample for conversion. A snowy peak above clouds at sunrise."),
+    "PHOTO_LINK": ("用 FreePhoto 转换图片", "Convert images in FreePhoto"),
     "SEARCH_LABEL": ("搜索项目", "Search projects"),
-    "SEARCH_PLACEHOLDER": ("搜项目名或用途，如「截图打码」", "Search by name or task, e.g. image compression"),
+    "SEARCH_PLACEHOLDER": ("搜工具或用途，如截图打码", "Search by name or task"),
     "CLEAR_SEARCH": ("清空搜索", "Clear search"),
-    "COVERAGE": ("{total} 个项目 · {online} 个在线入口", "{total} projects · {online} available online"),
-    "SPOTLIGHT": ("马上使用", "Use online"),
+    "COVERAGE": ("{total} 个项目 · {online} 个在线入口 · {tools} 个网页工具", "{total} projects · {online} online, including {tools} browser tools"),
+    "SPOTLIGHT": ("常用工具", "Quick tools"),
     "RESULTS": ("{count} 个项目", "{count} projects"),
     "CATEGORY_LABEL": ("项目分类", "Project categories"),
     "KIND_LABEL": ("类型", "Type"),
@@ -67,8 +77,8 @@ COPY = {
     "GUIDE_INTRO": ("从三项常见任务开始，说明和操作入口都在这里。", "Start with a common task and open the tool that handles it."),
     "ONLINE_QUESTION": ("怎样找到可以直接打开的工具？", "How do I find projects I can open online?"),
     "ONLINE_ANSWER": (
-        "在类型筛选中选择「在线入口」。已核验的工具、官网和在线指南都会打开对应项目。各项目的具体操作和许可请查看原说明。",
-        "Choose Available online in the Type filter to see verified public tools, project websites and guides. See each project for its workflow and license.",
+        "在类型筛选中选择「网页工具」可以直接使用工具。选择「在线入口」还能找到网站和指南。各项目的具体操作和许可请查看原说明。",
+        "Choose Browser tools for hands-on tasks, or Available online to see verified public tools, project websites and guides. See each project for its workflow and license.",
     ),
     "LICENSE_QUESTION": ("可以复用这些项目吗？", "Can I reuse these projects?"),
     "LICENSE_ANSWER": (
@@ -104,6 +114,7 @@ COPY = {
 }
 
 SCREEN_COPY = {
+    "convertError": ("请打开 FreePhoto", "Open FreePhoto"),
     "oneResult": ("{count} 个项目", "{count} project"),
     "results": COPY["RESULTS"],
     "favorite": ("收藏", "Favorite"),
@@ -117,9 +128,10 @@ SCREEN_COPY = {
 }
 
 QUICK_LINKS = (
-    ("FreePhoto", "photo", ("压缩图片、变更格式", "Compress and convert images")),
-    ("FreeJSONL", "jsonl", ("校验 JSONL 和 NDJSON", "Validate JSONL and NDJSON")),
-    ("FreeToken", "token", ("查看 AI API 免费额度", "Find free AI API tiers")),
+    ("FreePhoto", "photo", ("压缩图片", "Compress images"), ("本地处理", "On device")),
+    ("FreeRedact", "redact", ("截图打码", "Redact screenshots"), ("本地处理", "On device")),
+    ("FreeJSONL", "jsonl", ("校验 JSONL", "Validate JSONL"), ("本地校验", "On device")),
+    ("FreeToken", "token", ("查 AI 免费额度", "Find free API tiers"), ("额度指南", "Directory")),
 )
 
 RECIPES = (

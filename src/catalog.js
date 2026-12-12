@@ -26,6 +26,15 @@
   let category = 'all';
   let favoritesOnly = false;
   let lastQuery;
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let gridTransition;
+  function reveal(element) {
+    if (reducedMotion.matches || !element.animate) return;
+    return element.animate([
+      { opacity: 0.68, transform: 'translateY(5px)' },
+      { opacity: 1, transform: 'translateY(0)' },
+    ], { duration: 235, easing: 'cubic-bezier(.2,.75,.3,1)' });
+  }
 
   function readFavorites() {
     try {
@@ -70,14 +79,16 @@
     return project.name.includes(query) ? 1 : 0;
   }
 
-  function render() {
+  function render(transition = false) {
     const query = normalize(search.value).trim();
     const terms = query.split(/[\s,，]+/).filter(Boolean);
     const type = kind.value;
     let visible = 0;
     for (const project of projects) {
       const data = project.el.dataset;
-      const matchesType = type === 'all' || (type === 'online' ? data.online === 'true' : type === data.kind);
+      const matchesType = type === 'all' || type === data.kind
+        || (type === 'online' && data.online === 'true')
+        || (type === 'webtool' && data.entry === 'tool');
       const show = matchesType && (category === 'all' || category === data.category)
         && (!favoritesOnly || favorites.has(project.name))
         && terms.every((term) => project.terms.includes(term));
@@ -94,6 +105,10 @@
     results.textContent = (visible === 1 ? labels.oneResult : labels.results)
       .replace('{count}', visible.toLocaleString(document.documentElement.lang));
     empty.hidden = visible > 0;
+    if (transition) {
+      gridTransition?.cancel();
+      gridTransition = reveal(visible ? grid : empty);
+    }
     clear.hidden = search.value.length === 0;
     favoritesButton.setAttribute('aria-pressed', String(favoritesOnly));
   }
@@ -169,9 +184,21 @@
 
   categories.forEach((button) => button.addEventListener('click', () => {
     selectCategory(button.dataset.category);
-    render();
+    render(true);
   }));
-  kind.addEventListener('change', render);
+  kind.addEventListener('change', () => render(true));
+  $('.find').addEventListener('click', (event) => {
+    event.preventDefault();
+    search.focus({ preventScroll: true });
+    $('#catalog').scrollIntoView({ block: 'start' });
+  });
+  $('#start').addEventListener('click', () => {
+    search.value = '';
+    kind.value = 'webtool';
+    selectCategory('all');
+    favoritesOnly = false;
+    render(true);
+  });
   projects.forEach((project) => {
     paintFavorite(project);
     project.star.addEventListener('click', () => {
@@ -185,14 +212,14 @@
   });
   favoritesButton.addEventListener('click', () => {
     favoritesOnly = !favoritesOnly;
-    render();
+    render(true);
     $('#catalog-title').focus();
   });
   $('#search').addEventListener('submit', (event) => {
     event.preventDefault();
     (grid.querySelector('article:not([hidden]) h3 a') ?? $('#catalog-title')).focus();
   });
-  search.addEventListener('input', render);
+  search.addEventListener('input', () => render(true));
   clear.addEventListener('click', () => {
     search.value = '';
     render();
@@ -210,8 +237,9 @@
     if (event.isComposing) return;
     if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
       event.preventDefault();
-      search.focus();
+      search.focus({ preventScroll: true });
       search.select();
+      $('#catalog').scrollIntoView({ block: 'start' });
     }
     if (event.key === 'Escape' && document.activeElement === search && search.value) {
       event.preventDefault();
@@ -243,11 +271,66 @@
   }
 
   document.querySelectorAll('[data-wechat]').forEach((entry) => {
+    const feedback = entry.querySelector('[role="status"]');
+    let hideFeedback;
     entry.querySelector('button').addEventListener('click', async () => {
       const copied = await copyWeChat(entry.querySelector('code'));
-      entry.querySelector('[role="status"]').textContent = copied ? labels.copied : labels.copyHelp;
+      clearTimeout(hideFeedback);
+      feedback.textContent = copied ? labels.copied : labels.copyHelp;
+      hideFeedback = setTimeout(() => { feedback.textContent = ''; }, copied ? 3200 : 8500);
     });
   });
+
+  // Convert only the bundled example. No file picker, network or storage.
+  function sampleConverter() {
+    const image = $('#sample');
+    const link = $('#save-sample');
+    const size = $('#sample-size');
+    const buttons = [...document.querySelectorAll('[data-format]')];
+    const canvas = document.createElement('canvas');
+    let request = 0;
+    let previousURL;
+    function useOriginalTool() {
+      size.textContent = labels.convertError;
+      link.removeAttribute('download');
+      link.removeAttribute('aria-disabled');
+      link.href = $('.art-photo').closest('a').href;
+      link.textContent = 'FreePhoto';
+      $('.formats').hidden = true;
+    }
+    async function convert(format) {
+      const token = ++request;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.format === format)));
+      link.removeAttribute('href');
+      link.setAttribute('aria-disabled', 'true');
+      try {
+        await image.decode();
+        if (request !== token) return;
+        if (canvas.width !== image.naturalWidth || canvas.height !== image.naturalHeight) {
+          canvas.width = image.naturalWidth;
+          canvas.height = image.naturalHeight;
+          canvas.getContext('2d').drawImage(image, 0, 0);
+        }
+        const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/' + format, 0.89));
+        if (request !== token) return;
+        if (!blob || blob.type !== 'image/' + format) throw new Error('Unsupported image format');
+        if (previousURL) URL.revokeObjectURL(previousURL);
+        previousURL = URL.createObjectURL(blob);
+        link.download = 'FreeKit.' + (format === 'jpeg' ? 'jpg' : 'png');
+        link.href = previousURL;
+        link.removeAttribute('aria-disabled');
+        const dimensions = document.createElement('span');
+        dimensions.className = 'dimensions';
+        dimensions.textContent = canvas.width + ' × ' + canvas.height + ' · ';
+        size.replaceChildren(dimensions, Math.round(blob.size / 1024) + ' KB');
+        if (token > 1) reveal(size);
+      } catch {
+        if (request === token) useOriginalTool();
+      }
+    }
+    buttons.forEach(b => b.addEventListener('click', () => convert(b.dataset.format)));
+    convert('jpeg');
+  }
 
   const coverage = $('#coverage');
   coverage.addEventListener('input', () => {
@@ -262,4 +345,6 @@
   render();
   showStorageStatus();
   document.documentElement.classList.add('enhanced');
+  sampleConverter();
+  if (hasTransferredFilters) $('#catalog').scrollIntoView({ behavior: 'instant' });
 })();
