@@ -247,7 +247,7 @@ def test_clipboard(browser, url):
 
 
 def main():
-    generated = [ROOT / path for path in ("sitemap.xml", "llms.txt", "favicon.png")]
+    generated = [ROOT / path for path in ("sitemap.xml", "robots.txt", "llms.txt", "favicon.png")]
     generated.extend(ROOT / path for _, path, types in ASSETS if "text/html" in types)
     before = [file.read_bytes() for file in generated]
     subprocess.run([sys.executable, "-B", str(ROOT / "scripts/build.py")], check=True)

@@ -3,8 +3,8 @@
 > A bilingual catalog of free online tools and public projects by AI Chief Andy / 星觉科技.
 
 ## Directory
-- [简体中文](https://aipmandy.github.io/FreeKit/)
-- [English](https://aipmandy.github.io/FreeKit/en/)
+- [简体中文](https://k.a6no1.cn/)
+- [English](https://k.a6no1.cn/en/)
 - [Publisher's site](https://www.a6no1.cn/)
 - [AI Chief Andy](https://metaver.vip/)
 - [Andy on X](https://x.com/AIPMAndy)
@@ -12,12 +12,12 @@
 - WeChat: AIPMAndy
 
 ## Interactive guides
-- [压缩图片](https://aipmandy.github.io/FreeKit/compress-image/)
-- [Compress an image](https://aipmandy.github.io/FreeKit/en/compress-image/)
-- [发截图前，怎样遮住隐私](https://aipmandy.github.io/FreeKit/redact-screenshot/)
-- [Hide private details in a screenshot](https://aipmandy.github.io/FreeKit/en/redact-screenshot/)
-- [快速定位 JSONL 错误行](https://aipmandy.github.io/FreeKit/validate-jsonl/)
-- [Find the broken line in a JSONL file](https://aipmandy.github.io/FreeKit/en/validate-jsonl/)
+- [压缩图片](https://k.a6no1.cn/compress-image/)
+- [Compress an image](https://k.a6no1.cn/en/compress-image/)
+- [发截图前，怎样遮住隐私](https://k.a6no1.cn/redact-screenshot/)
+- [Hide private details in a screenshot](https://k.a6no1.cn/en/redact-screenshot/)
+- [快速定位 JSONL 错误行](https://k.a6no1.cn/validate-jsonl/)
+- [Find the broken line in a JSONL file](https://k.a6no1.cn/en/validate-jsonl/)
 
 ## Available online
 - [FreeCover](https://aipmandy.github.io/FreeCover/editor.html): Design and export covers for Xiaohongshu, WeChat and X.

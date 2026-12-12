@@ -2,7 +2,7 @@
 
 FreeKit 收录 AI 酋长 Andy 和星觉科技的在线工具、资源库和实践指南。中文和 English 各有独立静态页面。搜索支持项目名、中文用途和英文关键词。分类、类型和收藏可同时筛选。
 
-[GitHub Pages](https://aipmandy.github.io/FreeKit/) · [现有 ChatGPT Sites](https://freekit.andyaipm.chatgpt.site/) · [English source](en/index.html)
+[FreeKit](https://k.a6no1.cn/) · [原 GitHub Pages 地址](https://aipmandy.github.io/FreeKit/) · [现有 ChatGPT Sites](https://freekit.andyaipm.chatgpt.site/) · [English source](en/index.html)
 
 ## 使用
 
@@ -54,18 +54,20 @@ FreeKit 目录仓当前无单独 LICENSE。项目的代码许可与内容授权�
 
 ## 部署
 
-GitHub Pages 已使用本仓的 `main` 分支和根目录。根目录生成文件的 canonical 为当前 Pages 地址。GitHub Pages 项目受站点根目录的 robots.txt 管理，页面本身声明可索引。站点地图包含中英文目录和六个实操页。合并候选会触发 Pages 发布，应在发布后重新核对双语页面、站点地图和匿名访问。
+GitHub Pages 使用 FreeKit 仓库的 `main` 分支和根目录。项目的 `CNAME` 文件定义独立站域名。生成器据此设置中英页面的 canonical、语言版本、分享地址、robots.txt、站点地图和 404 返回链接。目录中的独立分站沿用各自的网址。
+
+切换时仅绑定本项目并将 DNS 中的 `k` 指向 `aipmandy.github.io`。保留账户根站、公司网站和其他记录。发布后核对 HTTPS、原 `/FreeKit/` 首页及各深层链接的跳转。收藏保存在各自域名下，迁移前可在原站导出再到新站导入。
 
 `scripts/package.py` 仅生成独立站，`FREEKIT_CHANNEL` 默认值为 `standalone-web`。显式传入其他渠道会在写入前停止。不要将整站、联系模块、分享封面或导出流程复制到受限应用中。
 
-默认打包使用现有 GitHub Pages 地址，本地构建不改变公开解析。为已授权的其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。
+默认打包使用项目域名，本地构建不改变公开解析。为其他静态地址打包时，给 `FREEKIT_SITE_URL` 提供该部署的准确 HTTPS 地址。指定原项目地址会生成不含独立域名配置的子路径包。
 
 ```sh
 FREEKIT_SITE_URL=https://example.org/ python3 -B scripts/package.py
 ```
 
-独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口是 GitHub Pages。现有 Sites 的 `/robots.txt` 和 `/sitemap.xml` 在匿名核验中均返回首页 HTML，正式索引使用 Pages。
+独立发布包的 canonical、hreflang 和站点地图引用其配置地址。FreeKit 的首选索引入口为 `https://k.a6no1.cn/`。
 
-上线后的独立核验可从获准发布的提交运行 `python3 -B tests/live_catalog.py`。它逐字节比对匿名访问的中英文首页、站点地图和核验记录，并检查 origin 根目录的 robots 响应。候选 CI 在本地测试服务器运行相同的文件比对和浏览器回归。
+上线后运行 `python3 -B tests/live_catalog.py` 可逐字节比对匿名访问的双语首页、指南、封面、站点地图和 robots.txt，并确认原 Pages 地址跳转后的主机、路径和内容。候选 CI 用本地测试服务器单独检查待发布文件和浏览器操作。
 
 AI 酋长 Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`

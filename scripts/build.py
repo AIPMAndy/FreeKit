@@ -18,7 +18,11 @@ from site_copy import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES_URL = "https://aipmandy.github.io/FreeKit/"
+PROJECT_URL = "https://aipmandy.github.io/FreeKit/"
+PAGES_HOST = (ROOT / "CNAME").read_text(encoding="ascii").strip()
+if not re.fullmatch(r"[a-z0-9-]+(?:\.[a-z0-9-]+)+", PAGES_HOST):
+    raise ValueError("CNAME must contain only the FreeKit hostname")
+PAGES_URL = f"https://{PAGES_HOST}/"
 REPO_ROOT = "https://github.com/AIPMAndy/"
 COMPANY_URL = "https://www.a6no1.cn/"
 ANDY_URL = "https://metaver.vip/"
@@ -303,6 +307,7 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
 
     metrics = (ROOT / "src/metrics.js").read_text(encoding="utf-8")
     js = js.replace("  /* @@INTERACTIONS@@ */", metrics + (ROOT / "src/interactions.js").read_text(encoding="utf-8").rstrip())
+    js = js.replace('"@@PUBLIC_BASE@@"', json_script(site or PAGES_URL))
 
     wechat_js = (ROOT / "src/wechat.js").read_text(encoding="utf-8")
     shared_js = wechat_js + (ROOT / "src/demos.js").read_text(encoding="utf-8")
@@ -396,6 +401,8 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
                    "WECHAT_JS": wechat_js, "WECHAT_MESSAGES": json_script(messages)}
         (out / "404.html").write_text(PLACEHOLDER.sub(lambda m: context[m[1]], missing), encoding="utf8")
         (out / "sitemap.xml").write_text(sitemap(site), encoding="utf-8")
+        if urlsplit(site).path == "/":
+            (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
         if (out / AUDIT_FILE).resolve() != audit_path:
             (out / AUDIT_FILE).write_bytes(audit_bytes)
     (out / "llms.txt").write_text(llms_text(site, online), encoding="utf-8")

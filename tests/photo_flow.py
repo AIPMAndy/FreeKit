@@ -2,9 +2,9 @@
 from pathlib import Path
 import re
 from playwright.sync_api import expect
+from live_catalog import PAGES_URL as PUBLIC
 
 ROOT=Path(__file__).resolve().parents[1]
-PUBLIC="https://aipmandy.github.io/FreeKit/"
 
 def exercise(browser, url, width=390, lang="en", output=None):
     path = ("en/" if lang=="en" else "") + "compress-image/"

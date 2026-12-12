@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from lessons import LESSONS
 from audit_catalog import compare
-from build import ANDY_URL, AUDIT_FILE, PAGES_URL, build, validate_rows
+from build import ANDY_URL, AUDIT_FILE, PAGES_URL, PROJECT_URL, build, validate_rows
 from package import package
 
 
@@ -168,6 +168,14 @@ class ReleaseTest(unittest.TestCase):
             home = Page((out / "index.html").read_text(encoding="utf-8"))
             self.assertEqual(home.schema["url"], PAGES_URL)
             self.assertTrue((out / "sitemap.xml").exists())
+            self.assertEqual((out / "CNAME").read_text().strip(), "k.a6no1.cn")
+            self.assertIn("Sitemap: https://k.a6no1.cn/sitemap.xml", (out / "robots.txt").read_text())
+            self.assertIn('href="/#catalog"', (out / "404.html").read_text())
+            for path in (*out.rglob("*.html"), out / "sitemap.xml", out / "llms.txt"):
+                self.assertNotIn(PROJECT_URL, path.read_text(encoding="utf-8"), str(path))
+
+            package(PROJECT_URL)
+            self.assertFalse((out / "CNAME").exists())
             self.assertFalse((out / "robots.txt").exists())
             missing = (out / "404.html").read_text(encoding="utf-8")
             self.assertIn('href="/FreeKit/#catalog"', missing)
@@ -176,6 +184,7 @@ class ReleaseTest(unittest.TestCase):
 
             alternative = "https://example.org/"
             package(alternative)
+            self.assertFalse((out / "CNAME").exists())
             self.assertIn(f"Sitemap: {alternative}sitemap.xml", (out / "robots.txt").read_text())
             self.assertIn('href="/#catalog"', (out / "404.html").read_text(encoding="utf-8"))
             en = Page((out / "en/index.html").read_text(encoding="utf-8"))
@@ -183,7 +192,7 @@ class ReleaseTest(unittest.TestCase):
             self.assertEqual(en.schema["citation"], alternative + AUDIT_FILE)
 
             package(preview=True)
-            for file in ("robots.txt", "sitemap.xml", AUDIT_FILE):
+            for file in ("CNAME", "robots.txt", "sitemap.xml", AUDIT_FILE):
                 self.assertFalse((out / file).exists())
 
     def test_unapproved_channels_never_receive_a_package(self):
