@@ -25,6 +25,9 @@ def exercise(browser, url, width=390, lang="en", output=None):
     p.goto(url + ("en/" if lang=="en" else ""))
     p.locator(".photo-entry a").click()
     assert p.url==url+path,p.url
+    # Finish loading navigation and the favicon before observing image handling.
+    p.locator("#proof-view").wait_for(state="attached")
+    p.wait_for_load_state("networkidle")
     save=p.locator("#save-sample")
     def ready():
         p.wait_for_function("document.querySelector('#proof-view').getAttribute('aria-busy') === 'false'")
@@ -129,3 +132,34 @@ def exercise(browser, url, width=390, lang="en", output=None):
     print("PASS",lang,width,initial,"export bytes",sizes,flush=True)
     return dict(width=width,lang=lang,sourceBytes=len(fixture),downloads=sizes,share=expected,privateRequests=0,
                 sample=initial,recipientExport=True,draftCopy=True,events=events)
+
+
+def check_png_fallback(browser, url):
+    """A shared WebP preset must still yield a usable, correctly labelled file."""
+    page = browser.new_page(viewport={"width":320, "height":760})
+    page.add_init_script("""
+        const encode = HTMLCanvasElement.prototype.toDataURL;
+        HTMLCanvasElement.prototype.toDataURL = function(type, quality) {
+            return encode.call(this, type === 'image/webp' ? 'image/png' : type, quality);
+        };
+        Object.defineProperty(navigator,'clipboard',{value:{writeText:async s=>{window.copied=s}}});
+    """)
+    for prefix in ("", "en/"):
+        path = prefix + "compress-image/"
+        page.goto(url + path + "#recipe=1600-webp")
+        expect(page.locator("[data-format=webp]")).to_be_hidden()
+        expect(page.locator("#recipe-state")).to_contain_text("WebP")
+        expect(page.locator("#long-side")).to_have_value("1600")
+        expect(page.locator("[data-format=png]")).to_have_attribute("aria-pressed","true")
+        expect(page.locator("#save-sample")).to_have_attribute("href", re.compile("^blob:"))
+        with page.expect_download() as file:
+            page.locator("#save-sample").click()
+        assert file.value.path().read_bytes().startswith(b"\x89PNG")
+        page.locator("#share-recipe").click()
+        assert page.evaluate("window.copied") == PUBLIC + path + "#recipe=1600-png"
+        page.locator("[data-format=jpeg]").click()
+        expect(page.locator("#recipe-state")).to_be_empty()
+        expect(page.locator("#sample-size")).to_contain_text("JPG")
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    page.context.close()
+    print("PASS WebP unavailable: shared size retained, PNG download and link, JPG recovery")

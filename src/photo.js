@@ -2,6 +2,15 @@
   function setupPhoto() {
     const file = $('#photo-file'), choose = $('#choose-photo'), reset = $('#reset-photo');
     const formatButtons = [...document.querySelectorAll('[data-format]')];
+    // Decoding WebP does not guarantee that the canvas can export it.
+    const webp = $('[data-format="webp"]');
+    const probe = document.createElement('canvas');
+    probe.width = probe.height = 1;
+    try {
+      webp.hidden = !probe.toDataURL('image/webp').startsWith('data:image/webp;');
+    } catch {
+      webp.hidden = true;
+    }
     const edge = $('#long-side'), save = $('#save-sample'), status = $('#sample-size');
     const compare = $('#compare'), view = $('#proof-view'), original = $('#photo-original'), output = $('#photo-output');
     const error = $('#photo-error'), share = $('#share-recipe'), copyStatus = $('#recipe-output');
@@ -170,6 +179,7 @@
     edge.addEventListener('change',convert);
     formatButtons.forEach(b=>b.addEventListener('click',()=>{
       format=b.dataset.format;
+      $('#recipe-state').textContent = '';
       convert();
     }));
     compare.addEventListener('input',()=>view.style.setProperty('--split', compare.value + '%'));
@@ -227,7 +237,10 @@
       measure('image.entry.' + (incoming ? 'shared' : fromCatalog ? 'catalog' : document.referrer ? 'external' : 'direct'));
       edge.value = incoming ? incoming[1] : '960';
       format = incoming ? incoming[2] : 'jpeg';
-      $('#recipe-state').textContent = incoming ? labels.incoming : location.hash.startsWith('#recipe') ? labels.expired : '';
+      const fallback = format === 'webp' && webp.hidden;
+      if (fallback) format = 'png'; // Preserve transparency when the shared encoder is unavailable.
+      $('#recipe-state').textContent = fallback ? labels.webpFallback :
+        incoming ? labels.incoming : location.hash.startsWith('#recipe') ? labels.expired : '';
       rate.value = need.value = '';
       draft();
       $('#plan').open = false;

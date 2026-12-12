@@ -46,6 +46,7 @@ PHOTO_STATUS = {
     "pick": PHOTO_COPY["PICK"],
     "white": ("JPG 的透明区域将变为白色。", "Transparent areas turn white in JPG."),
     "incoming": ("已应用分享的设置。选图即可使用。", "Shared settings applied. Choose an image to try them."),
+    "webpFallback": ("此浏览器无法导出 WebP。已保留分享的尺寸，改用支持透明背景的 PNG。照片也可选 JPG。", "This browser can’t export WebP. We kept the shared size and selected PNG to preserve transparency. You can also choose JPG for photos."),
     "expired": ("链接中的设置无效，已恢复默认值。", "Invalid shared settings. Defaults restored."),
     "presetDone": ("已复制设置链接，未包含图片。", "Settings link copied. No image included."),
     "presetFail": ("请手动复制下方链接。", "Copy the link below manually."),
