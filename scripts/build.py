@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render the same static catalog for both languages without runtime dependencies."""
 
+from base64 import b64encode
 import html
 import json
 import re
@@ -60,7 +61,7 @@ def validate_rows(rows, website_checks):
             expected = REPO_ROOT + name
         if row["url"] != expected or row["category"] not in CATEGORIES or row["category"] == "all":
             raise ValueError(f"Invalid source or category: {name}")
-        if row["kind"] not in KINDS or row["kind"] in ("all", "online"):
+        if row["kind"] not in KINDS or row["kind"] in ("all", "online", "webtool"):
             raise ValueError(f"Invalid project type: {name}")
         check = website_checks.get(name, {})
         status = row.get("website_status")
@@ -117,7 +118,7 @@ def project_card(row, lang):
     details = f"  <p>{escape(description)}</p>\n" if description else ""
     return (
         f'<article class="project" data-name="{escape(name)}" data-category="{category}"'
-        f' data-kind="{kind}" data-online="{str(bool(live)).lower()}" data-website-status="{row["website_status"]}" data-terms="{escape(terms)}">\n'
+        f' data-kind="{kind}" data-entry="{escape(row.get("entry_type", "") if live else "")}" data-online="{str(bool(live)).lower()}" data-website-status="{row["website_status"]}" data-terms="{escape(terms)}">\n'
         f'  <div class="project-top"><span class="project-badge {category}">{icon(category)}{escape(badge)}</span>'
         f' <button class="star js-only" type="button" aria-pressed="false"'
         f' aria-label="{SCREEN_COPY["favorite"][lang]} {escape(name)}">{icon("favorite")}</button></div>\n'
@@ -132,9 +133,9 @@ def quick_links(by_name, lang):
     return "\n".join(
         f'<li><a href="{escape(by_name[name]["online_url"])}" {OPEN_LINK}>'
         f'<span class="tool-art art-{art}" aria-hidden="true"></span>'
-        f'<span><strong>{escape(name)}</strong><span class="quick-summary">{escape(summary[lang])}</span>'
+        f'<span><strong>{escape(summary[lang])}</strong><span class="quick-summary">{escape(name)} · {escape(scope[lang])}</span>'
         f'</span></a></li>'
-        for name, art, summary in QUICK_LINKS
+        for name, art, summary, scope in QUICK_LINKS
     )
 
 
@@ -214,7 +215,7 @@ def sitemap(site):
         for code, path in alternate_urls:
             ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path)
     ElementTree.indent(doc)
-    return ElementTree.tostring(doc, encoding="unicode", xml_declaration=True) + "\n"
+    return ElementTree.tostring(doc, encoding="utf-8", xml_declaration=True).decode("utf-8") + "\n"
 
 
 def llms_text(site, online):
@@ -253,15 +254,20 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     css = (ROOT / "src/catalog.css").read_text(encoding="utf-8").rstrip()
     js = (ROOT / "src/catalog.js").read_text(encoding="utf-8").rstrip()
 
+    # A data URL also keeps local file previews origin-clean for Canvas export.
+    sample = "data:image/webp;base64," + b64encode((ROOT / "assets/alpenglow.webp").read_bytes()).decode("ascii")
     for lang, (code, suffix, locale) in enumerate(LANGUAGES):
         root = "../" if lang else "./"
         values = {key: escape(pair[lang]) for key, pair in COPY.items()}
-        values["COVERAGE"] = COPY["COVERAGE"][lang].format(total=len(rows), online=len(online))
+        values["COVERAGE"] = COPY["COVERAGE"][lang].format(
+            total=len(rows), online=len(online), tools=sum(row["entry_type"] == "tool" for row in online))
         values["RESULTS"] = COPY["RESULTS"][lang].format(count=len(rows))
         values.update({
             "LANG": code,
             "OG_LOCALE": locale,
             "ROOT": root,
+            "SAMPLE": sample,
+            "PHOTO_URL": escape(by_name["FreePhoto"]["online_url"]),
             "LANG_LINK": "../" if lang else "./en/",
             "OTHER_LANG": LANGUAGES[1 - lang][0],
             "LANG_LABEL": "简体中文" if lang else "English",
@@ -283,7 +289,12 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         })
         page = out / suffix / "index.html"
         page.parent.mkdir(parents=True, exist_ok=True)
-        page.write_text(PLACEHOLDER.sub(lambda match: values[match[1]], template), encoding="utf-8")
+        rendered = PLACEHOLDER.sub(lambda match: values[match[1]], template)
+        if preview:
+            # Local file:// pages cannot fetch external CSS masks in some browsers.
+            icons = b64encode((ROOT / "assets/ui-icons.webp").read_bytes()).decode("ascii")
+            rendered = rendered.replace(root + "assets/ui-icons.webp", "data:image/webp;base64," + icons)
+        page.write_text(rendered, encoding="utf-8")
     if site:
         (out / "sitemap.xml").write_text(sitemap(site), encoding="utf-8")
         if (out / AUDIT_FILE).resolve() != audit_path:
