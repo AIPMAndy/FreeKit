@@ -48,7 +48,7 @@
       // Never include user queries, private favorites or an absolute local file path.
       if (url.protocol === 'file:') {
         const path = document.documentElement.lang === 'en' ? 'en/' : '';
-        url.href = (document.querySelector('link[rel=canonical]')?.href || 'https://aipmandy.github.io/FreeKit/' + path) + url.hash;
+        url.href = (document.querySelector('link[rel=canonical]')?.href || "@@PUBLIC_BASE@@" + path) + url.hash;
       }
       try {
         await navigator.clipboard.writeText(url.href);

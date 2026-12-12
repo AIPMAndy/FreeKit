@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Package a preview or a static deployment, defaulting to the official Pages URL."""
+"""Package a preview or a static deployment using the FreeKit project domain."""
 
 import argparse
 import os
 from urllib.parse import urlsplit
 
-from build import AUDIT_FILE, PAGES_URL, ROOT, build, public_base
+from build import AUDIT_FILE, PAGES_HOST, PAGES_URL, ROOT, build, public_base
 
 HEADERS = """/*
   X-Content-Type-Options: nosniff
@@ -23,10 +23,11 @@ def package(site=PAGES_URL, preview=False, out=None, *, channel="standalone-web"
     if out is None:
         out = ROOT / "dist"
     build(out, site, preview)
-    if site and not preview and urlsplit(site).path == "/":
-        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
+    if site == PAGES_URL and not preview:
+        (out / "CNAME").write_text(PAGES_HOST + "\n", encoding="ascii")
     else:
-        # Origin-root robots are useful only when publishing at the origin root.
+        (out / "CNAME").unlink(missing_ok=True)
+    if not site or urlsplit(site).path != "/":
         (out / "robots.txt").unlink(missing_ok=True)
     if preview or not site:
         (out / "sitemap.xml").unlink(missing_ok=True)

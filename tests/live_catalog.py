@@ -2,12 +2,12 @@
 
 from hashlib import sha256
 from pathlib import Path
-from urllib.error import HTTPError
-from urllib.parse import urljoin
+import sys
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES_URL = "https://aipmandy.github.io/FreeKit/"
+sys.path.insert(0, str(ROOT / "scripts"))
+from build import PAGES_URL, PROJECT_URL
 ASSETS = (
     ("", "index.html", ("text/html",)),
     ("en/", "en/index.html", ("text/html",)),
@@ -19,6 +19,8 @@ ASSETS = (
     ("assets/share-compress-image-cn.jpg", "assets/share-compress-image-cn.jpg", ("image/jpeg",)),
     ("assets/share-compress-image-en.jpg", "assets/share-compress-image-en.jpg", ("image/jpeg",)),
     ("sitemap.xml", "sitemap.xml", ("application/xml", "text/xml")),
+    ("robots.txt", "robots.txt", ("text/plain",)),
+    ("llms.txt", "llms.txt", ("text/plain",)),
     ("website-audit.json", "website-audit.json", ("application/json",)),
 ) + tuple((prefix + slug + "/", prefix + slug + "/index.html", ("text/html",))
           for prefix in ("", "en/") for slug in ("compress-image", "redact-screenshot", "validate-jsonl"))
@@ -45,20 +47,20 @@ def verify_files(base):
         print(f"PASS {url} HTTP 200 {media_type} SHA-256 {digest}")
 
 
-def verify_origin_robots(base):
-    url = urljoin(base, "/robots.txt")
-    try:
-        media_type, body = fetch(url)
-    except HTTPError as error:
-        if error.code not in (404, 410):
-            raise
-        print(f"{url}: HTTP {error.code}, origin has no robots file")
-        return
-    if media_type != "text/plain" or not body.strip() or body.lstrip().startswith(b"<"):
-        raise ValueError(f"{url}: expected a plain-text robots file, got {media_type}")
-    print(f"PASS {url} HTTP 200 text/plain")
+def verify_project_redirects():
+    # The account root and sibling project URLs must keep their existing hosts.
+    for suffix, path, types in ASSETS:
+        if "text/html" not in types and path not in ("sitemap.xml", "llms.txt"):
+            continue
+        request = Request(PROJECT_URL + suffix, headers={"User-Agent": "FreeKit-QA/1.0"})
+        with urlopen(request, timeout=20) as response:
+            if response.url != PAGES_URL + suffix or response.status != 200:
+                raise ValueError(f"{request.full_url} landed at {response.url} ({response.status})")
+            if response.read() != (ROOT / path).read_bytes():
+                raise ValueError(f"Redirected page differs from {path}")
+            print(f"PASS {request.full_url} -> {response.url}")
 
 
 if __name__ == "__main__":
     verify_files(PAGES_URL)
-    verify_origin_robots(PAGES_URL)
+    verify_project_redirects()
