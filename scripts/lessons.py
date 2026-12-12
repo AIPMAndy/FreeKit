@@ -2,12 +2,12 @@
 LESSONS = {
     'image': {
         'slug': 'compress-image', 'product': 'FreePhoto',
-        'link': ('图片怎么压小', 'Reduce image size'),
-        'title': ('如何压缩图片，保留清晰度', 'Compress images without losing the details'),
-        'intro': ('先用同一张照片比较 JPG 和 PNG 的大小，再为自己的图片选尺寸和格式。', 'Compare the same photo as JPG and PNG, then choose the right dimensions and format for your image.'),
+        'link': ('在线压缩图片', 'Compress an image'),
+        'title': ('压缩图片', 'Compress an image'),
+        'intro': ('在本机压缩一张照片，拖动分界线看细节。图片不会上传，原图保持不变。', 'Compare the details and save a copy. Your photo stays on this device and the original stays intact.'),
         'steps': [
             ('先看图片要放在哪里', 'Start with the destination', '如果网页只显示 800 像素宽的图，可以先试 1600 像素宽的副本，再用手机检查细节。保留原图，方便重新导出。', 'For an image displayed at 800 pixels wide, try a 1600-pixel copy and check the details on your phone. Keep the original for future exports.'),
-            ('照片和截图分开选', 'Match the format to the content', '照片可以先试 JPG。带细线、文字或透明背景的图，先用 PNG 对比。上面的样图会在浏览器里重新编码，显示实际文件大小。', 'Try JPG for photographs. For small text, thin lines or transparency, compare with PNG. The example uses your browser to encode both files and report their actual sizes.'),
+            ('照片和截图分开选', 'Match the format to the content', '照片可以先试 JPG。文字、细线或透明背景可以试 PNG。重新编码也可能让文件变大，请按实测大小选择。', 'Try JPG for photos and PNG for small type, fine lines or transparency. Re-encoding can produce a larger file. Check the actual sizes before saving.'),
             ('放大检查边缘', 'Inspect the edges', '打开导出的副本，按原始比例看文字边缘和天空渐变。若有明显色块，先提高质量，再考虑减小尺寸。', 'Open the exported copy at full size. Check text edges and skies for artifacts. If you see blocks, increase quality before reducing dimensions again.'),
         ],
     },

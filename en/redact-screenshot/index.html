@@ -186,6 +186,10 @@ kbd { white-space: nowrap; font: 500 .8rem/1.6 "Helvetica Neue",sans-serif; colo
 .brand-entries a { min-height: 44px; gap: .24rem; }
 .brand-entries a::after,.spotlight li a::after,.project-action.primary::after { content: "↗"; font-family: system-ui,sans-serif; }
 .instrument { margin: 0; min-width: 0; }
+.photo-entry { display: flex; justify-content: center; margin-top: -.65rem; position: relative; }
+.photo-entry a,.open-compressor { display: inline-flex; gap: .5rem; align-items: center; min-height: 44px; font-weight: 560; font-size: .94rem; color: var(--brand); }
+.photo-entry a:hover,.open-compressor:hover { text-decoration: underline; text-underline-offset: .25em; }
+.open-compressor { margin-right: 1rem; }
 .kit-scene { position: relative; width: 100%; isolation: isolate; }
 .kit-scene img { width: 100%; height: auto; display: block; mask-image: linear-gradient(to top,transparent 0,#000 3.5%,#000 99%,transparent),linear-gradient(to left,transparent,#000 4%,#000 96%,transparent); mask-composite: intersect; }
 .pin { width: 46px; height: 46px; display: flex; position: absolute; align-items: center; justify-content: center; translate: -50% -50%; border-radius: 50%; font: 450 24px/1 system-ui; }
@@ -553,8 +557,9 @@ details p { max-width: 52em; color: var(--muted); }
       </section>
 
     </div>
+
     <ol class="steps"><li><span>01</span><h2>First scan for text</h2><p>Start in the corners. Look for names beside avatars, browser tabs, addresses, notifications and ticket numbers. Pay particular attention to the edges.</p></li><li><span>02</span><h2>Then check visual identifiers</h2><p>Photographs, QR codes and barcodes may identify someone too. Crop unrelated areas and leave room around all four sides of each opaque mask.</p></li><li><span>03</span><h2>Reopen the exported file</h2><p>Share the flattened copy. Inspect the edges at full size and check that you selected the edited version. The slider here only demonstrates coverage.</p></li></ol>
-    <nav class="lessons" aria-label="How it works"><a href="../compress-image/">Reduce image size</a><a href="../validate-jsonl/">Find JSONL errors</a></nav>
+    <nav class="lessons" aria-label="How it works"><a href="../compress-image/">Compress an image</a><a href="../validate-jsonl/">Find JSONL errors</a></nav>
   </main>
   <script type="application/json" id="ui-copy">{"copiedFilter":"Copied category and type link","pass":"Valid JSON on all {n} lines.","passOne":"1 line of valid JSON.","invalid":"Invalid JSON on line {n}.","blank":"Add a line of JSON to start.","openAll":"See all matches","clearIntent":"No matches. Clear search","savedEmpty":"No favorites yet","savedHelp":"Select the star beside a project to save it here.","browse":"Browse all projects","converting":"Converting to {format}…","menu":"Menu","collapse":"Close menu","convertError":"Open FreePhoto","oneResult":"{count} project","lessonCopied":"Guide link copied","lessonManual":"Select the link below to copy it","results":"{count} projects","favorite":"Favorite","unfavorite":"Remove favorite","importOK":"New favorites added · {count}","importInvalid":"Choose a valid FreeKit JSON export. Your favorites are unchanged.","storageStatus":"Browser storage is unavailable or saved favorites are invalid. Favorites or language settings are session-only. Invalid saved data is preserved.","copied":"Copied WeChat ID AIPMAndy.","copyHelp":"Copy the WeChat ID AIPMAndy manually."}</script>
   <script>
@@ -597,7 +602,7 @@ details p { max-width: 52em; color: var(--muted); }
   });
   // Static directory URLs stay canonical on the web and also work in a downloaded copy.
   if (location.protocol === 'file:') {
-    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language').forEach(link => {
+    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language, .photo-entry a, .open-compressor').forEach(link => {
       const url = new URL(link.href);
       if (url.pathname.endsWith('/')) url.pathname += 'index.html';
       link.href = url.href;
@@ -696,7 +701,8 @@ details p { max-width: 52em; color: var(--muted); }
   }
 
     document.documentElement.classList.add('enhanced');
-    if ($('#sample')) sampleConverter();
+    if ($('#photo-tool')) setupPhoto();
+    else if ($('#sample')) sampleConverter();
     setupJSONL();
     const guide = $('link[rel=canonical]');
     const copy = $('#copy-guide');

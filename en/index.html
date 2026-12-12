@@ -190,6 +190,10 @@ kbd { white-space: nowrap; font: 500 .8rem/1.6 "Helvetica Neue",sans-serif; colo
 .brand-entries a { min-height: 44px; gap: .24rem; }
 .brand-entries a::after,.spotlight li a::after,.project-action.primary::after { content: "↗"; font-family: system-ui,sans-serif; }
 .instrument { margin: 0; min-width: 0; }
+.photo-entry { display: flex; justify-content: center; margin-top: -.65rem; position: relative; }
+.photo-entry a,.open-compressor { display: inline-flex; gap: .5rem; align-items: center; min-height: 44px; font-weight: 560; font-size: .94rem; color: var(--brand); }
+.photo-entry a:hover,.open-compressor:hover { text-decoration: underline; text-underline-offset: .25em; }
+.open-compressor { margin-right: 1rem; }
 .kit-scene { position: relative; width: 100%; isolation: isolate; }
 .kit-scene img { width: 100%; height: auto; display: block; mask-image: linear-gradient(to top,transparent 0,#000 3.5%,#000 99%,transparent),linear-gradient(to left,transparent,#000 4%,#000 96%,transparent); mask-composite: intersect; }
 .pin { width: 46px; height: 46px; display: flex; position: absolute; align-items: center; justify-content: center; translate: -50% -50%; border-radius: 50%; font: 450 24px/1 system-ui; }
@@ -566,6 +570,7 @@ details p { max-width: 52em; color: var(--muted); }
             <span>Try JSONL validation</span>
           </button>
         </div>
+        <figcaption class="photo-entry"><a href="./compress-image/">Compress your own image <span aria-hidden="true">→</span></a></figcaption>
       </figure>
     </div>
     <aside class="spotlight" id="tools" tabindex="-1" aria-labelledby="spotlight-title">
@@ -576,7 +581,7 @@ details p { max-width: 52em; color: var(--muted); }
 <li><a href="https://aipmandy.github.io/FreeRedact/" target="_blank" rel="noopener noreferrer"><span class="tool-art art-redact" aria-hidden="true"></span><span><strong>Redact screenshots</strong><span class="quick-summary">FreeRedact · On device</span></span></a></li>
 <li><a href="https://aipmandy.github.io/jsonl-validator/" target="_blank" rel="noopener noreferrer"><span class="tool-art art-jsonl" aria-hidden="true"></span><span><strong>Validate JSONL</strong><span class="quick-summary">FreeJSONL · On device</span></span></a></li>
 <li><a href="https://aipmandy.github.io/FreeToken/" target="_blank" rel="noopener noreferrer"><span class="tool-art art-token" aria-hidden="true"></span><span><strong>Free AI credits</strong><span class="quick-summary">FreeToken · Directory</span></span></a></li></ul>
-      <nav id="lessons" class="lessons" aria-label="How it works"><a href="./compress-image/">Reduce image size</a><a href="./redact-screenshot/">Redact a screenshot</a><a href="./validate-jsonl/">Find JSONL errors</a></nav>
+      <nav id="lessons" class="lessons" aria-label="How it works"><a href="./compress-image/">Compress an image</a><a href="./redact-screenshot/">Redact a screenshot</a><a href="./validate-jsonl/">Find JSONL errors</a></nav>
     </aside>
 
     <section class="catalog" id="catalog" aria-labelledby="catalog-title">
@@ -1676,6 +1681,7 @@ details p { max-width: 52em; color: var(--muted); }
           <a id="save-sample" download="FreeKit.jpg" aria-disabled="true">Save</a>
         </figcaption>
         <noscript><figcaption><a href="https://aipmandy.github.io/FreePhoto/">Convert images in FreePhoto</a></figcaption></noscript>
+        <a class="open-compressor" href="./compress-image/">Compress your own image →</a>
         <a class="launch-tool" href="https://aipmandy.github.io/FreePhoto/" target="_blank" rel="noopener noreferrer">Convert images in FreePhoto ↗</a>
       </figure>
 
@@ -1839,7 +1845,8 @@ details p { max-width: 52em; color: var(--muted); }
       if (!menu.contains(e.target)) setOpen(false);
       const item = e.target.closest('a,button');
       if (!item) return;
-      if (item.closest('[data-wechat], .official-links, .brand-entries')) measure('contact');
+      if (item.closest('.photo-entry, .open-compressor')) measure('image.open');
+      else if (item.closest('[data-wechat], .official-links, .brand-entries')) measure('contact');
       else if (item.closest('.project,.spotlight li,#matches') && item.href) measure('open');
       else if (item.classList.contains('star')) measure('favorite');
       else if (item.id === 'save-sample') measure('sample_download');
@@ -2315,7 +2322,7 @@ details p { max-width: 52em; color: var(--muted); }
   });
   // Static directory URLs stay canonical on the web and also work in a downloaded copy.
   if (location.protocol === 'file:') {
-    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language').forEach(link => {
+    document.querySelectorAll('.lessons a, .lesson .brand, .lesson .crumb, .lesson #language, .photo-entry a, .open-compressor').forEach(link => {
       const url = new URL(link.href);
       if (url.pathname.endsWith('/')) url.pathname += 'index.html';
       link.href = url.href;

@@ -22,6 +22,12 @@
 5. 新语言文案从 `../scripts/site_copy.py`、`../scripts/lessons.py` 与 `../projects.json` 维护。新实操页用 `lesson.html` 组装，给每个语言版本独立的规范链接、语言互指、标题、摘要和分享图。
 6. `not-found.html` 通过发布地址生成首页和图片路径。失效链接页采用 `noindex`，不列入站点地图。搜索词写入跳转地址片段，目录读取后即清理，不作为请求参数发送。
 
+## 图片工具
+
+`photo.html`、`photo.css`、`photo.js` 与 `../scripts/photo_copy.py` 只用于图片实操页。拖动滑块对比原图与解码后的导出文件。尺寸、格式变更时撤销旧的 Blob 地址，只接受最新一次编码的结果。比较时可用方向键移动分界线。分享链接只接受三个离散尺寸和三种格式，不能传入文件地址。换图、重置及在同一标签页打开分享设置时，之前的结果不再可用。
+
+首页和图片页共用 `metrics.js`，`freekit.image.entry.*` 区分目录、设置分享、直接访问和其他来源。只有来自设置链接的用户选择自己的图片并请求下载时才记录 `freekit.image.shared_activation`。咨询草稿只在选择频率和需求后生成，不对外发送。
+
 ## 验证
 
 在 FreeKit 目录运行 `python3 -B scripts/build.py` 和 `python3 -B -m unittest discover -s tests`。修改界面后重新检查 320、375、390、430、768、1024、1440 像素，覆盖 CN 和 EN、键盘、存储不可用和减少动态效果。主站测试不向外部服务发送用户数据。

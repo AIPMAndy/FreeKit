@@ -1,11 +1,3 @@
-  // No analytics endpoints or visitor IDs. These counters live only on this page.
-  function measure(action) {
-    if (typeof performance.mark === 'function') {
-      performance.clearMarks('freekit.' + action);
-      performance.mark('freekit.' + action, {detail: {count: (counts[action] = (counts[action] || 0) + 1)}});
-    }
-  }
-  const counts = Object.create(null);
   function setupNavigation() {
     const menu = $('#menu');
     const nav = $('#main-nav');
@@ -35,7 +27,8 @@
       if (!menu.contains(e.target)) setOpen(false);
       const item = e.target.closest('a,button');
       if (!item) return;
-      if (item.closest('[data-wechat], .official-links, .brand-entries')) measure('contact');
+      if (item.closest('.photo-entry, .open-compressor')) measure('image.open');
+      else if (item.closest('[data-wechat], .official-links, .brand-entries')) measure('contact');
       else if (item.closest('.project,.spotlight li,#matches') && item.href) measure('open');
       else if (item.classList.contains('star')) measure('favorite');
       else if (item.id === 'save-sample') measure('sample_download');

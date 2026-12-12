@@ -90,6 +90,7 @@ COPY = {
     "DOWNLOAD": ("下载", "Save"),
     "SAMPLE_ALT": ("转格式示例图，晨光照在云间的雪山上", "Sample for conversion. A snowy peak above clouds at sunrise."),
     "PHOTO_LINK": ("用 FreePhoto 转换图片", "Convert images in FreePhoto"),
+    "PHOTO_TRY": ("压缩自己的图片", "Compress your own image"),
     "SEARCH_LABEL": ("搜索项目", "Search projects"),
     "SEARCH_PLACEHOLDER": ("搜工具或用途，如截图打码", "Search by name or task"),
     "CLEAR_SEARCH": ("清空搜索", "Clear search"),
