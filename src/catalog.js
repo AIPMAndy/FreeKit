@@ -10,6 +10,10 @@
   const grid = $('#projects');
   const results = $('#results');
   const empty = $('#empty');
+  const emptyHeading = empty.querySelector('h3');
+  const emptyHelp = empty.querySelector('p');
+  const reset = $('#reset');
+  const defaultEmpty = [emptyHeading.textContent, emptyHelp.textContent, reset.textContent];
   const normalize = (value) => value.normalize('NFKC').toLowerCase();
   const projects = [...grid.querySelectorAll('article')].map((el) => ({
     el,
@@ -35,6 +39,8 @@
       { opacity: 1, transform: 'translateY(0)' },
     ], { duration: 235, easing: 'cubic-bezier(.2,.75,.3,1)' });
   }
+
+  /* @@INTERACTIONS@@ */
 
   function readFavorites() {
     try {
@@ -105,12 +111,22 @@
     results.textContent = (visible === 1 ? labels.oneResult : labels.results)
       .replace('{count}', visible.toLocaleString(document.documentElement.lang));
     empty.hidden = visible > 0;
+    const noFavorites = favoritesOnly && favorites.size === 0;
+    if (!visible) {
+      const copy = noFavorites ? [labels.savedEmpty, labels.savedHelp, labels.browse] : defaultEmpty;
+      [emptyHeading.textContent, emptyHelp.textContent, reset.textContent] = copy;
+    }
     if (transition) {
       gridTransition?.cancel();
       gridTransition = reveal(visible ? grid : empty);
     }
     clear.hidden = search.value.length === 0;
     favoritesButton.setAttribute('aria-pressed', String(favoritesOnly));
+    $('#move-saved').hidden = !favoritesOnly;
+    $('#export-saved').disabled = !projects.some(({name}) => favorites.has(name));
+    $('#unfilter').hidden = noFavorites || !(query || category !== 'all' || type !== 'all' || favoritesOnly);
+    $('#share-filter').hidden = !(category !== 'all' || type !== 'all');
+    $('#share-out').textContent = '';
   }
 
   function selectCategory(value) {
@@ -152,15 +168,6 @@
     language.href = document.documentElement.lang === 'en' ? '../index.html' : 'en/index.html';
   }
 
-  try {
-    if (document.documentElement.lang === 'zh-CN' && !hasTransferredFilters && !location.hash
-        && localStorage.getItem('freekit.lang') === 'en') {
-      location.replace(language.href);
-    }
-  } catch {
-    languageWritable = false;
-  }
-
   language.addEventListener('click', () => {
     try {
       localStorage.setItem('freekit.lang', language.hreflang === 'en' ? 'en' : 'zh');
@@ -180,6 +187,7 @@
     }
     if (!languageWritable) state.set('sessionLanguage', '1');
     language.hash = state.size ? 'filter?' + state.toString() : '';
+    if (language.hreflang === 'zh-CN') language.search = '?lang=zh';
   });
 
   categories.forEach((button) => button.addEventListener('click', () => {
@@ -192,23 +200,70 @@
     search.focus({ preventScroll: true });
     $('#catalog').scrollIntoView({ block: 'start' });
   });
-  $('#start').addEventListener('click', () => {
+  $('#start').addEventListener('click', (event) => {
+    event.preventDefault();
     search.value = '';
     kind.value = 'webtool';
     selectCategory('all');
     favoritesOnly = false;
     render(true);
+    $('#catalog-title').focus({ preventScroll: true });
+    $('#catalog').scrollIntoView({ block: 'start', behavior: reducedMotion.matches ? 'instant' : 'smooth' });
   });
   projects.forEach((project) => {
     paintFavorite(project);
     project.star.addEventListener('click', () => {
+      const shown = favoritesOnly ? [...grid.querySelectorAll('article:not([hidden]) .star')] : [];
+      const position = shown.indexOf(project.star);
       if (favorites.has(project.name)) favorites.delete(project.name);
       else favorites.add(project.name);
       paintFavorite(project);
       saveFavorites();
       render();
-      if (project.el.hidden) favoritesButton.focus();
+      if (project.el.hidden) {
+        const next = shown[position + 1] || shown[position - 1] || reset;
+        next.focus({preventScroll: true});
+        next.scrollIntoView({block: 'nearest'});
+      }
     });
+  });
+  // Browser storage is origin-specific. Transfer project names only, on explicit request.
+  $('#export-saved').addEventListener('click', () => {
+    const names = projects.filter(p => favorites.has(p.name)).map(p => p.el.dataset.name);
+    const file = new Blob([JSON.stringify({ format: 'FreeKit/1', favorites: names })],
+      { type: 'application/json' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(file);
+    link.download = 'FreeKit-favorites.json';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+  });
+  const upload = $('#saved-json');
+  $('#import-saved').addEventListener('click', () => upload.click());
+  upload.addEventListener('change', async () => {
+    const [file] = upload.files;
+    if (!file) return;
+    upload.value = '';
+    const notice = $('#move-status');
+    try {
+      if (file.size > 65536) throw new Error();
+      const pack = JSON.parse(await file.text());
+      const names = pack.favorites;
+      if (pack.format !== 'FreeKit/1' || !Array.isArray(names) ||
+          !names.every(name => typeof name === 'string' && name.length <= 180)) throw new Error();
+      const found = names.map(normalize).filter(name => projectNames.has(name));
+      if (!found.length) throw new Error();
+      const before = favorites.size;
+      found.forEach(name => favorites.add(name));
+      if (favorites.size > before) saveFavorites();
+      projects.forEach(paintFavorite);
+      render(true);
+      notice.textContent = labels.importOK.replace('{count}', favorites.size - before);
+    } catch {
+      notice.textContent = labels.importInvalid;
+    }
   });
   favoritesButton.addEventListener('click', () => {
     favoritesOnly = !favoritesOnly;
@@ -225,13 +280,19 @@
     render();
     search.focus();
   });
-  $('#reset').addEventListener('click', () => {
+  $('#unfilter').addEventListener('click', () => reset.click());
+  reset.addEventListener('click', () => {
+    const browse = favoritesOnly && !favorites.size;
     search.value = '';
     kind.value = 'all';
     selectCategory('all');
     favoritesOnly = false;
     render();
-    search.focus();
+    if (browse) {
+      const first = grid.querySelector('article:not([hidden]) h3 a');
+      first.focus({preventScroll:true});
+      grid.scrollIntoView({block:'start'});
+    } else search.focus();
   });
   document.addEventListener('keydown', (event) => {
     if (event.isComposing) return;
@@ -247,104 +308,35 @@
       render();
     }
   });
-  $('#shortcut').textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K';
+  $('#key-hint').textContent = $('#shortcut').textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K';
 
-  async function copyWeChat(handle) {
-    try {
-      await navigator.clipboard.writeText(handle.textContent);
-      return true;
-    } catch {
-      const selection = window.getSelection();
-      if (!selection) return false;
-      const range = document.createRange();
-      range.selectNodeContents(handle);
-      selection.removeAllRanges();
-      selection.addRange(range);
-      try {
-        if (!document.execCommand('copy')) return false;
-        selection.removeAllRanges();
-        return true;
-      } catch {
-        return false;
-      }
-    }
-  }
-
-  document.querySelectorAll('[data-wechat]').forEach((entry) => {
-    const feedback = entry.querySelector('[role="status"]');
-    let hideFeedback;
-    entry.querySelector('button').addEventListener('click', async () => {
-      const copied = await copyWeChat(entry.querySelector('code'));
-      clearTimeout(hideFeedback);
-      feedback.textContent = copied ? labels.copied : labels.copyHelp;
-      hideFeedback = setTimeout(() => { feedback.textContent = ''; }, copied ? 3200 : 8500);
-    });
-  });
-
-  // Convert only the bundled example. No file picker, network or storage.
-  function sampleConverter() {
-    const image = $('#sample');
-    const link = $('#save-sample');
-    const size = $('#sample-size');
-    const buttons = [...document.querySelectorAll('[data-format]')];
-    const canvas = document.createElement('canvas');
-    let request = 0;
-    let previousURL;
-    function useOriginalTool() {
-      size.textContent = labels.convertError;
-      link.removeAttribute('download');
-      link.removeAttribute('aria-disabled');
-      link.href = $('.art-photo').closest('a').href;
-      link.textContent = 'FreePhoto';
-      $('.formats').hidden = true;
-    }
-    async function convert(format) {
-      const token = ++request;
-      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.format === format)));
-      link.removeAttribute('href');
-      link.setAttribute('aria-disabled', 'true');
-      try {
-        await image.decode();
-        if (request !== token) return;
-        if (canvas.width !== image.naturalWidth || canvas.height !== image.naturalHeight) {
-          canvas.width = image.naturalWidth;
-          canvas.height = image.naturalHeight;
-          canvas.getContext('2d').drawImage(image, 0, 0);
-        }
-        const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/' + format, 0.89));
-        if (request !== token) return;
-        if (!blob || blob.type !== 'image/' + format) throw new Error('Unsupported image format');
-        if (previousURL) URL.revokeObjectURL(previousURL);
-        previousURL = URL.createObjectURL(blob);
-        link.download = 'FreeKit.' + (format === 'jpeg' ? 'jpg' : 'png');
-        link.href = previousURL;
-        link.removeAttribute('aria-disabled');
-        const dimensions = document.createElement('span');
-        dimensions.className = 'dimensions';
-        dimensions.textContent = canvas.width + ' × ' + canvas.height + ' · ';
-        size.replaceChildren(dimensions, Math.round(blob.size / 1024) + ' KB');
-        if (token > 1) reveal(size);
-      } catch {
-        if (request === token) useOriginalTool();
-      }
-    }
-    buttons.forEach(b => b.addEventListener('click', () => convert(b.dataset.format)));
-    convert('jpeg');
-  }
-
-  const coverage = $('#coverage');
-  coverage.addEventListener('input', () => {
-    const value = coverage.value + '%';
-    $('#redaction-preview').style.setProperty('--cover', value);
-    $('#coverage-value').textContent = value;
-  });
-
+  /* @@DEMOS@@ */
   window.addEventListener('pageshow', (event) => {
     if (event.persisted) render();
   });
   render();
   showStorageStatus();
+  const fallbackFocused = document.activeElement === $('.catalog-fallback');
   document.documentElement.classList.add('enhanced');
-  sampleConverter();
+  if (fallbackFocused) $('#intent').focus({ preventScroll: true });
+  // Defer full resolution conversion until the example is needed.
+  let loaded = false;
+  function loadSample() {
+    if (loaded) return;
+    loaded = true;
+    sampleConverter();
+  }
+  if ('IntersectionObserver' in window) {
+    const monitor = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) { loadSample(); monitor.disconnect(); }
+    }, {rootMargin: '600px'});
+    monitor.observe($('#sample'));
+    $('.formats').addEventListener('pointerdown', loadSample, {once: true});
+    $('.formats').addEventListener('focusin', loadSample, {once: true});
+  } else loadSample();
+  setupLauncher();
+  setupTryouts();
+  setupJSONL();
+  setupNavigation();
   if (hasTransferredFilters) $('#catalog').scrollIntoView({ behavior: 'instant' });
 })();

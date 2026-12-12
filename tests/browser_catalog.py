@@ -12,7 +12,7 @@ from threading import Thread
 
 from playwright.sync_api import expect, sync_playwright
 
-from live_catalog import verify_files
+from live_catalog import ASSETS, verify_files
 
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
@@ -27,7 +27,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 def test_layout(browser, url, width):
-    ctx = browser.new_context(viewport={"width": width, "height": 820}, reduced_motion="reduce")
+    ctx = browser.new_context(locale="zh-CN", viewport={"width": width, "height": 820}, reduced_motion="reduce")
     page = ctx.new_page()
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
@@ -66,7 +66,7 @@ def test_layout(browser, url, width):
     expect(page.locator(".project:visible")).to_have_count(1)
     page.reload()
     expect(star).to_have_attribute("aria-pressed", "true")
-    for href in ("https://metaver.vip/", "https://www.a6no1.cn/"):
+    for href in ("https://x.com/AIPMAndy", "https://metaver.vip/", "https://www.a6no1.cn/"):
         expect(page.locator(f'.brand-entries a[href="{href}"]')).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     assert not errors, errors
@@ -76,7 +76,7 @@ def test_layout(browser, url, width):
 
 def test_toolbox(browser, url):
     online_tools = {row["name"] for row in ROWS if row.get("entry_type") == "tool"}
-    ctx = browser.new_context(viewport={"width": 390, "height": 844}, reduced_motion="reduce")
+    ctx = browser.new_context(locale="zh-CN", viewport={"width": 390, "height": 844}, reduced_motion="reduce")
     page = ctx.new_page()
     errors = []
     page.on("pageerror", lambda exc: errors.append(str(exc)))
@@ -86,13 +86,17 @@ def test_toolbox(browser, url):
     expect(page.locator("#hero-copy-status")).not_to_be_empty()
     page.locator("#start").click()
     expect(page.locator("#kind")).to_have_value("webtool")
+    expect(page.locator("#catalog-title")).to_be_focused()
     visible = page.locator(".project:visible")
     assert set(visible.evaluate_all("cards => cards.map(c => c.dataset.name)")) == online_tools
     page.locator('[data-category="design"].chip').click()
     assert set(visible.evaluate_all("cards => cards.map(c => c.dataset.name)")) == {
         row["name"] for row in ROWS if row["name"] in online_tools and row["category"] == "design"
     }
+    page.locator("#menu").click()
+    expect(page.locator("#main-nav")).to_be_visible()
     page.locator(".find").click()
+    expect(page.locator("#main-nav")).to_be_hidden()
     expect(page.locator("#q")).to_be_focused()
     page.locator("#q").fill("FreePhoto")
     expect(visible).to_have_count(1)
@@ -115,7 +119,7 @@ def test_toolbox(browser, url):
     page = ctx.new_page()
     page.goto(url)
     expect(page.locator(".project:visible")).to_have_count(TOTAL)
-    expect(page.locator(".spotlight a:visible")).to_have_count(4)
+    expect(page.locator(".spotlight li a:visible")).to_have_count(4)
     expect(page.locator("#start")).to_have_attribute("href", "#tools")
     expect(page.locator("#q")).to_be_hidden()
     expect(page.locator(".converter")).to_be_hidden()
@@ -125,7 +129,7 @@ def test_toolbox(browser, url):
 
 
 def test_storage(browser, url, mode):
-    ctx = browser.new_context()
+    ctx = browser.new_context(locale="zh-CN")
     if mode == "blocked":
         ctx.add_init_script("Object.defineProperty(Storage.prototype,'setItem',{value(){throw new Error('blocked')}})")
     else:
@@ -151,7 +155,7 @@ def test_legacy_favorites(browser, url):
     snapshot = json.loads(fixture.read_text(encoding="utf-8"))
     keys = set(snapshot["keys"])
     assert len(snapshot["keys"]) == len(keys) == 138
-    ctx = browser.new_context()
+    ctx = browser.new_context(locale="zh-CN")
     page = ctx.new_page()
     page.goto(url)
     # Seed the exact JSON array stored by public v0.2, then boot the new page.
@@ -184,7 +188,7 @@ def test_legacy_favorites(browser, url):
 
 
 def test_clipboard(browser, url):
-    ctx = browser.new_context(permissions=["clipboard-read", "clipboard-write"])
+    ctx = browser.new_context(locale="zh-CN", permissions=["clipboard-read", "clipboard-write"])
     page = ctx.new_page()
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
@@ -221,13 +225,29 @@ def test_clipboard(browser, url):
         expect(page.locator("#footer-copy-status")).to_have_text(expected[2])
         expect(footer_button).to_be_focused()
 
+    page.set_viewport_size({"width": 320, "height": 720})
+    for suffix in ("404.html", "compress-image/", "redact-screenshot/", "validate-jsonl/",
+                   "en/compress-image/", "en/redact-screenshot/", "en/validate-jsonl/"):
+        page.goto(url + suffix)
+        for href in ("https://x.com/AIPMAndy", "https://metaver.vip/", "https://www.a6no1.cn/",
+                     "https://github.com/AIPMAndy"):
+            expect(page.locator(f'a[href="{href}"]').first).to_be_visible()
+        entry = page.locator("[data-wechat]")
+        entry.locator("button").press("Enter")
+        expect(entry.get_by_role("status")).to_contain_text("AIPMAndy")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        if suffix == "404.html":
+            page.locator("#locale").click()
+            entry.get_by_role("button", name="Copy WeChat ID").click()
+            expect(entry.get_by_role("status")).to_have_text("Copied WeChat ID AIPMAndy.")
     assert not errors, errors
     ctx.close()
-    print("PASS WeChat: native clipboard success, denied fallback, live feedback and keyboard focus in both languages")
+    print("PASS WeChat: clipboard, fallback and keyboard focus, plus contacts on guides and 404")
 
 
 def main():
-    generated = [ROOT / path for path in ("index.html", "en/index.html", "sitemap.xml", "llms.txt", "favicon.png")]
+    generated = [ROOT / path for path in ("sitemap.xml", "llms.txt", "favicon.png")]
+    generated.extend(ROOT / path for _, path, types in ASSETS if "text/html" in types)
     before = [file.read_bytes() for file in generated]
     subprocess.run([sys.executable, "-B", str(ROOT / "scripts/build.py")], check=True)
     assert before == [file.read_bytes() for file in generated], "Generated output differs from the checkout"

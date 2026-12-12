@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="@@LANG@@">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>@@LESSON_TITLE@@ · FreeKit</title>
+  <meta name="description" content="@@LESSON_INTRO@@">
+  <meta property="og:title" content="@@LESSON_TITLE@@ · FreeKit">
+  <meta property="og:description" content="@@LESSON_INTRO@@">
+  <meta property="og:site_name" content="FreeKit">
+  <meta property="og:locale" content="@@OG_LOCALE@@">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="@@LESSON_TITLE@@ · FreeKit">
+  <meta name="twitter:description" content="@@LESSON_INTRO@@">
+  <link rel="icon" href="@@ROOT@@favicon.png">
+  @@HEAD@@
+  <script>
+    document.documentElement.classList.add('scripting');
+    if (document.documentElement.lang==='zh-CN' && !location.search && !location.hash) {
+      let saved;
+      try { saved=localStorage.getItem('freekit.lang'); } catch {}
+      if (saved==='en' || (!saved && /^en\b/i.test(navigator.language))) {
+        location.replace('@@LANG_LINK@@' + (location.protocol==='file:'?'index.html':''));
+      }
+    }
+  </script>
+  <style>@@STYLE@@</style>
+</head>
+<body class="lesson">
+  <a class="skip" href="#main">@@SKIP@@</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="@@HOME@@"><img class="brand-mark" width="38" height="38" alt="" src="@@ROOT@@assets/brand-mark.webp">FreeKit</a>
+      <div class="header-actions"><a href="https://github.com/AIPMAndy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a id="language" class="small-button" href="@@LANG_LINK@@" hreflang="@@OTHER_LANG@@" aria-label="CN / EN · @@LANGUAGE@@"><span class="lang-cn">CN</span><span aria-hidden="true">/</span><span class="lang-en">EN</span></a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="lesson-top">
+      <div>
+        <div class="guide-links">
+          <a class="crumb" href="@@HOME@@#lessons">← @@GUIDE@@</a>
+          <button type="button" class="small-button js-only" id="copy-guide" aria-describedby="guide-feedback">
+            <span class="ui-icon icon-copy" aria-hidden="true"></span>@@SHARE_LESSON@@
+          </button>
+        </div>
+        <output role="status" id="guide-feedback"></output>
+        <input id="guide-address" type="text" readonly hidden aria-label="@@SHARE_LESSON@@">
+        <h1>@@LESSON_TITLE@@</h1>
+        <p>@@LESSON_INTRO@@</p>
+        @@CONTACT_LINKS@@
+      </div>
+      @@LESSON_DEMO@@
+    </div>
+    <ol class="steps">@@STEPS@@</ol>
+    <nav class="lessons" aria-label="@@GUIDE@@">@@OTHER_LESSONS@@</nav>
+  </main>
+  <script type="application/json" id="ui-copy">@@UI_COPY@@</script>
+  <script>
+  (()=>{
+    const $ = s => document.querySelector(s);
+    const labels = JSON.parse($('#ui-copy').textContent);
+    const reveal = el => {
+      if (el.animate && !matchMedia('(prefers-reduced-motion:reduce)').matches) el.animate([{opacity:.45},{opacity:1}],170);
+    };
+    @@DEMO_JS@@
+    document.documentElement.classList.add('enhanced');
+    if ($('#sample')) sampleConverter();
+    setupJSONL();
+    const guide = $('link[rel=canonical]');
+    const copy = $('#copy-guide');
+    const feedback = $('#guide-feedback');
+    const address = $('#guide-address');
+    // Never include example input, query parameters or the path to a local copy.
+    copy.hidden = !guide;
+    let feedbackTimer;
+    copy.addEventListener('click', async () => {
+      clearTimeout(feedbackTimer);
+      address.hidden = true;
+      feedback.textContent = '';
+      try {
+        await navigator.clipboard.writeText(guide.href);
+        feedback.textContent = labels.lessonCopied;
+        feedbackTimer = setTimeout(() => { feedback.textContent = ''; }, 3500);
+      } catch {
+        feedback.textContent = labels.lessonManual;
+        address.value = guide.href;
+        address.hidden = false;
+        address.focus();
+        address.select();
+      }
+    });
+    address.addEventListener('keydown', event => {
+      if (event.key !== 'Escape') return;
+      address.hidden = true;
+      feedback.textContent = '';
+      copy.focus();
+    });
+    $('#language').addEventListener('click',()=>{
+      if (document.documentElement.lang==='en') $('#language').search='?lang=zh';
+      try {localStorage.setItem('freekit.lang', document.documentElement.lang==='en'?'zh':'en');} catch {}
+    });
+  })();
+  </script>
+</body>
+</html>

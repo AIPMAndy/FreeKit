@@ -2,8 +2,8 @@
   {
     "name": "FreeCover",
     "category": "design",
-    "zh": "制作小红书、公众号、X 等社媒封面，在线编辑和导出图片。",
-    "en": "Design and export social covers for Xiaohongshu, WeChat and X in the browser.",
+    "zh": "为小红书、公众号和 X 制作封面，调整排版后导出。",
+    "en": "Design and export covers for Xiaohongshu, WeChat and X.",
     "url": "https://github.com/AIPMAndy/FreeCover",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -25,13 +25,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "FreeCover 在线封面编辑器 · 免费制作小红书 / 公众号 / X 封面"
+    "website_title": "FreeCover 在线封面编辑器 · 免费制作小红书 / 公众号 / X 封面",
+    "label": [
+      "社媒封面",
+      "Social covers"
+    ]
   },
   {
     "name": "FreeFound",
     "category": "business",
-    "zh": "从真实需求到首批用户的创业实践路径与资源。",
-    "en": "Startup playbook and resources for validating demand and finding users.",
+    "zh": "梳理从想法到第一批用户的步骤，找社区和黑客松。",
+    "en": "Test an idea, meet other builders and find hackathons.",
     "url": "https://github.com/AIPMAndy/FreeFound",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -46,13 +50,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "guide",
-    "website_title": "FreeFound — 先做产品，再谈融资"
+    "website_title": "FreeFound — 先做产品，再谈融资",
+    "label": [
+      "创业起步",
+      "Launching a startup"
+    ]
   },
   {
     "name": "FreeGIF",
     "category": "design",
-    "zh": "将图片和文字制作成循环 GIF 动画。",
-    "en": "Create looping GIF animations with images and text.",
+    "zh": "把照片和标题变成会动的 GIF，试试双图切换。",
+    "en": "Animate a title, add motion to a photo or alternate between two frames.",
     "url": "https://github.com/AIPMAndy/FreeGIF",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -73,13 +81,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "FreeGIF · 免费开源动图工厂"
+    "website_title": "FreeGIF · 免费开源动图工厂",
+    "label": [
+      "动图制作",
+      "GIF maker"
+    ]
   },
   {
     "name": "FreePhoto",
     "category": "design",
-    "zh": "浏览器图片压缩、尺寸调整、格式转换与元数据清理。",
-    "en": "Browser-based image compression, resizing, conversion and metadata removal.",
+    "zh": "在本机压缩图片、修改尺寸或转换格式。",
+    "en": "Resize, convert and compress images on your device.",
     "url": "https://github.com/AIPMAndy/FreePhoto",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -101,18 +113,25 @@
       "image resize",
       "PNG",
       "JPG",
-      "WebP"
+      "WebP",
+      "压缩图片",
+      "compress images",
+      "compress photos"
     ],
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "FreePhoto｜免费在线图片压缩、格式转换、调整尺寸 · 本地处理不上传"
+    "website_title": "FreePhoto｜免费在线图片压缩、格式转换、调整尺寸 · 本地处理不上传",
+    "label": [
+      "图片压缩",
+      "Image compression"
+    ]
   },
   {
     "name": "FreeRedact",
     "category": "design",
-    "zh": "截图隐私遮挡，输出新的像素遮挡图片。",
-    "en": "Screenshot privacy redaction with opaque pixel overlays.",
+    "zh": "用实心色块遮挡截图中的敏感信息，再导出副本。",
+    "en": "Cover private information with solid blocks and export a copy.",
     "url": "https://github.com/AIPMAndy/FreeRedact",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -136,13 +155,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "FreeRedact｜免费在线截图打码工具 · 截图隐私遮挡，本地处理不上传"
+    "website_title": "FreeRedact｜免费在线截图打码工具 · 截图隐私遮挡，本地处理不上传",
+    "label": [
+      "截图打码",
+      "Screenshot redaction"
+    ]
   },
   {
     "name": "FreeToken",
     "category": "ai",
-    "zh": "AI API 免费额度与申请指南；第三方额度和资格以官方为准。",
-    "en": "AI API credit directory; provider quotas and eligibility vary.",
+    "zh": "查看各家模型的免费额度、限制和申请入口。",
+    "en": "Compare free API tiers, limits and signup links.",
     "url": "https://github.com/AIPMAndy/FreeToken",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -166,13 +189,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "site",
-    "website_title": "FreeToken｜免费 AI API 与视频生成额度大全"
+    "website_title": "FreeToken｜免费 AI API 与视频生成额度大全",
+    "label": [
+      "免费 AI 额度",
+      "Free AI API tiers"
+    ]
   },
   {
     "name": "FreeWatermark",
     "category": "design",
-    "zh": "在浏览器为图片添加文字或 Logo 水印。",
-    "en": "Add text or logo watermarks to images in the browser.",
+    "zh": "添加署名、平铺水印或品牌条，批量导出图片。",
+    "en": "Batch export photos with a signature, tiled watermark or brand strip.",
     "url": "https://github.com/AIPMAndy/FreeWatermark",
     "featured": true,
     "description_status": "readme_reviewed",
@@ -193,13 +220,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "FreeWatermark｜免费在线图片加水印 · 手机可用 · 本地处理"
+    "website_title": "FreeWatermark｜免费在线图片加水印 · 手机可用 · 本地处理",
+    "label": [
+      "批量加水印",
+      "Image watermarks"
+    ]
   },
   {
     "name": "FreeAcademia",
     "category": "research",
-    "zh": "科研机会索引及 AI 辅助科研工作流；不保证资助资格。",
-    "en": "Research opportunity directory and AI-assisted workflows; eligibility varies.",
+    "zh": "查找学术资助和独立研究者可用的开放资源。",
+    "en": "Find funding and open resources for independent research.",
     "url": "https://github.com/AIPMAndy/FreeAcademia",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -214,13 +245,17 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "FreeAcademia · Free 学术 | AI 科研资源与资助指南"
+    "website_title": "FreeAcademia · Free 学术 | AI 科研资源与资助指南",
+    "label": [
+      "科研资源",
+      "Research resources"
+    ]
   },
   {
     "name": "FreeAPI",
     "category": "dev",
-    "zh": "公共 API 资源目录；第三方接口的免费层和限制须独立核验。",
-    "en": "Public API directory; individual provider pricing and limits need checking.",
+    "zh": "从 Markdown 和 JSON 目录里查找免费接口。",
+    "en": "Explore free public APIs by category in Markdown or JSON.",
     "url": "https://github.com/AIPMAndy/FreeAPI",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -232,13 +267,17 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": "2026-12-04",
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "公共 API 目录",
+      "Public APIs"
+    ]
   },
   {
     "name": "FreeDesign",
     "category": "design",
-    "zh": "精选开发者设计灵感、UI 组件、设计系统和实用设计资源。",
-    "en": "Browse design inspiration, UI components and design systems for developers.",
+    "zh": "按用途找设计系统、界面组件和动效参考。",
+    "en": "Browse design systems, interface components and motion references.",
     "url": "https://github.com/AIPMAndy/FreeDesign",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -261,13 +300,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "site",
-    "website_title": "灵感库 · FreeDesign | AI酋长Andy"
+    "website_title": "灵感库 · FreeDesign | AI酋长Andy",
+    "label": [
+      "设计灵感库",
+      "Design inspiration"
+    ]
   },
   {
     "name": "FreeDocs",
     "category": "dev",
-    "zh": "通过编程 Agent 部署、迁移与备份 Outline 知识库。",
-    "en": "Agent skill for deploying, migrating and backing up Outline knowledge bases.",
+    "zh": "学习如何迁移飞书知识库、验证结果和备份。",
+    "en": "Move a Feishu knowledge base, check the migration and make backups.",
     "url": "https://github.com/AIPMAndy/FreeDocs",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -279,13 +322,17 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": "2026-12-04",
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "自托管知识库",
+      "Self-hosted knowledge base"
+    ]
   },
   {
     "name": "FreeESP32",
     "category": "dev",
-    "zh": "ESP32-S3 入门代码、接线和硬件实战指南。",
-    "en": "ESP32-S3 starter code, wiring and hardware tutorials.",
+    "zh": "从选择开发板开始，按案例学习智能硬件。",
+    "en": "Pick a development board and follow example hardware projects.",
     "url": "https://github.com/AIPMAndy/FreeESP32",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -300,13 +347,17 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "FreeESP32 — 从零开始做 AI 硬件 | AI 酋长 Andy"
+    "website_title": "FreeESP32 — 从零开始做 AI 硬件 | AI 酋长 Andy",
+    "label": [
+      "ESP32 入门",
+      "Getting started with ESP32"
+    ]
   },
   {
     "name": "FreeNAS",
     "category": "dev",
-    "zh": "NAS 硬件、自托管、备份、安全与 AI Agent 实战手册。",
-    "en": "NAS hardware, self-hosting, backups, security and AI agent playbook.",
+    "zh": "从存储选型到资料整理，搭建个人数据中心。",
+    "en": "Plan a home server and organize a personal data library.",
     "url": "https://github.com/AIPMAndy/FreeNAS",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -321,13 +372,17 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "FreeNAS · AI 时代的 NAS 私有数据中心实战手册"
+    "website_title": "FreeNAS · AI 时代的 NAS 私有数据中心实战手册",
+    "label": [
+      "家庭 NAS 指南",
+      "Home NAS handbook"
+    ]
   },
   {
     "name": "FreePassword",
     "category": "dev",
-    "zh": "Vaultwarden 自托管密码库部署方案，需自备服务器。",
-    "en": "Vaultwarden self-hosted password manager guide; infrastructure required.",
+    "zh": "了解自托管 Vaultwarden 的搭建与日常管理。",
+    "en": "Review a self-hosted Vaultwarden setup and its maintenance needs.",
     "url": "https://github.com/AIPMAndy/FreePassword",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -339,13 +394,17 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": "2026-12-04",
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "个人密码库",
+      "Personal password vault"
+    ]
   },
   {
     "name": "LivePPT",
     "category": "design",
-    "zh": "将 Markdown 或 README 转为可交互 HTML 演示页的 Skill。",
-    "en": "Agent skill for converting Markdown or README into interactive HTML slides.",
+    "zh": "把 Markdown 或 README 变成可翻页的网页演示。",
+    "en": "Turn Markdown or a README into a slide deck for the web.",
     "url": "https://github.com/AIPMAndy/LivePPT",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -360,13 +419,17 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "LivePPT — Markdown 转交互式 HTML 演示页"
+    "website_title": "LivePPT — Markdown 转交互式 HTML 演示页",
+    "label": [
+      "文稿转演示",
+      "Markdown slides"
+    ]
   },
   {
     "name": "MDskill-Web",
     "category": "design",
-    "zh": "用 Markdown 排版主题预览内容，复制到微信公众号或导出。",
-    "en": "Style Markdown with ready-made themes and copy formatted content to WeChat or export it.",
+    "zh": "切换主题，复制排版后的内容到公众号等平台。",
+    "en": "Preview themes and copy formatted articles to publishing platforms.",
     "url": "https://github.com/AIPMAndy/MDskill-Web",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -388,16 +451,20 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "MDskill-Web｜免费 Markdown 排版与微信公众号编辑器"
+    "website_title": "MDskill-Web｜免费 Markdown 排版与微信公众号编辑器",
+    "label": [
+      "Markdown 排版",
+      "Markdown formatting"
+    ]
   },
   {
     "name": "3d-dev-skill",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用 Claude Code 辅助创建 Three.js 场景。",
+    "en": "Build Three.js scenes with a Claude Code skill.",
     "url": "https://github.com/AIPMAndy/3d-dev-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -406,16 +473,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "3D 开发助手",
+      "3D development"
+    ]
   },
   {
     "name": "AI-Awareness-Club",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按方向阅读 AI 入门、求职与副业实践指南。",
+    "en": "Explore practical paths into AI, job hunting and side projects.",
     "url": "https://github.com/AIPMAndy/AI-Awareness-Club",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -427,16 +498,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "AI醒觉社（AI Awareness Club）｜让 AI 成为利人利己的力量"
+    "website_title": "AI醒觉社（AI Awareness Club）｜让 AI 成为利人利己的力量",
+    "label": [
+      "AI 醒觉社",
+      "AI learning club"
+    ]
   },
   {
     "name": "ai-china-content-commerce-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "结合案例练习选品、内容制作与销售复盘。",
+    "en": "Use case studies to plan products, create content and review sales.",
     "url": "https://github.com/AIPMAndy/ai-china-content-commerce-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -448,16 +523,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "AI 做中国内容电商｜免费保姆级开源实战教程"
+    "website_title": "AI 做中国内容电商｜免费保姆级开源实战教程",
+    "label": [
+      "内容电商实操",
+      "Content commerce in China"
+    ]
   },
   {
     "name": "ai-cross-border-ecommerce-playbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从零梳理跨境业务，配套案例和行动清单。",
+    "en": "Plan an international store with case studies and checklists.",
     "url": "https://github.com/AIPMAndy/ai-cross-border-ecommerce-playbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -469,16 +548,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "AI 跨境电商赚钱实战手册 · AI 酋长 Andy"
+    "website_title": "AI 跨境电商赚钱实战手册 · AI 酋长 Andy",
+    "label": [
+      "跨境电商手册",
+      "Cross-border commerce"
+    ]
   },
   {
     "name": "ai-era-survival-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "对照岗位任务，找出需要补充的技能。",
+    "en": "Review how AI affects everyday tasks and map the skills to learn next.",
     "url": "https://github.com/AIPMAndy/ai-era-survival-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -490,16 +573,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "AI时代不被淘汰保姆级攻略｜AI酋长Andy"
+    "website_title": "AI时代不被淘汰保姆级攻略｜AI酋长Andy",
+    "label": [
+      "AI 时代的职业选择",
+      "Careers in the AI era"
+    ]
   },
   {
     "name": "ai-invest-agent",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "整理不同市场的估值记录和复盘笔记。",
+    "en": "Organize valuation notes and reviews across markets.",
     "url": "https://github.com/AIPMAndy/ai-invest-agent",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -508,16 +595,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "投资复盘",
+      "Investment review"
+    ]
   },
   {
     "name": "ai-knowledge-paid-acquisition-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "为咨询、课程、社群和企业培训梳理获客流程。",
+    "en": "Plan outreach for consulting, courses, communities and training.",
     "url": "https://github.com/AIPMAndy/ai-knowledge-paid-acquisition-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -529,16 +620,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy"
+    "website_title": "知识付费行业 AI 获客保姆级攻略｜AI 酋长 Andy",
+    "label": [
+      "知识服务获客",
+      "Growing an education business"
+    ]
   },
   {
     "name": "aitoken",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按实际用途比较不同 AI 会员方案。",
+    "en": "Compare AI memberships by the tasks you need to do.",
     "url": "https://github.com/AIPMAndy/aitoken",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -550,16 +645,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "AI 会员选购指南（2026 年 12 月）｜aitoken"
+    "website_title": "AI 会员选购指南（2026 年 12 月）｜aitoken",
+    "label": [
+      "AI 会员比较",
+      "AI subscriptions"
+    ]
   },
   {
     "name": "Andy-Content-Checker",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "将内容审核流程接入日常发布。",
+    "en": "Add a moderation step to an editorial workflow.",
     "url": "https://github.com/AIPMAndy/Andy-Content-Checker",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -568,16 +667,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "内容审核",
+      "Content review"
+    ]
   },
   {
     "name": "andy-follows",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "跟踪 AI 与产品领域的公开动态。",
+    "en": "Track developments in AI and product design.",
     "url": "https://github.com/AIPMAndy/andy-follows",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -586,16 +689,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "AI 动态跟踪",
+      "AI and product news"
+    ]
   },
   {
     "name": "andy-invest-skill",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "整理研究线索和决策依据。",
+    "en": "Organize research notes and the reasoning behind decisions.",
     "url": "https://github.com/AIPMAndy/andy-invest-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -604,16 +711,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "投资研究助手",
+      "Investment research"
+    ]
   },
   {
     "name": "andy-ip-skill",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "选用文案、演示和内容制作技能。",
+    "en": "Find skills for copy, presentations and creator workflows.",
     "url": "https://github.com/AIPMAndy/andy-ip-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -622,16 +733,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "个人品牌创作",
+      "Personal brand toolkit"
+    ]
   },
   {
     "name": "andy-liquid",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "查看液态视觉效果示例和使用方式。",
+    "en": "Explore flowing visual effects and how to use them.",
     "url": "https://github.com/AIPMAndy/andy-liquid",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -643,16 +758,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "andy-liquid · Andy-Video-Skill"
+    "website_title": "andy-liquid · Andy-Video-Skill",
+    "label": [
+      "液态动效",
+      "Liquid motion"
+    ]
   },
   {
     "name": "andy-manim-video",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用代码表达数学和技术概念。",
+    "en": "Explain math and technical concepts with code-driven animation.",
     "url": "https://github.com/AIPMAndy/andy-manim-video",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -664,16 +783,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "andy-manim-video · Andy-Video-Skill"
+    "website_title": "andy-manim-video · Andy-Video-Skill",
+    "label": [
+      "代码动画",
+      "Manim animation"
+    ]
   },
   {
     "name": "andy-mao-strategy",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用结构化问题审视目标和约束。",
+    "en": "Examine objectives and constraints with a structured set of questions.",
     "url": "https://github.com/AIPMAndy/andy-mao-strategy",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -682,16 +805,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "pending"
+    "website_status": "pending",
+    "label": [
+      "战略分析",
+      "Strategic analysis"
+    ]
   },
   {
     "name": "Andy-Photo-Skill",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按发布场景挑选 AI 制图和海报技能。",
+    "en": "Choose image and poster skills for your publishing format.",
     "url": "https://github.com/AIPMAndy/Andy-Photo-Skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -700,16 +827,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "pending"
+    "website_status": "pending",
+    "label": [
+      "图像风格索引",
+      "Visual style library"
+    ]
   },
   {
     "name": "andy-product-skill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从不同产品方法中选择评估问题的视角。",
+    "en": "Explore frameworks for evaluating product choices.",
     "url": "https://github.com/AIPMAndy/andy-product-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -718,16 +849,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "pending"
+    "website_status": "pending",
+    "label": [
+      "产品方法",
+      "Product thinking"
+    ]
   },
   {
     "name": "Andy-Relay",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "让多个 AI 助手分工执行任务。",
+    "en": "Coordinate tasks across multiple AI assistants.",
     "url": "https://github.com/AIPMAndy/Andy-Relay",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -736,16 +871,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "多模型协作",
+      "AI orchestration"
+    ]
   },
   {
     "name": "Andy-Video-Skill",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按镜头和动画需求挑选代码视频工具。",
+    "en": "Choose a video skill for the shot or animation you need.",
     "url": "https://github.com/AIPMAndy/Andy-Video-Skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -757,16 +896,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "Andy-Video-Skill | Open-Source Video Workflows"
+    "website_title": "Andy-Video-Skill | Open-Source Video Workflows",
+    "label": [
+      "视频制作技能",
+      "Video skills"
+    ]
   },
   {
     "name": "Andy-Writing-Skill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按写作目的匹配合适的创作技能。",
+    "en": "Match a writing task to an appropriate skill.",
     "url": "https://github.com/AIPMAndy/Andy-Writing-Skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -775,16 +918,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "写作技能索引",
+      "Writing skills"
+    ]
   },
   {
     "name": "AndyImage",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "查找生成图片的提示词和风格参考。",
+    "en": "Browse prompts and style references for image generation.",
     "url": "https://github.com/AIPMAndy/AndyImage",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -793,16 +940,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "图像提示词",
+      "Image prompts"
+    ]
   },
   {
     "name": "AndyIPTest",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "查看当前连接的公网地址和网络环境信息。",
+    "en": "Review the public IP and connection details of your own browser.",
     "url": "https://github.com/AIPMAndy/AndyIPTest",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -814,16 +965,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "AndyIPTest — IP 检测、DNS 泄漏、网络环境工具导航"
+    "website_title": "AndyIPTest — IP 检测、DNS 泄漏、网络环境工具导航",
+    "label": [
+      "网络环境检查",
+      "Connection overview"
+    ]
   },
   {
     "name": "andyline",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "在 Chrome 新标签页中按域名整理标签。",
+    "en": "Organize Chrome tabs by domain on a newspaper-style start page.",
     "url": "https://github.com/AIPMAndy/andyline",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -832,16 +987,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "新标签页",
+      "A newspaper for your tabs"
+    ]
   },
   {
     "name": "AndySoul",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用 CLAUDE.md 和 AGENTS.md 模板约定协作方式。",
+    "en": "Start a project with reusable instructions for coding assistants.",
     "url": "https://github.com/AIPMAndy/AndySoul",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -850,16 +1009,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "项目协作规则",
+      "Agent instructions"
+    ]
   },
   {
     "name": "andytici",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "在 Mac 上朗读中文稿件，跟随进度高亮。",
+    "en": "Read a Chinese script on Mac with voice-following highlights.",
     "url": "https://github.com/AIPMAndy/andytici",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -868,16 +1031,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "中文提词器",
+      "Chinese teleprompter"
+    ]
   },
   {
     "name": "AndyYoung",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用日历记录日常护肤与生活习惯。",
+    "en": "Log daily routines and review habits in a calendar.",
     "url": "https://github.com/AIPMAndy/AndyYoung",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -889,16 +1056,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Andy 年轻秘法 · AndyYoung"
+    "website_title": "Andy 年轻秘法 · AndyYoung",
+    "label": [
+      "习惯记录",
+      "Daily habits"
+    ]
   },
   {
     "name": "anthropic-claude-code-agent-handbook",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用团队案例学习如何分配和检查编程任务。",
+    "en": "Practice delegating and reviewing coding tasks with team examples.",
     "url": "https://github.com/AIPMAndy/anthropic-claude-code-agent-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -910,16 +1081,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Claude Code 中文教程：Agent 实践图鉴｜AI酋长Andy"
+    "website_title": "Claude Code 中文教程：Agent 实践图鉴｜AI酋长Andy",
+    "label": [
+      "Claude Code 手册",
+      "Claude Code handbook"
+    ]
   },
   {
     "name": "antigravity-guide",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "跟随项目案例练习 Google Antigravity。",
+    "en": "Learn Google Antigravity through project walkthroughs.",
     "url": "https://github.com/AIPMAndy/antigravity-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -931,16 +1106,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Antigravity 保姆级实战教程｜AI 酋长 Andy"
+    "website_title": "Antigravity 保姆级实战教程｜AI 酋长 Andy",
+    "label": [
+      "Antigravity 教程",
+      "Antigravity guide"
+    ]
   },
   {
     "name": "awesome-openclaw-skills-CN",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按类别查找技能和中文模型接入指南。",
+    "en": "Explore community skills and guides to Chinese language models.",
     "url": "https://github.com/AIPMAndy/awesome-openclaw-skills-CN",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -949,16 +1128,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "OpenClaw 技能精选",
+      "OpenClaw skill directory"
+    ]
   },
   {
     "name": "awesome-openclaw-use-cases-cn",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按实际工作场景参考提示词和配置示例。",
+    "en": "Find prompts and configuration examples for everyday workflows.",
     "url": "https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -967,16 +1150,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "OpenClaw 案例",
+      "OpenClaw workflows"
+    ]
   },
   {
     "name": "BPClaw",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从调研和结构审查开始整理商业计划书。",
+    "en": "Research, draft and review a pitch deck.",
     "url": "https://github.com/AIPMAndy/BPClaw",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -985,16 +1172,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "融资材料",
+      "Pitch deck preparation"
+    ]
   },
   {
     "name": "CEOskill",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "梳理利益相关方、取舍和判断偏差。",
+    "en": "Map stakeholders, weigh tradeoffs and identify bias.",
     "url": "https://github.com/AIPMAndy/CEOskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1003,16 +1194,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "决策助手",
+      "Executive decisions"
+    ]
   },
   {
     "name": "changying-index-fund-skill",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "阅读长期指数投资方法与复盘框架。",
+    "en": "Explore a framework for documenting long-term index investing.",
     "url": "https://github.com/AIPMAndy/changying-index-fund-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1021,16 +1216,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "指数投资笔记",
+      "Index fund notes"
+    ]
   },
   {
     "name": "chatgpt-income-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从客户需求出发，练习制作可交付的服务样稿。",
+    "en": "Turn a client brief into a sample deliverable using ChatGPT.",
     "url": "https://github.com/AIPMAndy/chatgpt-income-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1042,16 +1241,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "ChatGPT 商业实践手册｜从第一份服务到完整交付 · AI酋长Andy"
+    "website_title": "ChatGPT 商业实践手册｜从第一份服务到完整交付 · AI酋长Andy",
+    "label": [
+      "ChatGPT 服务实践",
+      "Services with ChatGPT"
+    ]
   },
   {
     "name": "ChiefMotto",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "设置开机时显示的双语座右铭。",
+    "en": "Choose bilingual quotes to display on your desktop.",
     "url": "https://github.com/AIPMAndy/ChiefMotto",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1060,16 +1263,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "桌面座右铭",
+      "Desktop quotes"
+    ]
   },
   {
     "name": "ChiefMusic",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "播放本地音乐，同步查看 LRC 歌词。",
+    "en": "Play local tracks with synchronized LRC lyrics on macOS.",
     "url": "https://github.com/AIPMAndy/ChiefMusic",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1078,16 +1285,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "本地音乐播放",
+      "Mac music player"
+    ]
   },
   {
     "name": "china-overseas-network-guide",
     "category": "research",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "了解不同地区网络服务的使用条件。",
+    "en": "Review how network service requirements vary by region.",
     "url": "https://github.com/AIPMAndy/china-overseas-network-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1099,16 +1310,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy"
+    "website_title": "在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy",
+    "label": [
+      "跨地区网络指南",
+      "Connecting across regions"
+    ]
   },
   {
     "name": "chinese-international-student-ai-jobs",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用练习项目准备算法、AI 工程和应用岗位。",
+    "en": "Prepare for algorithms and applied AI roles with practice projects.",
     "url": "https://github.com/AIPMAndy/chinese-international-student-ai-jobs",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1120,16 +1335,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "中国留学生 AI 岗位求职保姆级攻略 · AI酋长Andy"
+    "website_title": "中国留学生 AI 岗位求职保姆级攻略 · AI酋长Andy",
+    "label": [
+      "留学生 AI 技术岗",
+      "AI jobs for international students"
+    ]
   },
   {
     "name": "chinese-international-student-business-jobs",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "对比咨询、财务、营销和运营岗位。",
+    "en": "Compare consulting, finance, marketing and operations careers.",
     "url": "https://github.com/AIPMAndy/chinese-international-student-business-jobs",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1141,16 +1360,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "中国留学生商科岗位求职保姆级攻略 · AI酋长Andy"
+    "website_title": "中国留学生商科岗位求职保姆级攻略 · AI酋长Andy",
+    "label": [
+      "留学生商科求职",
+      "Business careers abroad"
+    ]
   },
   {
     "name": "chinese-international-student-career-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按目标地区核对求职资格与申请材料。",
+    "en": "Check regional eligibility and prepare application materials.",
     "url": "https://github.com/AIPMAndy/chinese-international-student-career-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1162,16 +1385,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "中国留学生求职全局保姆级攻略 | AI酋长Andy"
+    "website_title": "中国留学生求职全局保姆级攻略 | AI酋长Andy",
+    "label": [
+      "留学生求职路线",
+      "Working abroad after graduation"
+    ]
   },
   {
     "name": "chinese-international-student-product-jobs",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "梳理产品岗位要求，准备用于面试的项目案例。",
+    "en": "Match your portfolio and interview stories to product roles.",
     "url": "https://github.com/AIPMAndy/chinese-international-student-product-jobs",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1183,16 +1410,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "中国留学生产品求职 · 实战工作台 | AI酋长Andy"
+    "website_title": "中国留学生产品求职 · 实战工作台 | AI酋长Andy",
+    "label": [
+      "留学生产品岗",
+      "Product jobs abroad"
+    ]
   },
   {
     "name": "chinese-x-creators",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按公开证据阅读创作者案例和商业模式。",
+    "en": "Study creator profiles and their publicly documented business models.",
     "url": "https://github.com/AIPMAndy/chinese-x-creators",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1204,16 +1435,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "中文 X 创作者商业化图鉴：中文 X（推特）创作者收入与商业模式研究 | AI 酋长 Andy"
+    "website_title": "中文 X 创作者商业化图鉴：中文 X（推特）创作者收入与商业模式研究 | AI 酋长 Andy",
+    "label": [
+      "中文 X 创作者",
+      "Chinese creators on X"
+    ]
   },
   {
     "name": "ClearSkill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "判断哪些文件可以清理，哪些需要保留。",
+    "en": "Review what to keep before freeing disk space.",
     "url": "https://github.com/AIPMAndy/ClearSkill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1222,16 +1457,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "清理磁盘前检查",
+      "Disk cleanup review"
+    ]
   },
   {
     "name": "copyflow",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从同一个主题出发试写不同风格的文案。",
+    "en": "Draft several versions of one idea in different voices.",
     "url": "https://github.com/AIPMAndy/copyflow",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1240,16 +1479,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "多风格文案",
+      "Copy variations"
+    ]
   },
   {
     "name": "daichan-skill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按阶段整理待产和产后准备事项。",
+    "en": "Organize preparation for childbirth and the weeks that follow.",
     "url": "https://github.com/AIPMAndy/daichan-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1258,16 +1501,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "待产准备",
+      "Preparing for a baby"
+    ]
   },
   {
     "name": "DissSkill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从不同角度找出方案盲点和验证方法。",
+    "en": "Challenge a plan from multiple angles and design a small test.",
     "url": "https://github.com/AIPMAndy/DissSkill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1276,16 +1523,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "决策反思",
+      "Decision review"
+    ]
   },
   {
     "name": "dna-memory",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用本地 Markdown 在不同助手之间共享项目偏好。",
+    "en": "Share project preferences across assistants through local Markdown.",
     "url": "https://github.com/AIPMAndy/dna-memory",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1294,16 +1545,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "本地长期记忆",
+      "Shared local memory"
+    ]
   },
   {
     "name": "DNASkill",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "将团队知识整理成可复用的智能体技能。",
+    "en": "Turn team knowledge into reusable agent skills.",
     "url": "https://github.com/AIPMAndy/DNASkill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1312,16 +1567,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "企业知识整理",
+      "Enterprise skills"
+    ]
   },
   {
     "name": "doubao-work-handbook",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "参考任务模板，用豆包处理日常工作。",
+    "en": "Adapt practical task templates for Doubao.",
     "url": "https://github.com/AIPMAndy/doubao-work-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1333,16 +1592,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "豆包工作保姆级实战攻略 · 从零开始让 AI 真正交付工作 | AI 酋长 Andy"
+    "website_title": "豆包工作保姆级实战攻略 · 从零开始让 AI 真正交付工作 | AI 酋长 Andy",
+    "label": [
+      "豆包工作手册",
+      "Doubao for work"
+    ]
   },
   {
     "name": "embodied-ai-product-manager-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从理解机器人能力到制定需求和呈现作品集。",
+    "en": "Turn robot capabilities into requirements and portfolio work.",
     "url": "https://github.com/AIPMAndy/embodied-ai-product-manager-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1354,16 +1617,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "具身智能产品经理保姆级攻略｜AI酋长Andy"
+    "website_title": "具身智能产品经理保姆级攻略｜AI酋长Andy",
+    "label": [
+      "具身智能产品经理",
+      "Robotics product management"
+    ]
   },
   {
     "name": "fablelearning",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用短故事解释抽象概念。",
+    "en": "Explain abstract concepts with short stories.",
     "url": "https://github.com/AIPMAndy/fablelearning",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1372,16 +1639,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "寓言学习法",
+      "Learning through fables"
+    ]
   },
   {
     "name": "FanZhuanSkill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "为喜剧短稿构思反转结尾。",
+    "en": "Draft unexpected endings for short comedy scripts.",
     "url": "https://github.com/AIPMAndy/FanZhuanSkill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1390,16 +1661,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "反转写作",
+      "Comic twists"
+    ]
   },
   {
     "name": "fde-handbook",
     "category": "research",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "了解 FDE 的岗位职责和项目交付过程。",
+    "en": "Explore the role of an FDE and the path to delivering a project.",
     "url": "https://github.com/AIPMAndy/fde-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1411,16 +1686,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "FDE 保姆级攻略 | AI 酋长 Andy"
+    "website_title": "FDE 保姆级攻略 | AI 酋长 Andy",
+    "label": [
+      "前线部署工程师",
+      "Forward deployed engineering"
+    ]
   },
   {
     "name": "FIREClaw",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "记录财务自由目标与规划假设。",
+    "en": "Document goals and assumptions for a retirement plan.",
     "url": "https://github.com/AIPMAndy/FIREClaw",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1429,16 +1708,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "退休规划实验",
+      "Retirement planning"
+    ]
   },
   {
     "name": "FreeBody",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "通过人体系统了解智能体设计中的可靠性。",
+    "en": "Explore agent reliability through the systems of the human body.",
     "url": "https://github.com/AIPMAndy/FreeBody",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1450,16 +1733,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeBody — 人体 × Agent"
+    "website_title": "FreeBody — 人体 × Agent",
+    "label": [
+      "人体与智能体",
+      "Anatomy and AI agents"
+    ]
   },
   {
     "name": "FreeCat",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "在浏览器里与虚拟猫咪互动。",
+    "en": "Spend a moment with a virtual cat in the browser.",
     "url": "https://github.com/AIPMAndy/FreeCat",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1471,16 +1758,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeCat — Stay a little"
+    "website_title": "FreeCat — Stay a little",
+    "label": [
+      "云端猫屋",
+      "Virtual cat room"
+    ]
   },
   {
     "name": "FreeCloud",
     "category": "dev",
-    "zh": "云服务相关项目",
-    "en": "Cloud resources project",
+    "zh": "按服务类型核对云资源优惠和官方入口。",
+    "en": "Explore offers for cloud servers and AI tools at the source.",
     "url": "https://github.com/AIPMAndy/FreeCloud",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1492,16 +1783,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "FreeCloud · 发现值得入手的云优惠"
+    "website_title": "FreeCloud · 发现值得入手的云优惠",
+    "label": [
+      "云服务优惠",
+      "Cloud offers"
+    ]
   },
   {
     "name": "FreeDanKoe",
     "category": "research",
-    "zh": "Dan Koe 相关资源",
-    "en": "Dan Koe resources",
+    "zh": "独立整理 Dan Koe 的公开观点与实践。",
+    "en": "Explore independent notes on Dan Koe’s public work.",
     "url": "https://github.com/AIPMAndy/FreeDanKoe",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1510,16 +1805,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "一人商业实验",
+      "Solo business research"
+    ]
   },
   {
     "name": "FreeGEO",
     "category": "business",
-    "zh": "GEO 资源项目",
-    "en": "GEO resources",
+    "zh": "检查网页、记录引用样本并整理修改任务。",
+    "en": "Review a page, record citations and prioritize fixes.",
     "url": "https://github.com/AIPMAndy/FreeGEO",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1531,16 +1830,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeGEO — AI 搜索增长工作台"
+    "website_title": "FreeGEO — AI 搜索增长工作台",
+    "label": [
+      "AI 搜索可见度",
+      "AI search visibility"
+    ]
   },
   {
     "name": "FreeGrant",
     "category": "research",
-    "zh": "资助资源项目",
-    "en": "Grant resources",
+    "zh": "按地区和条件筛选政策，再到原文核对资格。",
+    "en": "Filter support programs by region and check official eligibility rules.",
     "url": "https://github.com/AIPMAndy/FreeGrant",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1552,16 +1855,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeGrant | 中国创业者政策红利保姆级攻略"
+    "website_title": "FreeGrant | 中国创业者政策红利保姆级攻略",
+    "label": [
+      "创业政策筛选",
+      "Startup support in China"
+    ]
   },
   {
     "name": "FreeGroup",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从一处找到不同社群的加入入口。",
+    "en": "Find community links in one place.",
     "url": "https://github.com/AIPMAndy/FreeGroup",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1573,16 +1880,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "FreeGroup｜免费 AI 学习群入口，按主题选群直接加入"
+    "website_title": "FreeGroup｜免费 AI 学习群入口，按主题选群直接加入",
+    "label": [
+      "社群入口",
+      "Community directory"
+    ]
   },
   {
     "name": "FreeLaunch",
     "category": "business",
-    "zh": "产品发售资源",
-    "en": "Product launch resources",
+    "zh": "从验证需求到准备上线，逐步核对发售事项。",
+    "en": "Plan a product launch from first validation to release.",
     "url": "https://github.com/AIPMAndy/FreeLaunch",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1594,16 +1905,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeLaunch · 发售工作台"
+    "website_title": "FreeLaunch · 发售工作台",
+    "label": [
+      "产品发布",
+      "Product launch planner"
+    ]
   },
   {
     "name": "FreeLife",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按生活场景查找消费权益和政策来源。",
+    "en": "Find household programs and check the source for each one.",
     "url": "https://github.com/AIPMAndy/FreeLife",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1615,16 +1930,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeLife · 家庭消费省钱攻略"
+    "website_title": "FreeLife · 家庭消费省钱攻略",
+    "label": [
+      "家庭消费权益",
+      "Household benefits"
+    ]
   },
   {
     "name": "FreeMacOn",
     "category": "dev",
-    "zh": "Mac 工具项目",
-    "en": "Mac tools project",
+    "zh": "了解不同保活模式和使用边界。",
+    "en": "Compare awake modes and their limits on macOS.",
     "url": "https://github.com/AIPMAndy/FreeMacOn",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1636,16 +1955,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "FreeMacOn — 合上 Mac，让 AI 继续工作。"
+    "website_title": "FreeMacOn — 合上 Mac，让 AI 继续工作。",
+    "label": [
+      "Mac 保持运行",
+      "Keep a Mac awake"
+    ]
   },
   {
     "name": "FreePQC",
     "category": "research",
-    "zh": "后量子密码项目",
-    "en": "Post-quantum cryptography project",
+    "zh": "查阅后量子密码学的开源研究资料。",
+    "en": "Explore open research on post-quantum cryptography.",
     "url": "https://github.com/AIPMAndy/FreePQC",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1654,16 +1977,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "后量子密码学",
+      "Post-quantum cryptography"
+    ]
   },
   {
     "name": "FreePublish",
     "category": "business",
-    "zh": "发布相关项目",
-    "en": "Publishing project",
+    "zh": "发布前检查内容，逐个平台核对步骤。",
+    "en": "Review a video and follow a platform-specific release checklist.",
     "url": "https://github.com/AIPMAndy/FreePublish",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1675,16 +2002,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreePublish · 安全多平台内容审核与发布工作台｜AI 酋长 Andy"
+    "website_title": "FreePublish · 安全多平台内容审核与发布工作台｜AI 酋长 Andy",
+    "label": [
+      "多平台视频发布",
+      "Video publishing checklist"
+    ]
   },
   {
     "name": "FreeRiemann",
     "category": "research",
-    "zh": "数学研究项目",
-    "en": "Mathematics research project",
+    "zh": "对照历史样本，记录异常变化和研究线索。",
+    "en": "Compare historical patterns and document unusual changes.",
     "url": "https://github.com/AIPMAndy/FreeRiemann",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1693,16 +2024,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "商业机会研究",
+      "Business opportunities"
+    ]
   },
   {
     "name": "FreeWealth",
     "category": "business",
-    "zh": "财富相关项目",
-    "en": "Wealth project",
+    "zh": "记录不同参数下的长期假设与模拟结果。",
+    "en": "Compare long-term assumptions with interactive scenarios.",
     "url": "https://github.com/AIPMAndy/FreeWealth",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1714,16 +2049,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeWealth · 财富实验室"
+    "website_title": "FreeWealth · 财富实验室",
+    "label": [
+      "个人财富实验",
+      "Personal finance experiments"
+    ]
   },
   {
     "name": "GaoMiDuSkill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "收紧段落，补充可验证的信息。",
+    "en": "Tighten paragraphs and add verifiable details.",
     "url": "https://github.com/AIPMAndy/GaoMiDuSkill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1732,16 +2071,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "高密度写作",
+      "Concise writing"
+    ]
   },
   {
     "name": "Gemini-Canvas-Video-Kit",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "把一句话拆成镜头，生成可录屏的网页演示。",
+    "en": "Turn an idea into a sequence of scenes for screen recording.",
     "url": "https://github.com/AIPMAndy/Gemini-Canvas-Video-Kit",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1753,16 +2096,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "Gemini Canvas Video Kit · 一句话做完整视频"
+    "website_title": "Gemini Canvas Video Kit · 一句话做完整视频",
+    "label": [
+      "Gemini 网页视频",
+      "Video with Gemini Canvas"
+    ]
   },
   {
     "name": "gemini-handbook",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按任务查找 Gemini 教程和提示词模板。",
+    "en": "Find Gemini walkthroughs and prompts for common tasks.",
     "url": "https://github.com/AIPMAndy/gemini-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1774,16 +2121,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Gemini 保姆级实战攻略｜从零到能交付 · AI酋长Andy"
+    "website_title": "Gemini 保姆级实战攻略｜从零到能交付 · AI酋长Andy",
+    "label": [
+      "Gemini 实操",
+      "Gemini handbook"
+    ]
   },
   {
     "name": "geo-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "学习如何准备能被 AI 搜索理解和引用的网页。",
+    "en": "Structure webpages for discovery and citation in AI search.",
     "url": "https://github.com/AIPMAndy/geo-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1795,16 +2146,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "GEO Handbook｜从零开始做 GEO · GEO Handbook"
+    "website_title": "GEO Handbook｜从零开始做 GEO · GEO Handbook",
+    "label": [
+      "生成式搜索指南",
+      "Generative search guide"
+    ]
   },
   {
     "name": "github-income-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "比较开源项目的服务模式，制定行动计划。",
+    "en": "Compare service models for open projects and plan the next steps.",
     "url": "https://github.com/AIPMAndy/github-income-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1816,16 +2171,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "用 GitHub 赚钱 · 从 0 到第一笔收入的保姆级攻略 | AI酋长Andy"
+    "website_title": "用 GitHub 赚钱 · 从 0 到第一笔收入的保姆级攻略 | AI酋长Andy",
+    "label": [
+      "GitHub 项目经营",
+      "Building on GitHub"
+    ]
   },
   {
     "name": "github-pages-deploy-skill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "让编码助手协助准备静态网页发布。",
+    "en": "Prepare a static site for deployment with a coding assistant.",
     "url": "https://github.com/AIPMAndy/github-pages-deploy-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1834,16 +2193,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "GitHub Pages 部署",
+      "Publishing with GitHub Pages"
+    ]
   },
   {
     "name": "global-opportunity-radar",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "在地图上浏览经济体数据和创业信号。",
+    "en": "Explore economic indicators and startup signals on a world map.",
     "url": "https://github.com/AIPMAndy/global-opportunity-radar",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1855,16 +2218,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "全球机会雷达 — 世界在变化，机会在哪里？"
+    "website_title": "全球机会雷达 — 世界在变化，机会在哪里？",
+    "label": [
+      "全球机会地图",
+      "Global opportunity map"
+    ]
   },
   {
     "name": "GoodPaper",
     "category": "research",
-    "zh": "论文项目",
-    "en": "Paper project",
+    "zh": "检查学术文稿的版式和格式。",
+    "en": "Review the layout and formatting of academic papers.",
     "url": "https://github.com/AIPMAndy/GoodPaper",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1876,16 +2243,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "GoodPaper — 论文格式检查与基础自动排版｜AI 酋长 Andy"
+    "website_title": "GoodPaper — 论文格式检查与基础自动排版｜AI 酋长 Andy",
+    "label": [
+      "论文排版",
+      "Paper formatting"
+    ]
   },
   {
     "name": "google-ai-income-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从实际案例了解工具选择和服务交付。",
+    "en": "Study tool choices and client deliverables through practical examples.",
     "url": "https://github.com/AIPMAndy/google-ai-income-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1897,16 +2268,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Google AI 赚钱保姆级实战攻略 · AI 酋长 Andy"
+    "website_title": "Google AI 赚钱保姆级实战攻略 · AI 酋长 Andy",
+    "label": [
+      "Google AI 项目",
+      "Projects with Google AI"
+    ]
   },
   {
     "name": "goskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "把目标拆成可验收的步骤，分轮检查结果。",
+    "en": "Break a large goal into steps and review the results after each round.",
     "url": "https://github.com/AIPMAndy/goskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -1915,16 +2290,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "长任务管理",
+      "Long-running tasks"
+    ]
   },
   {
     "name": "grok-bot-handbook",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "参考操作示例和任务模板学习 Grok Bot。",
+    "en": "Use examples and templates to get started with Grok Bot.",
     "url": "https://github.com/AIPMAndy/grok-bot-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1936,16 +2315,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Grok Bot 保姆级使用攻略｜26 章中文开源指南 · AI酋长Andy"
+    "website_title": "Grok Bot 保姆级使用攻略｜26 章中文开源指南 · AI酋长Andy",
+    "label": [
+      "Grok Bot 教程",
+      "Grok Bot handbook"
+    ]
   },
   {
     "name": "how-to-become-an-executive",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "了解从业务骨干到团队和业务负责人的路径。",
+    "en": "Explore the transition from individual contributor to business leader.",
     "url": "https://github.com/AIPMAndy/how-to-become-an-executive",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1957,16 +2340,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "普通人成为高管保姆级指南｜AI酋长Andy"
+    "website_title": "普通人成为高管保姆级指南｜AI酋长Andy",
+    "label": [
+      "管理岗成长",
+      "Growing into leadership"
+    ]
   },
   {
     "name": "how-to-earn-usd-from-china",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "了解跨境获客、报价和交付方式。",
+    "en": "Explore client outreach, pricing and delivery across borders.",
     "url": "https://github.com/AIPMAndy/how-to-earn-usd-from-china",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -1978,13 +2365,17 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "中国人赚美金保姆级攻略｜海外获客、接单、收美元与税务｜AI酋长Andy"
+    "website_title": "中国人赚美金保姆级攻略｜海外获客、接单、收美元与税务｜AI酋长Andy",
+    "label": [
+      "海外客户服务",
+      "Working with overseas clients"
+    ]
   },
   {
     "name": "how-to-get-offer",
     "category": "career",
-    "zh": "涵盖定位、简历、内推、面试和谈薪的社招行动指南，附 30 天执行表。",
-    "en": "A 30-day guide to targeting roles, writing a résumé, interviewing and negotiating an offer.",
+    "zh": "从简历和内推到面试与谈薪，逐步准备。",
+    "en": "Prepare a résumé, find referrals and practice interviews and negotiation.",
     "url": "https://github.com/AIPMAndy/how-to-get-offer",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -2007,13 +2398,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "guide",
-    "website_title": "社招拿 Offer 保姆级指南｜AI 酋长 Andy"
+    "website_title": "社招拿 Offer 保姆级指南｜AI 酋长 Andy",
+    "label": [
+      "求职拿 Offer",
+      "Landing a job offer"
+    ]
   },
   {
     "name": "how-to-job-hop-and-raise-salary",
     "category": "career",
-    "zh": "10 章跳槽指南与可复制模板，覆盖选岗、面试、谈薪、比较 Offer 和离职。",
-    "en": "Job-change guide with templates for role selection, interviews, offer comparison and resignation.",
+    "zh": "比较目标岗位，用模板梳理项目经历和薪资诉求。",
+    "en": "Compare roles and prepare your achievements and salary expectations.",
     "url": "https://github.com/AIPMAndy/how-to-job-hop-and-raise-salary",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -2035,13 +2430,17 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "guide",
-    "website_title": "普通人跳槽涨薪保姆级指南｜AI酋长Andy"
+    "website_title": "普通人跳槽涨薪保姆级指南｜AI酋长Andy",
+    "label": [
+      "跳槽与谈薪",
+      "Changing jobs"
+    ]
   },
   {
     "name": "how-to-survive-unemployment",
     "category": "career",
-    "zh": "中国职场失业行动手册，整理补偿、社保、求职与家庭现金流的核查入口。",
-    "en": "A China-focused unemployment handbook with sources for benefits, job search and cash flow.",
+    "zh": "按时间线整理离职交接和再就业准备事项。",
+    "en": "Organize a handover and plan the next job search.",
     "url": "https://github.com/AIPMAndy/how-to-survive-unemployment",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -2063,16 +2462,20 @@
     "online_checked_on": "2026-12-06",
     "website_status": "verified",
     "entry_type": "guide",
-    "website_title": "失业了咋办？Andy 给你保姆级攻略｜失业怎么办、被裁员后怎么办 · 开源版"
+    "website_title": "失业了咋办？Andy 给你保姆级攻略｜失业怎么办、被裁员后怎么办 · 开源版",
+    "label": [
+      "失业过渡期",
+      "Between jobs"
+    ]
   },
   {
     "name": "HowToBeAnAICreator",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从实测产品开始，规划选题、内容与合作。",
+    "en": "Test AI products and turn the results into a publishing plan.",
     "url": "https://github.com/AIPMAndy/HowToBeAnAICreator",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2084,16 +2487,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "人人都能成为 AI 博主 · AI 酋长 Andy"
+    "website_title": "人人都能成为 AI 博主 · AI 酋长 Andy",
+    "label": [
+      "AI 博主入门",
+      "Becoming an AI creator"
+    ]
   },
   {
     "name": "HowToMakeMoneyOnYouTube",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "规划不出镜频道的选题、制作和复盘。",
+    "en": "Plan and review a YouTube channel that works without an on-camera host.",
     "url": "https://github.com/AIPMAndy/HowToMakeMoneyOnYouTube",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2105,16 +2512,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "YouTube 不露脸赚钱保姆级教程 | AI 酋长 Andy"
+    "website_title": "YouTube 不露脸赚钱保姆级教程 | AI 酋长 Andy",
+    "label": [
+      "YouTube 视频创作",
+      "YouTube production"
+    ]
   },
   {
     "name": "HTMLskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从 Python 创建网页内容。",
+    "en": "Generate web content with Python.",
     "url": "https://github.com/AIPMAndy/HTMLskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2123,16 +2534,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "HTML 生成",
+      "HTML generation"
+    ]
   },
   {
     "name": "infj-career-growth-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按职场主题挑选电影、剧集与书籍。",
+    "en": "Choose films, series and books by workplace theme.",
     "url": "https://github.com/AIPMAndy/infj-career-growth-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2144,16 +2559,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "INFJ 升职加薪必看书影音指南｜41 部电影、书籍与电视剧"
+    "website_title": "INFJ 升职加薪必看书影音指南｜41 部电影、书籍与电视剧",
+    "label": [
+      "INFJ 职场书影音",
+      "An INFJ career shelf"
+    ]
   },
   {
     "name": "infj-high-salary-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "整理工作成果，准备晋升和谈薪。",
+    "en": "Document work outcomes and prepare for promotion and pay discussions.",
     "url": "https://github.com/AIPMAndy/infj-high-salary-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2165,16 +2584,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "INFJ 职场拿高薪保姆级攻略｜AI 酋长 Andy"
+    "website_title": "INFJ 职场拿高薪保姆级攻略｜AI 酋长 Andy",
+    "label": [
+      "INFJ 职业发展",
+      "INFJ career planning"
+    ]
   },
   {
     "name": "intj-growth-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按成长目标选书、看片并完成练习。",
+    "en": "Match books, films and exercises to learning goals.",
     "url": "https://github.com/AIPMAndy/intj-growth-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2186,16 +2609,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "INTJ 成长必看书影音图鉴｜AI 酋长 Andy"
+    "website_title": "INTJ 成长必看书影音图鉴｜AI 酋长 Andy",
+    "label": [
+      "INTJ 成长书影音",
+      "An INTJ reading list"
+    ]
   },
   {
     "name": "intj-high-salary-guide",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用短期计划梳理选岗和谈薪的准备工作。",
+    "en": "Plan a short round of role research and salary preparation.",
     "url": "https://github.com/AIPMAndy/intj-high-salary-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2207,16 +2634,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy"
+    "website_title": "INTJ 职场拿高薪的保姆级攻略 | AI 酋长 Andy",
+    "label": [
+      "INTJ 职业发展",
+      "INTJ career planning"
+    ]
   },
   {
     "name": "IPClaw-for-Seniors",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "协助长辈把生活经历整理为内容。",
+    "en": "Help older adults turn their experiences into stories.",
     "url": "https://github.com/AIPMAndy/IPClaw-for-Seniors",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2225,16 +2656,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "长辈内容创作",
+      "Creating with older adults"
+    ]
   },
   {
     "name": "IPClaw-Speech",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "围绕选题生成便于朗读的脚本。",
+    "en": "Develop topics into scripts that sound natural aloud.",
     "url": "https://github.com/AIPMAndy/IPClaw-Speech",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2243,16 +2678,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "口播助手",
+      "Spoken scripts"
+    ]
   },
   {
     "name": "IPClawForHealth",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "为健康行业创始人整理视频选题和口播稿。",
+    "en": "Plan talking points and scripts for health business founders.",
     "url": "https://github.com/AIPMAndy/IPClawForHealth",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2261,16 +2700,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "健康行业口播",
+      "Health business scripts"
+    ]
   },
   {
     "name": "jobskill",
     "category": "career",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "整理求职进度和岗位资料。",
+    "en": "Organize applications and track progress by role.",
     "url": "https://github.com/AIPMAndy/jobskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2279,16 +2722,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "求职管理",
+      "Job search tracker"
+    ]
   },
   {
     "name": "KnowMe",
     "category": "other",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从已有对话中回顾沟通和思考偏好。",
+    "en": "Reflect on communication preferences in past conversations.",
     "url": "https://github.com/AIPMAndy/KnowMe",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2297,16 +2744,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "对话与性格偏好",
+      "Chat-based personality reflection"
+    ]
   },
   {
     "name": "local-business-ai-growth-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "参考案例制定门店内容和获客计划。",
+    "en": "Use examples to prepare a local marketing plan.",
     "url": "https://github.com/AIPMAndy/local-business-ai-growth-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2318,16 +2769,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "免费教程首页 · 本地生意 AI 获客保姆级攻略"
+    "website_title": "免费教程首页 · 本地生意 AI 获客保姆级攻略",
+    "label": [
+      "本地门店获客",
+      "Local customer outreach"
+    ]
   },
   {
     "name": "MDskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "在 Mac 上编写和编辑 Markdown。",
+    "en": "Write and edit Markdown on macOS.",
     "url": "https://github.com/AIPMAndy/MDskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2336,16 +2791,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "Mac 写作",
+      "Markdown for Mac"
+    ]
   },
   {
     "name": "MDtoAll",
     "category": "dev",
-    "zh": "Markdown 转换项目",
-    "en": "Markdown conversion project",
+    "zh": "用 Quarkdown 将一份 Markdown 转为多个格式。",
+    "en": "Publish the same source in multiple formats with Quarkdown.",
     "url": "https://github.com/AIPMAndy/MDtoAll",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2354,16 +2813,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "一稿多格式",
+      "Markdown conversion"
+    ]
   },
   {
     "name": "mindskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从主题出发创建和扩展思维导图。",
+    "en": "Turn an idea into a mind map and expand its branches.",
     "url": "https://github.com/AIPMAndy/mindskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2372,16 +2835,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "思维导图",
+      "Mind maps"
+    ]
   },
   {
     "name": "muse-guide",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用工作案例了解 Meta Muse 的使用方法。",
+    "en": "Try Meta Muse with practical work examples.",
     "url": "https://github.com/AIPMAndy/muse-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2393,16 +2860,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Muse 保姆级使用攻略 · AI 酋长 Andy"
+    "website_title": "Muse 保姆级使用攻略 · AI 酋长 Andy",
+    "label": [
+      "Muse 使用指南",
+      "Muse handbook"
+    ]
   },
   {
     "name": "NolanVideo",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "分解故事、镜头和节奏，规划拍摄。",
+    "en": "Plan a shoot through story, shots and timing.",
     "url": "https://github.com/AIPMAndy/NolanVideo",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2414,16 +2885,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "NolanVideo — 先做导演，再用 AI"
+    "website_title": "NolanVideo — 先做导演，再用 AI",
+    "label": [
+      "视频导演工作台",
+      "Video direction"
+    ]
   },
   {
     "name": "obsidian-mdskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "把 Markdown 笔记转成公众号排版。",
+    "en": "Format Markdown notes for WeChat articles.",
     "url": "https://github.com/AIPMAndy/obsidian-mdskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2432,16 +2907,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "Obsidian 排版",
+      "Publishing from Obsidian"
+    ]
   },
   {
     "name": "one-person-ai-income-guide",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从验证需求、试单到交付和复购。",
+    "en": "Test demand, deliver a pilot and plan follow-up work.",
     "url": "https://github.com/AIPMAndy/one-person-ai-income-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2453,16 +2932,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "一个人，一台电脑，靠 AI 赚钱｜AI酋长Andy"
+    "website_title": "一个人，一台电脑，靠 AI 赚钱｜AI酋长Andy",
+    "label": [
+      "一人 AI 服务",
+      "Solo AI services"
+    ]
   },
   {
     "name": "OpenAndy",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "阅读 Andy 的经历、判断和复盘记录。",
+    "en": "Read Andy’s notes on past choices and what he learned.",
     "url": "https://github.com/AIPMAndy/OpenAndy",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2474,16 +2957,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "site",
-    "website_title": "OpenAndy · 把我自己开源"
+    "website_title": "OpenAndy · 把我自己开源",
+    "label": [
+      "关于 Andy",
+      "Meet Andy"
+    ]
   },
   {
     "name": "openclaw-doctor",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "查看本地 Gateway 的诊断和维护说明。",
+    "en": "Review diagnostics and maintenance for a local gateway.",
     "url": "https://github.com/AIPMAndy/openclaw-doctor",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2492,16 +2979,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "OpenClaw 维护",
+      "OpenClaw maintenance"
+    ]
   },
   {
     "name": "OSWebsite",
     "category": "dev",
-    "zh": "网站项目",
-    "en": "Website project",
+    "zh": "在不同主题和设备视图间切换，探索桌面式网页。",
+    "en": "Explore a desktop-inspired website across themes and device views.",
     "url": "https://github.com/AIPMAndy/OSWebsite",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2513,16 +3004,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "OSWebsite — Your corner of the internet, reimagined."
+    "website_title": "OSWebsite — Your corner of the internet, reimagined.",
+    "label": [
+      "交互式个人站",
+      "An interactive personal site"
+    ]
   },
   {
     "name": "PPTskill",
     "category": "design",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用编码助手生成可继续编辑的 PPTX。",
+    "en": "Create editable PPTX files with a coding assistant.",
     "url": "https://github.com/AIPMAndy/PPTskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2531,16 +3026,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "可编辑幻灯片",
+      "Editable PowerPoint slides"
+    ]
   },
   {
     "name": "rea-guide-cn",
     "category": "research",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按章节和案例阅读中文逆向工程学习资料。",
+    "en": "Browse a Chinese-language handbook and case studies.",
     "url": "https://github.com/AIPMAndy/rea-guide-cn",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2552,16 +3051,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "REA 逆向万物·保姆级攻略｜AI 酋长 Andy"
+    "website_title": "REA 逆向万物·保姆级攻略｜AI 酋长 Andy",
+    "label": [
+      "REA 中文手册",
+      "REA handbook"
+    ]
   },
   {
     "name": "restaurant-ai-customer-acquisition-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "围绕门店和菜单规划内容，记录活动效果。",
+    "en": "Plan posts around a menu and track campaign results.",
     "url": "https://github.com/AIPMAndy/restaurant-ai-customer-acquisition-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2573,16 +3076,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "首页｜餐饮行业 AI 获客保姆级攻略"
+    "website_title": "首页｜餐饮行业 AI 获客保姆级攻略",
+    "label": [
+      "餐饮门店获客",
+      "Restaurant outreach"
+    ]
   },
   {
     "name": "safeskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "在安装前检查技能中的风险提示。",
+    "en": "Review warning signs before installing a skill.",
     "url": "https://github.com/AIPMAndy/safeskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2591,16 +3098,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "技能安装审查",
+      "Skill review"
+    ]
   },
   {
     "name": "seo-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从用户需求到页面结构、抓取和索引逐步检查。",
+    "en": "Review search intent, page structure, crawling and indexing.",
     "url": "https://github.com/AIPMAndy/seo-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2612,16 +3123,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "从零做到可验证增长｜SEO保姆级教程"
+    "website_title": "从零做到可验证增长｜SEO保姆级教程",
+    "label": [
+      "搜索引擎优化",
+      "SEO handbook"
+    ]
   },
   {
     "name": "soskill",
     "category": "dev",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "按名称和任务查找开源技能。",
+    "en": "Find open skills by name or task.",
     "url": "https://github.com/AIPMAndy/soskill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2630,16 +3145,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "技能检索",
+      "Skill search"
+    ]
   },
   {
     "name": "sunxue-practical-guide",
     "category": "research",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "把访谈中的方法整理成一周练习和工作模板。",
+    "en": "Try a week of exercises and templates based on interview research.",
     "url": "https://github.com/AIPMAndy/sunxue-practical-guide",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2651,16 +3170,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "孙学实操攻略 · AI 酋长 Andy"
+    "website_title": "孙学实操攻略 · AI 酋长 Andy",
+    "label": [
+      "访谈研究笔记",
+      "Interview study"
+    ]
   },
   {
     "name": "teach-rd-product-handbook",
     "category": "research",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用产品问题训练需求判断和交付意识。",
+    "en": "Practice evaluating requirements from a product perspective.",
     "url": "https://github.com/AIPMAndy/teach-rd-product-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2669,16 +3192,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "研发产品思维",
+      "Product thinking for engineers"
+    ]
   },
   {
     "name": "threads-income-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "参考内容模板，规划一个账号的运营路径。",
+    "en": "Plan a Threads account with practical publishing templates.",
     "url": "https://github.com/AIPMAndy/threads-income-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2690,16 +3217,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "Threads 赚钱保姆级攻略 2026｜从零起号到真实成交 - AI酋长Andy"
+    "website_title": "Threads 赚钱保姆级攻略 2026｜从零起号到真实成交 - AI酋长Andy",
+    "label": [
+      "Threads 运营",
+      "Publishing on Threads"
+    ]
   },
   {
     "name": "wechat-account-launch-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从账号定位到首月选题和发布安排。",
+    "en": "Plan a WeChat publication and its first month of content.",
     "url": "https://github.com/AIPMAndy/wechat-account-launch-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2711,16 +3242,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy"
+    "website_title": "微信公众号起号保姆级攻略｜从0到1、30天SOP、品牌商单与变现｜AI酋长Andy",
+    "label": [
+      "公众号起步",
+      "Starting on WeChat"
+    ]
   },
   {
     "name": "wechat-explosive-article-skill",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "整理多篇素材，润色文稿并审校。",
+    "en": "Combine sources, polish a draft and review the article.",
     "url": "https://github.com/AIPMAndy/wechat-explosive-article-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2729,16 +3264,20 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "公众号写作",
+      "Writing for WeChat"
+    ]
   },
   {
     "name": "workbuddy-handbook",
     "category": "ai",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "从任务模板开始练习日常办公流程。",
+    "en": "Use templates to practice office workflows in WorkBuddy.",
     "url": "https://github.com/AIPMAndy/workbuddy-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2750,16 +3289,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "WorkBuddy 从零到精通｜免费保姆级实战手册 · AI酋长Andy"
+    "website_title": "WorkBuddy 从零到精通｜免费保姆级实战手册 · AI酋长Andy",
+    "label": [
+      "WorkBuddy 手册",
+      "WorkBuddy handbook"
+    ]
   },
   {
     "name": "x-income-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "比较创作者路径并练习内容模板。",
+    "en": "Compare creator strategies and practice with post templates.",
     "url": "https://github.com/AIPMAndy/x-income-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2771,16 +3314,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "X 赚钱保姆级攻略 2026 · AI酋长Andy"
+    "website_title": "X 赚钱保姆级攻略 2026 · AI酋长Andy",
+    "label": [
+      "X 账号经营",
+      "Publishing on X"
+    ]
   },
   {
     "name": "xiaohongshu-income-handbook",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "规划首月笔记，按行动清单跟踪反馈。",
+    "en": "Plan a month of posts and track feedback with a checklist.",
     "url": "https://github.com/AIPMAndy/xiaohongshu-income-handbook",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "content_verified",
     "kind": "unreviewed",
     "license": null,
@@ -2792,16 +3339,20 @@
     "website_status": "verified",
     "online_checked_on": "2026-12-06",
     "entry_type": "guide",
-    "website_title": "小红书起号与变现：30天照做实操手册｜AI酋长Andy"
+    "website_title": "小红书起号与变现：30天照做实操手册｜AI酋长Andy",
+    "label": [
+      "小红书运营",
+      "Publishing on Xiaohongshu"
+    ]
   },
   {
     "name": "youzi-trading-skill",
     "category": "business",
-    "zh": "公开 GitHub 项目",
-    "en": "Public GitHub project",
+    "zh": "用模板整理市场观察与复盘记录。",
+    "en": "Record market observations in a structured journal.",
     "url": "https://github.com/AIPMAndy/youzi-trading-skill",
     "featured": false,
-    "description_status": "provisional",
+    "description_status": "catalog_edited",
     "online_status": "unverified",
     "kind": "unreviewed",
     "license": null,
@@ -2810,7 +3361,11 @@
     "online_url": null,
     "online_candidate": null,
     "reviewed_on": null,
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "交易复盘模板",
+      "Trading journal"
+    ]
   },
   {
     "name": "FreeBuffett",
@@ -2819,8 +3374,8 @@
     "online_status": "not_checked",
     "category": "research",
     "kind": "tool",
-    "zh": "巴菲特股东信资料索引与本地决策笔记，可从仓库离线使用。",
-    "en": "Source-linked Buffett letter index and a local decision journal.",
+    "zh": "查阅巴菲特股东信索引，记录阅读笔记。",
+    "en": "Explore an index of Buffett’s letters and keep reading notes.",
     "license": "MIT",
     "description_status": "readme_reviewed",
     "readme_sha": "aa6fed2376d75b8af4eae2c37b75174b9f31ba2d",
@@ -2832,7 +3387,11 @@
       "Berkshire Hathaway",
       "decision journal"
     ],
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "股东信索引",
+      "Shareholder letters"
+    ]
   },
   {
     "name": "FreeLocalAI",
@@ -2841,8 +3400,8 @@
     "online_status": "content_verified",
     "category": "ai",
     "kind": "tool",
-    "zh": "浏览本地 AI 模型，按用途和硬件预算预筛，可从仓库离线使用。",
-    "en": "Browse local AI models and shortlist them by use case and hardware budget.",
+    "zh": "按设备条件筛选模型，查看部署步骤。",
+    "en": "Match models to your hardware and read setup instructions.",
     "license": "MIT",
     "description_status": "readme_reviewed",
     "readme_sha": "41f5e5231ec56e3aa076885fd650545e788f7c28",
@@ -2860,7 +3419,11 @@
     "online_url": "https://aipmandy.github.io/FreeLocalAI/",
     "online_checked_on": "2026-12-06",
     "entry_type": "tool",
-    "website_title": "FreeLocalAI · 本地 AI 模型筛选与部署教程"
+    "website_title": "FreeLocalAI · 本地 AI 模型筛选与部署教程",
+    "label": [
+      "本地模型筛选",
+      "Local model finder"
+    ]
   },
   {
     "name": "FreeSiteFactory",
@@ -2869,8 +3432,8 @@
     "online_status": "not_checked",
     "category": "dev",
     "kind": "tool",
-    "zh": "静态工具网站的打包、自检和发布验收工具。",
-    "en": "Build, check and verify standalone static tool sites.",
+    "zh": "打包静态工具，检查发布文件。",
+    "en": "Build and check a static tool before publishing.",
     "license": "MIT",
     "description_status": "readme_reviewed",
     "readme_sha": "6782be16e9e0dec816603a6814c98705e9eb9271",
@@ -2882,19 +3445,23 @@
       "static site",
       "web publishing"
     ],
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "静态站点工厂",
+      "Static site toolkit"
+    ]
   },
   {
     "name": "FreeJSONL",
     "category": "dev",
     "kind": "tool",
-    "zh": "在浏览器校验 JSONL 与 NDJSON，定位错误行，并在转换时保留大整数精度。",
-    "en": "Validate JSONL and NDJSON by line and convert to JSON while preserving large integers.",
+    "zh": "逐行检查 JSON，定位错误并转换为数组。",
+    "en": "Check JSON one line at a time, locate errors and export an array.",
     "url": "https://github.com/AIPMAndy/AIPMAndy.github.io/tree/main/jsonl-validator",
     "source_path": "jsonl-validator",
     "source_sha": "59ec1add782061cce7631fe94f15aa3bd2f5a2e5",
     "featured": true,
-    "description_status": "source_reviewed",
+    "description_status": "catalog_edited",
     "license": null,
     "reviewed_on": "2026-12-05",
     "online_status": "content_verified",
@@ -2911,13 +3478,17 @@
     ],
     "website_status": "verified",
     "entry_type": "tool",
-    "website_title": "JSONL Validator & Lossless JSON Converter | FreeJSONL"
+    "website_title": "JSONL Validator & Lossless JSON Converter | FreeJSONL",
+    "label": [
+      "JSONL 校验",
+      "JSONL validator"
+    ]
   },
   {
     "name": "Apple-Style-Video-Skill",
     "category": "design",
-    "zh": "用移情、聚焦和印象三个步骤写产品视频简报、分镜和审片清单。",
-    "en": "Develop a product-video brief, shot plan and review checklist for an AI agent.",
+    "zh": "规划产品演示的视觉焦点和镜头节奏。",
+    "en": "Plan the focal point and timing of a product demo.",
     "url": "https://github.com/AIPMAndy/Apple-Style-Video-Skill",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -2933,13 +3504,17 @@
       "product video"
     ],
     "online_checked_on": "2026-12-06",
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "产品视频制作",
+      "Product videos"
+    ]
   },
   {
     "name": "FreeFootage",
     "category": "design",
-    "zh": "通过本地命令行或 MCP 搜索 Wikimedia Commons 视频素材，查看许可、作者和署名信息。",
-    "en": "Search Wikimedia Commons stock video from a local CLI or MCP server and verify licensing and attribution.",
+    "zh": "通过命令行或 MCP 搜索 Wikimedia Commons 视频素材。",
+    "en": "Search Wikimedia Commons videos from a terminal or via MCP.",
     "url": "https://github.com/AIPMAndy/FreeFootage",
     "featured": false,
     "description_status": "readme_reviewed",
@@ -2956,6 +3531,10 @@
       "MCP"
     ],
     "online_checked_on": "2026-12-06",
-    "website_status": "source_only"
+    "website_status": "source_only",
+    "label": [
+      "视频素材检索",
+      "Footage search"
+    ]
   }
 ]

@@ -10,6 +10,7 @@ from shutil import copyfile, copytree
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
+from lessons import LESSONS
 from site_copy import (
     CATEGORIES, COPY, ENTRY_ACTION, KINDS, QUICK_LINKS, RECIPES, SCREEN_COPY,
     SOURCE_ACTION, WEBSITE_STATUS,
@@ -20,6 +21,7 @@ PAGES_URL = "https://aipmandy.github.io/FreeKit/"
 REPO_ROOT = "https://github.com/AIPMAndy/"
 COMPANY_URL = "https://www.a6no1.cn/"
 ANDY_URL = "https://metaver.vip/"
+X_URL = "https://x.com/AIPMAndy"
 AUTHOR_NAMES = ("AI 酋长 Andy", "AI Chief Andy")
 AUDIT_FILE = "website-audit.json"
 LANGUAGES = (("zh-CN", "", "zh_CN"), ("en", "en/", "en_US"))
@@ -97,7 +99,7 @@ def project_card(row, lang):
     description = row["zh" if lang == 0 else "en"]
     website_title = row.get("website_title", "")
     terms = " ".join([
-        name, row["zh"], row["en"], website_title, *CATEGORIES[category], *KINDS[kind],
+        name, *row.get("label", []), row["zh"], row["en"], website_title, *CATEGORIES[category], *KINDS[kind],
         row.get("license") or "", *row.get("tags", []),
     ])
     status = WEBSITE_STATUS[row["website_status"]][lang]
@@ -122,7 +124,8 @@ def project_card(row, lang):
         f'  <div class="project-top"><span class="project-badge {category}">{icon(category)}{escape(badge)}</span>'
         f' <button class="star js-only" type="button" aria-pressed="false"'
         f' aria-label="{SCREEN_COPY["favorite"][lang]} {escape(name)}">{icon("favorite")}</button></div>\n'
-        f'  <h3><a href="{escape(live or row["url"])}" {OPEN_LINK}>{escape(name)}</a></h3>\n'
+        f'  <h3><a href="{escape(live or row["url"])}" {OPEN_LINK}>{escape(row.get("label", [name, name])[lang])}</a></h3>\n'
+        f'  <span class="repo">{escape(name)}</span>\n'
         f'{details}'
         f'  <div class="project-foot"><span class="project-status">{escape(status)}</span>{links}</div>\n'
         f'</article>'
@@ -148,22 +151,24 @@ def recipes(by_name, lang):
     )
 
 
-def seo_head(site, lang, online, preview):
+def seo_head(site, lang, online, preview, lesson=None):
     if preview:
         return '<meta name="robots" content="noindex,nofollow">'
     robots = '<meta name="robots" content="index,follow">'
     if not site:
         return robots
     code, suffix, _ = LANGUAGES[lang]
-    url = site + suffix
+    extra = lesson["slug"] + "/" if lesson else ""
+    url = site + suffix + extra
+    cover = site + 'assets/share-' + (lesson['slug']+'-' if lesson else '') + ('en.jpg' if lang else 'cn.jpg')
     author = {
         "@type": "Person",
         "name": AUTHOR_NAMES[lang],
         "url": ANDY_URL,
-        "sameAs": [REPO_ROOT.rstrip("/")],
+        "sameAs": [REPO_ROOT.rstrip("/"), X_URL],
     }
     alternatives = "\n  ".join(
-        f'<link rel="alternate" hreflang="{alt}" href="{escape(site + path)}">'
+        f'<link rel="alternate" hreflang="{alt}" href="{escape(site + path + extra)}">'
         for alt, path, _ in LANGUAGES
     )
     schema = {
@@ -175,6 +180,7 @@ def seo_head(site, lang, online, preview):
         "inLanguage": code,
         "author": author,
         "citation": site + AUDIT_FILE,
+        "image": cover,
         "isPartOf": {"@type": "WebSite", "name": "FreeKit", "url": site},
         "publisher": {
             "@type": "Organization",
@@ -192,13 +198,37 @@ def seo_head(site, lang, online, preview):
             ],
         },
     }
+    image_alt = COPY["ALT"][lang]
+    if lesson:
+        image_alt = f'FreeKit · {lesson["title"][lang]} · {lesson["product"]}'
+        schema["mainEntityOfPage"] = {
+            "@type": "WebPage", "@id": url, "url": url,
+            "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "FreeKit", "item": site + suffix},
+                {"@type": "ListItem", "position": 2, "name": lesson["title"][lang], "item": url},
+            ]},
+        }
+        schema.update({"@type": "TechArticle", "headline": lesson["title"][lang],
+                       "name": lesson["title"][lang], "description": lesson["intro"][lang]})
+        del schema["mainEntity"]
+        del schema["citation"]
+    website = {"@context":"https://schema.org","@type":"WebSite","name":"FreeKit","url":site}
+    identity = (f'<script type="application/ld+json">{json_script(website)}</script>'
+                if not lesson and not lang and urlsplit(site).path == "/" else "")
     return (
         f'{robots}\n  <link rel="canonical" href="{escape(url)}">\n  {alternatives}\n  '
-        f'<link rel="alternate" hreflang="x-default" href="{escape(site)}">\n  '
+        f'<link rel="alternate" hreflang="x-default" href="{escape(site + extra)}">\n  '
+        f'<meta property="og:image" content="{escape(cover)}">\n  '
+        f'<meta name="twitter:image" content="{escape(cover)}">\n  '
+        f'<meta property="og:image:width" content="1200">\n  '
+        f'<meta property="og:image:height" content="630">\n  '
+        f'<meta property="og:image:alt" content="{escape(image_alt)}">\n  '
+        f'<meta property="og:image:type" content="image/jpeg">\n  '
+        f'<meta name="twitter:image:alt" content="{escape(image_alt)}">\n  '
         f'<meta property="og:url" content="{escape(url)}">\n  '
         f'<meta name="author" content="{escape(author["name"])}">\n  '
         f'<meta property="og:locale:alternate" content="{LANGUAGES[1 - lang][2]}">\n  '
-        f'<script type="application/ld+json">{json_script(schema)}</script>'
+        f'{identity}<script type="application/ld+json">{json_script(schema)}</script>'
     )
 
 
@@ -209,9 +239,10 @@ def sitemap(site):
     ElementTree.register_namespace("xhtml", xhtml)
     doc = ElementTree.Element(f"{{{ns}}}urlset")
     alternate_urls = [(code, path) for code, path, _ in LANGUAGES] + [("x-default", "")]
-    for _, suffix, _ in LANGUAGES:
+    suffixes = [""] + [item["slug"] + "/" for item in LESSONS.values()]
+    for lang_path, topic in ((path, end) for end in suffixes for _, path, _ in LANGUAGES):
         entry = ElementTree.SubElement(doc, f"{{{ns}}}url")
-        ElementTree.SubElement(entry, f"{{{ns}}}loc").text = site + suffix
+        ElementTree.SubElement(entry, f"{{{ns}}}loc").text = site + lang_path + topic
         for code, path in alternate_urls:
             ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path)
     ElementTree.indent(doc)
@@ -229,11 +260,18 @@ def llms_text(site, online):
         f"- [English]({site or './'}en/)",
         f"- [Publisher's site]({COMPANY_URL})",
         f"- [AI Chief Andy]({ANDY_URL})",
+        f"- [Andy on X]({X_URL})",
         "",
-        "## Available online",
+        "- WeChat: AIPMAndy",
+        "",
+        "## Interactive guides",
     ]
+    for lesson in LESSONS.values():
+        for lang, prefix in enumerate(("", "en/")):
+            body.append(f'- [{lesson["title"][lang]}]({site or "./"}{prefix}{lesson["slug"]}/)')
+    body.extend(("", "## Available online"))
     for row in online:
-        description = row.get("website_title") if row["kind"] == "unreviewed" else row["en"]
+        description = row["en"]
         body.append(f'- [{row["name"]}]({row["online_url"]}): {description or row["en"]}')
     return "\n".join(body) + "\n"
 
@@ -254,6 +292,19 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     css = (ROOT / "src/catalog.css").read_text(encoding="utf-8").rstrip()
     js = (ROOT / "src/catalog.js").read_text(encoding="utf-8").rstrip()
 
+    js = js.replace("  /* @@INTERACTIONS@@ */", (ROOT / "src/interactions.js").read_text(encoding="utf-8").rstrip())
+
+    wechat_js = (ROOT / "src/wechat.js").read_text(encoding="utf-8")
+    shared_js = wechat_js + (ROOT / "src/demos.js").read_text(encoding="utf-8")
+    js = js.replace("  /* @@DEMOS@@ */", shared_js)
+    lessons_template = (ROOT / "src/lesson.html").read_text(encoding="utf-8")
+    demos = {k: (ROOT / f"src/{k}.html").read_text(encoding="utf-8") for k in LESSONS}
+    contact = (ROOT / "src/contact.html").read_text(encoding="utf-8")
+    icons = b64encode((ROOT / "assets/ui-icons.webp").read_bytes()).decode("ascii")
+    def inline(source, values):
+        text = PLACEHOLDER.sub(lambda match: values[match[1]], source)
+        return text.replace(values["ROOT"] + "assets/ui-icons.webp", "data:image/webp;base64," + icons)
+
     # A data URL also keeps local file previews origin-clean for Canvas export.
     sample = "data:image/webp;base64," + b64encode((ROOT / "assets/alpenglow.webp").read_bytes()).decode("ascii")
     for lang, (code, suffix, locale) in enumerate(LANGUAGES):
@@ -266,11 +317,13 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
             "LANG": code,
             "OG_LOCALE": locale,
             "ROOT": root,
+            "X_URL": X_URL,
             "SAMPLE": sample,
+            "CODE_URL": escape(by_name["FreeJSONL"]["online_url"]),
+            "BEGIN": COPY["BEGIN"][lang].format(tools=sum(row["entry_type"] == "tool" for row in online)),
             "PHOTO_URL": escape(by_name["FreePhoto"]["online_url"]),
             "LANG_LINK": "../" if lang else "./en/",
             "OTHER_LANG": LANGUAGES[1 - lang][0],
-            "LANG_LABEL": "简体中文" if lang else "English",
             "HEAD": seo_head(site, lang, online, preview),
             "STYLE": css.replace("@@ROOT@@", root),
             "SCRIPT": js,
@@ -289,13 +342,38 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         })
         page = out / suffix / "index.html"
         page.parent.mkdir(parents=True, exist_ok=True)
-        rendered = PLACEHOLDER.sub(lambda match: values[match[1]], template)
-        if preview:
-            # Local file:// pages cannot fetch external CSS masks in some browsers.
-            icons = b64encode((ROOT / "assets/ui-icons.webp").read_bytes()).decode("ascii")
-            rendered = rendered.replace(root + "assets/ui-icons.webp", "data:image/webp;base64," + icons)
-        page.write_text(rendered, encoding="utf-8")
+        def links(prefix, exclude=None):
+            return "".join(
+                f'<a href="{prefix}{v["slug"]}/">{escape(v["link"][lang])}</a>'
+                for k,v in LESSONS.items() if k != exclude)
+        values["CONTACT_LINKS"] = inline(contact, values)
+        values["EXAMPLES"] = "\n".join(inline(demo, values) for demo in demos.values())
+        values["LESSONS"] = links("./")
+        page.write_text(inline(template, values), encoding="utf-8")
+        for key,lesson in LESSONS.items():
+            dest = out / suffix / lesson["slug"]
+            dest.mkdir(parents=True,exist_ok=True)
+            opposite = "../../" if lang else "../en/"
+            info = dict(values, ROOT="../" + root, HOME="../",
+                        STYLE=css.replace("@@ROOT@@", "../" + root),
+                        LANG_LINK=opposite + lesson["slug"] + "/",
+                        HEAD=seo_head(site, lang, online, preview, lesson),
+                        LESSON_TITLE=escape(lesson["title"][lang]),
+                        LESSON_INTRO=escape(lesson["intro"][lang]),
+                        LESSON_DEMO=inline(demos[key],values), DEMO_JS=shared_js,
+                        STEPS="".join(f'<li><span>{i:02}</span><h2>{escape(step[lang])}</h2>'
+                                      f'<p>{escape(step[2+lang])}</p></li>'
+                                      for i,step in enumerate(lesson["steps"],1)),
+                        OTHER_LESSONS=links("../",key))
+            (dest/"index.html").write_text(inline(lessons_template,info),encoding="utf-8")
     if site:
+        # Missing URLs can be arbitrarily deep. Resolve recovery links from the deployment root.
+        missing = (ROOT / "src/not-found.html").read_text(encoding="utf8")
+        messages = {code: {key: SCREEN_COPY[key][lang] for key in ("copied", "copyHelp")}
+                    for lang, (code, _, _) in enumerate(LANGUAGES)}
+        context = {"MOUNT": escape(urlsplit(site).path), "X_URL": X_URL,
+                   "WECHAT_JS": wechat_js, "WECHAT_MESSAGES": json_script(messages)}
+        (out / "404.html").write_text(PLACEHOLDER.sub(lambda m: context[m[1]], missing), encoding="utf8")
         (out / "sitemap.xml").write_text(sitemap(site), encoding="utf-8")
         if (out / AUDIT_FILE).resolve() != audit_path:
             (out / AUDIT_FILE).write_bytes(audit_bytes)
@@ -303,7 +381,7 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     if out.resolve() != ROOT:
         copyfile(ROOT / "favicon.png", out / "favicon.png")
         copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
-    print(f"Built two language pages, {len(rows)} projects, {len(online)} public links")
+    print(f"Built two language pages and {2*len(LESSONS)} task guides, {len(rows)} projects, {len(online)} public links")
 
 
 if __name__ == "__main__":

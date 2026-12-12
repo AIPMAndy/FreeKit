@@ -11,9 +11,15 @@ PAGES_URL = "https://aipmandy.github.io/FreeKit/"
 ASSETS = (
     ("", "index.html", ("text/html",)),
     ("en/", "en/index.html", ("text/html",)),
+    ("404.html", "404.html", ("text/html",)),
+    ("assets/toolbox.webp", "assets/toolbox.webp", ("image/webp",)),
+    ("assets/toolbox-768.webp", "assets/toolbox-768.webp", ("image/webp",)),
+    ("assets/share-cn.jpg", "assets/share-cn.jpg", ("image/jpeg",)),
+    ("assets/share-en.jpg", "assets/share-en.jpg", ("image/jpeg",)),
     ("sitemap.xml", "sitemap.xml", ("application/xml", "text/xml")),
     ("website-audit.json", "website-audit.json", ("application/json",)),
-)
+) + tuple((prefix + slug + "/", prefix + slug + "/index.html", ("text/html",))
+          for prefix in ("", "en/") for slug in ("compress-image", "redact-screenshot", "validate-jsonl"))
 
 
 def fetch(url):

@@ -1,4 +1,5 @@
 import json
+from base64 import b64encode
 import sys
 import tempfile
 import unittest
@@ -10,6 +11,7 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from lessons import LESSONS
 from audit_catalog import compare
 from build import ANDY_URL, AUDIT_FILE, PAGES_URL, build, validate_rows
 from package import package
@@ -68,6 +70,24 @@ class ReleaseTest(unittest.TestCase):
         self.rows = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
         self.website_checks = json.loads((ROOT / "website-audit.json").read_text(encoding="utf-8"))["entries"]
 
+    def test_contacts_on_all_pages_and_recovery(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            build(out)
+            pages = sorted(out.rglob("*.html"))
+            self.assertEqual(len(pages), 2 * (1 + len(LESSONS)) + 1)
+            for path in pages:
+                with self.subTest(page=path.relative_to(out)):
+                    html = path.read_text(encoding="utf-8")
+                    self.assertNotIn("@@", html)
+                    self.assertIn("data-wechat", html)
+                    self.assertIn("<code>AIPMAndy</code>", html)
+                    for url in ("https://x.com/AIPMAndy", "https://metaver.vip/",
+                                "https://www.a6no1.cn/", "https://github.com/AIPMAndy"):
+                        self.assertIn(f'href="{url}"', html)
+                    if path.name != "404.html":
+                        self.assertIn("https://x.com/AIPMAndy", Page(html).schema["author"]["sameAs"])
+
     def test_both_languages_expose_the_same_projects_and_canonicals(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
@@ -79,7 +99,8 @@ class ReleaseTest(unittest.TestCase):
                 page = Page(source)
                 media_root = "../" if subdir else "./"
                 self.assertIn(f'src="{media_root}assets/brand-mark.webp"', source)
-                self.assertIn(f'mask: url("{media_root}assets/ui-icons.webp")', source)
+                sprite = b64encode((ROOT / "assets/ui-icons.webp").read_bytes()).decode("ascii")
+                self.assertIn(f'mask: url("data:image/webp;base64,{sprite}")', source)
                 self.assertIn(f'background: url("{media_root}assets/tool-art.webp")', source)
                 self.assertEqual(page.robots, "index,follow")
                 self.assertEqual(page.og_url, PAGES_URL + subdir)
@@ -118,7 +139,14 @@ class ReleaseTest(unittest.TestCase):
                 self.assertEqual(page.cards["AI-Awareness-Club"]["data-kind"], "site")
                 self.assertEqual(page.cards["ai-era-survival-guide"]["data-kind"], "guide")
             sitemap = ElementTree.parse(out / "sitemap.xml")
-            self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], [PAGES_URL, PAGES_URL + "en/"])
+            paths = [""] + [l["slug"] + "/" for l in LESSONS.values()]
+            urls = [PAGES_URL + prefix + path for path in paths for prefix in ("","en/")]
+            self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], urls)
+            for url in urls[2:]:
+                article = Page((out / url.removeprefix(PAGES_URL) / "index.html").read_text(encoding="utf-8"))
+                self.assertEqual(article.og_url, url)
+                self.assertEqual(article.schema["url"],url)
+                self.assertEqual(article.schema["@type"],"TechArticle")
             self.assertTrue((out / "favicon.png").read_bytes().startswith(b"\x89PNG"))
             for asset in ("favicon.png", "assets/brand-mark.webp", "assets/tool-art.webp", "assets/ui-icons.webp"):
                 self.assertEqual((out / asset).read_bytes(), (ROOT / asset).read_bytes())
@@ -141,10 +169,15 @@ class ReleaseTest(unittest.TestCase):
             self.assertEqual(home.schema["url"], PAGES_URL)
             self.assertTrue((out / "sitemap.xml").exists())
             self.assertFalse((out / "robots.txt").exists())
+            missing = (out / "404.html").read_text(encoding="utf-8")
+            self.assertIn('href="/FreeKit/#catalog"', missing)
+            self.assertIn('content="noindex,follow"', missing)
+            self.assertNotIn('404.html', (out / "sitemap.xml").read_text())
 
             alternative = "https://example.org/"
             package(alternative)
             self.assertIn(f"Sitemap: {alternative}sitemap.xml", (out / "robots.txt").read_text())
+            self.assertIn('href="/#catalog"', (out / "404.html").read_text(encoding="utf-8"))
             en = Page((out / "en/index.html").read_text(encoding="utf-8"))
             self.assertEqual(en.schema["url"], alternative + "en/")
             self.assertEqual(en.schema["citation"], alternative + AUDIT_FILE)

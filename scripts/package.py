@@ -15,9 +15,10 @@ HEADERS = """/*
 """
 
 
-def package(site=PAGES_URL, preview=False):
+def package(site=PAGES_URL, preview=False, out=None):
     site = public_base(site) if site and not preview else None
-    out = ROOT / "dist"
+    if out is None:
+        out = ROOT / "dist"
     build(out, site, preview)
     if site and not preview and urlsplit(site).path == "/":
         (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
