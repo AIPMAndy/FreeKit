@@ -257,7 +257,7 @@ def sitemap(site):
         entry = ElementTree.SubElement(doc, f"{{{ns}}}url")
         ElementTree.SubElement(entry, f"{{{ns}}}loc").text = site + lang_path + topic
         for code, path in alternate_urls:
-            ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path)
+            ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path + topic)
     ElementTree.indent(doc)
     return ElementTree.tostring(doc, encoding="utf-8", xml_declaration=True).decode("utf-8") + "\n"
 
