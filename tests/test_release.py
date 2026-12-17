@@ -142,6 +142,31 @@ class ReleaseTest(unittest.TestCase):
             paths = [""] + [l["slug"] + "/" for l in LESSONS.values()]
             urls = [PAGES_URL + prefix + path for path in paths for prefix in ("","en/")]
             self.assertEqual([loc.text for loc in sitemap.findall(".//{*}loc")], urls)
+            for topic in paths:
+                expected = {
+                    "zh-CN": PAGES_URL + topic,
+                    "en": PAGES_URL + "en/" + topic,
+                    "x-default": PAGES_URL + topic,
+                }
+                for prefix in ("", "en/"):
+                    with self.subTest(topic=topic, language=prefix):
+                        url = PAGES_URL + prefix + topic
+                        entries = [
+                            entry for entry in sitemap.findall("{*}url")
+                            if entry.find("{*}loc").text == url
+                        ]
+                        self.assertEqual(len(entries), 1)
+                        links = entries[0].findall("{*}link")
+                        self.assertEqual(len(links), len(expected))
+                        self.assertEqual(
+                            {link.attrib["hreflang"]: link.attrib["href"] for link in links},
+                            expected,
+                        )
+                        page = Page((out / (prefix + topic) / "index.html").read_text(encoding="utf-8"))
+                        self.assertEqual(
+                            {link["hreflang"]: link["href"] for link in page.links if "hreflang" in link},
+                            expected,
+                        )
             for url in urls[2:]:
                 article = Page((out / url.removeprefix(PAGES_URL) / "index.html").read_text(encoding="utf-8"))
                 self.assertEqual(article.og_url, url)
