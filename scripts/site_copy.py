@@ -60,10 +60,10 @@ COPY = {
     "LANGUAGE": ("切换至英文", "Switch to Chinese"),
     "MORE": ("菜单", "Menu"),
     "COLLAPSE": ("收起菜单", "Close menu"),
-    "TITLE": ("免费网页工具箱 2026：图片压缩、截图打码、JSONL 校验免安装｜FreeKit", "Free Online Tools 2026: Compress Images, Redact Screenshots, Validate JSONL | FreeKit"),
+    "TITLE": ("免费网页工具箱 2026：图片压缩、截图打码、JSONL 校验免安装｜FreeKit", "Free Online Tools 2026: Compress, Redact, Validate | FreeKit"),
     "DESCRIPTION": (
         "FreeKit 是 AI 酋长 Andy整理的免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验数据，浏览器本地处理不上传；收录 140+ 公开项目与使用指南。",
-        "FreeKit is a free browser toolbox by AI Chief Andy: compress images with FreePhoto, redact screenshots with FreeRedact and validate JSONL locally. 140+ public projects and guides.",
+        "Free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact, validate JSONL locally. 140+ public projects.",
     ),
     "BYLINE": ("AI 酋长 Andy · 星觉科技创始人 · 2026-12-18 更新", "AI Chief Andy · Founder, Xingjue Technology · Updated 2026-12-18"),
     "SHORT_TITLE": ("IN SHORT", "IN SHORT"),
