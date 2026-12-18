@@ -59,7 +59,9 @@
     <div class="hero">
       <section class="hero-main" aria-labelledby="page-title">
         <h1 id="page-title">@@HERO_TITLE@@<span>@@HERO_END@@<i aria-hidden="true"></i></span></h1>
+        <p class="byline">@@BYLINE@@</p>
         <p class="hero-description">@@HERO_DESCRIPTION@@<span>@@INSTALL@@</span></p>
+        <div class="quick-answer"><strong>IN SHORT</strong><p>@@SHORT@@</p></div>
         <div class="launch-box">
           <form id="launch" class="js-only" role="search">
             <span class="ui-icon icon-search" aria-hidden="true"></span>
@@ -167,15 +169,16 @@
         <p>@@SERVICE_BODY@@</p>
         <a class="service-cta" href="https://metaver.vip/services#creator" target="_blank" rel="noopener noreferrer">@@SERVICE_CTA@@</a>
       </div>
-      <div class="answers">
-        <details>
-          <summary>@@ONLINE_QUESTION@@<span class="ui-icon icon-down" aria-hidden="true"></span></summary>
-          <p>@@ONLINE_ANSWER@@</p>
-        </details>
-        <details>
-          <summary>@@LICENSE_QUESTION@@<span class="ui-icon icon-down" aria-hidden="true"></span></summary>
-          <p>@@LICENSE_ANSWER@@</p>
-        </details>
+      <section class="evidence" id="evidence" aria-labelledby="evidence-title">
+        <h2 id="evidence-title">@@EVIDENCE_TITLE@@</h2>
+        <table>
+          <thead><tr><th scope="col">@@EVIDENCE_HEAD@@</th><th scope="col">@@EVIDENCE_VALUE@@</th></tr></thead>
+          <tbody>@@EVIDENCE_ROWS@@</tbody>
+        </table>
+        <p class="author-bio">@@AUTHOR_BIO@@</p>
+      </section>
+      <div class="answers" id="faq">
+        @@FAQ@@
       </div>
     </section>
   </main>
@@ -201,6 +204,8 @@
         <a href="#guide">@@GUIDE@@</a>
         <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">@@PERSONAL_SITE@@</a>
         <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@COMPANY_SITE@@</a>
+        <a href="https://a.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@GAMES_SITE@@</a>
+        <a href="https://game.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@GAME_HUB@@</a>
         <a href="https://github.com/AIPMAndy" target="_blank" rel="noopener noreferrer">GitHub @AIPMAndy</a>
         <a href="@@X_URL@@" target="_blank" rel="me noopener noreferrer">X @AIPMAndy</a>
         <a href="https://t.me/AIPMAndy" target="_blank" rel="noopener noreferrer">Telegram</a>

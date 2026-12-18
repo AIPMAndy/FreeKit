@@ -13,8 +13,8 @@ from xml.etree import ElementTree
 from lessons import LESSONS
 from photo_copy import PHOTO_COPY, PHOTO_STATUS
 from site_copy import (
-    CATEGORIES, COPY, ENTRY_ACTION, KINDS, QUICK_LINKS, RECIPES, SCREEN_COPY,
-    SOURCE_ACTION, WEBSITE_STATUS,
+    CATEGORIES, COPY, ENTRY_ACTION, EVIDENCE, FAQ, KINDS, QUICK_LINKS, RECIPES,
+    SCREEN_COPY, SOURCE_ACTION, WEBSITE_STATUS,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +26,9 @@ PAGES_URL = f"https://{PAGES_HOST}/"
 REPO_ROOT = "https://github.com/AIPMAndy/"
 COMPANY_URL = "https://www.a6no1.cn/"
 ANDY_URL = "https://metaver.vip/"
+GAMES_URL = "https://a.a6no1.cn/"
+GAME_HUB_URL = "https://game.a6no1.cn/"
+UPDATED = "2026-12-18"
 X_URL = "https://x.com/AIPMAndy"
 AUTHOR_NAMES = ("AI 酋长 Andy", "AI Chief Andy")
 AUDIT_FILE = "website-audit.json"
@@ -168,8 +171,10 @@ def seo_head(site, lang, online, preview, lesson=None):
     cover = site + 'assets/share-' + (lesson['slug']+'-' if lesson else '') + ('en.jpg' if lang else 'cn.jpg')
     author = {
         "@type": "Person",
+        "@id": ANDY_URL + "#person",
         "name": AUTHOR_NAMES[lang],
         "url": ANDY_URL,
+        "jobTitle": ("星觉科技创始人", "Founder, Xingjue Technology")[lang],
         "sameAs": [REPO_ROOT.rstrip("/"), X_URL],
     }
     alternatives = "\n  ".join(
@@ -189,9 +194,11 @@ def seo_head(site, lang, online, preview, lesson=None):
         "isPartOf": {"@type": "WebSite", "name": "FreeKit", "url": site},
         "publisher": {
             "@type": "Organization",
+            "@id": COMPANY_URL + "#organization",
             "name": ("星觉科技", "Xingjue Technology")[lang],
             "url": COMPANY_URL,
-            "founder": author,
+            "founder": {"@id": author["@id"]},
+            "sameAs": [GAMES_URL, GAME_HUB_URL, ANDY_URL],
         },
         "mainEntity": {
             "@type": "ItemList",
@@ -225,6 +232,36 @@ def seo_head(site, lang, online, preview, lesson=None):
                 "inLanguage": code,
             }
             image_alt = f'FreeKit · {lesson["title"][lang]}'
+    faq_items = lesson.get("faq") if lesson else FAQ
+    faq_page = None
+    if faq_items:
+        faq_page = {
+            "@type": "FAQPage",
+            "@id": url + "#faq",
+            "url": url,
+            "inLanguage": code,
+            "mainEntity": [
+                {"@type": "Question", "name": q[lang],
+                 "acceptedAnswer": {"@type": "Answer", "text": a[lang]}}
+                for q, a in faq_items
+            ],
+        }
+    article = {
+        "@type": "Article",
+        "@id": url + "#article",
+        "headline": lesson["title"][lang] if lesson else COPY["TITLE"][lang],
+        "description": lesson["intro"][lang] if lesson else COPY["DESCRIPTION"][lang],
+        "inLanguage": code,
+        "datePublished": UPDATED,
+        "dateModified": UPDATED,
+        "author": {"@id": author["@id"]},
+        "publisher": {"@id": COMPANY_URL + "#organization"},
+        "mainEntityOfPage": {"@id": url},
+    }
+    graph = [schema, article]
+    if faq_page:
+        graph.append(faq_page)
+    structured = {"@context": "https://schema.org", "@graph": graph}
     website = {"@context":"https://schema.org","@type":"WebSite","name":"FreeKit","url":site}
     identity = (f'<script type="application/ld+json">{json_script(website)}</script>'
                 if not lesson and not lang and urlsplit(site).path == "/" else "")
@@ -241,7 +278,7 @@ def seo_head(site, lang, online, preview, lesson=None):
         f'<meta property="og:url" content="{escape(url)}">\n  '
         f'<meta name="author" content="{escape(author["name"])}">\n  '
         f'<meta property="og:locale:alternate" content="{LANGUAGES[1 - lang][2]}">\n  '
-        f'{identity}<script type="application/ld+json">{json_script(schema)}</script>'
+        f'{identity}<script type="application/ld+json">{json_script(structured)}</script>'
     )
 
 
@@ -332,6 +369,13 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
             total=len(rows), online=len(online), tools=sum(row["entry_type"] == "tool" for row in online))
         values["RESULTS"] = COPY["RESULTS"][lang].format(count=len(rows))
         values.update({
+            "EVIDENCE_ROWS": "".join(
+                f'<tr><th scope="row">{escape(label[lang])}</th><td>{escape(fact[lang])}</td></tr>'
+                for label, fact in EVIDENCE),
+            "FAQ": "\n".join(
+                f'<details><summary>{escape(q[lang])}<span class="ui-icon icon-down" aria-hidden="true"></span></summary>'
+                f'<p>{escape(a[lang])}</p></details>'
+                for q, a in FAQ),
             "LANG": code,
             "OG_LOCALE": locale,
             "ROOT": root,
@@ -379,6 +423,11 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
                         HEAD=seo_head(site, lang, online, preview, lesson),
                         LESSON_TITLE=escape(lesson["title"][lang]),
                         LESSON_INTRO=escape(lesson["intro"][lang]),
+                        SHORT=escape(lesson["short"][lang]),
+                        LESSON_FAQ="\n".join(
+                            f'<details><summary>{escape(q[lang])}<span class="ui-icon icon-down" aria-hidden="true"></span></summary>'
+                            f'<p>{escape(a[lang])}</p></details>'
+                            for q, a in lesson["faq"]),
                         LESSON_DEMO=inline(demos[key],values), DEMO_JS=shared_js,
                         STEPS="".join(f'<li><span>{i:02}</span><h2>{escape(step[lang])}</h2>'
                                       f'<p>{escape(step[2+lang])}</p></li>'
@@ -402,7 +451,11 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         (out / "404.html").write_text(PLACEHOLDER.sub(lambda m: context[m[1]], missing), encoding="utf8")
         (out / "sitemap.xml").write_text(sitemap(site), encoding="utf-8")
         if urlsplit(site).path == "/":
-            (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site}sitemap.xml\n", encoding="utf-8")
+            (out / "robots.txt").write_text(
+                "User-agent: *\nAllow: /\n"
+                "User-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ClaudeBot\n"
+                "User-agent: PerplexityBot\nUser-agent: Google-Extended\nAllow: /\n"
+                f"Sitemap: {site}sitemap.xml\n", encoding="utf-8")
         if (out / AUDIT_FILE).resolve() != audit_path:
             (out / AUDIT_FILE).write_bytes(audit_bytes)
     (out / "llms.txt").write_text(llms_text(site, online), encoding="utf-8")

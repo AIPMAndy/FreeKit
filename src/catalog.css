@@ -455,3 +455,17 @@ details p { max-width: 52em; color: var(--muted); }
 #move-saved button { margin: 8px 12px 4px 0; min-height: 44px; }
 #move-saved button:disabled { opacity: .5; cursor: default; }
 #move-status { display: block; color: var(--brand); }
+
+.byline { margin: .55rem 0 0; color: var(--muted); font-size: .9rem; }
+.quick-answer { border: 1px solid var(--line); border-radius: 14px; padding: .85rem 1rem; margin: 0 0 1rem; background: var(--canvas); }
+.quick-answer strong { display: block; font-size: .72rem; letter-spacing: .08em; color: var(--brand); margin-bottom: .35rem; }
+.quick-answer p { margin: 0; font-size: .95rem; line-height: 1.65; max-width: 52rem; }
+.evidence { padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.evidence h2 { font-size: 1.2rem; margin-bottom: .7rem; }
+.evidence table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.evidence th, .evidence td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--line); }
+.evidence th { width: 28%; font-weight: 600; }
+.author-bio { margin-top: .8rem; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+@media (max-width: 600px) { .evidence th { width: 34%; } }
+.lesson-official { display: flex; flex-wrap: wrap; gap: .9rem 1.4rem; padding: 1.5rem 0 3rem; font-size: .9rem; }
+.lesson-official a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }

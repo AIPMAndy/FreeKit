@@ -50,14 +50,27 @@
         <output role="status" id="guide-feedback"></output>
         <input id="guide-address" type="text" readonly hidden aria-label="@@SHARE_LESSON@@">
         <h1>@@LESSON_TITLE@@</h1>
+        <p class="byline">@@BYLINE@@</p>
         <p>@@LESSON_INTRO@@</p>
+        <div class="quick-answer"><strong>@@SHORT_TITLE@@</strong><p>@@SHORT@@</p></div>
         @@LESSON_CONTROLS@@
       </div>
       @@LESSON_DEMO@@
     </div>
 @@RESULT_AREA@@
     <ol class="steps">@@STEPS@@</ol>
+    <section class="answers" id="faq" aria-labelledby="lesson-faq-title">
+      <h2 id="lesson-faq-title">@@FAQ_TITLE@@</h2>
+      @@LESSON_FAQ@@
+    </section>
     <nav class="lessons" aria-label="@@GUIDE@@">@@OTHER_LESSONS@@</nav>
+    <nav class="lesson-official" aria-label="@@OFFICIAL_LINKS@@">
+      <a href="https://metaver.vip/" target="_blank" rel="noopener noreferrer">@@PERSONAL_SITE@@</a>
+      <a href="https://www.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@COMPANY_SITE@@</a>
+      <a href="https://a.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@GAMES_SITE@@</a>
+      <a href="https://game.a6no1.cn/" target="_blank" rel="noopener noreferrer">@@GAME_HUB@@</a>
+      <a href="@@HOME@@">FreeKit</a>
+    </nav>
   </main>
   <script type="application/json" id="ui-copy">@@UI_COPY@@</script>
   <script>

@@ -12,12 +12,12 @@
 - WeChat: AIPMAndy
 
 ## Interactive guides
-- [压缩图片](https://k.a6no1.cn/compress-image/)
-- [Compress an image](https://k.a6no1.cn/en/compress-image/)
-- [发截图前，怎样遮住隐私](https://k.a6no1.cn/redact-screenshot/)
-- [Hide private details in a screenshot](https://k.a6no1.cn/en/redact-screenshot/)
-- [快速定位 JSONL 错误行](https://k.a6no1.cn/validate-jsonl/)
-- [Find the broken line in a JSONL file](https://k.a6no1.cn/en/validate-jsonl/)
+- [在线压缩图片 2026：本机压缩、改尺寸与转格式](https://k.a6no1.cn/compress-image/)
+- [Compress an Image Online 2026: Resize and Convert Locally](https://k.a6no1.cn/en/compress-image/)
+- [截图打码 2026：发图前用实心遮挡隐私信息](https://k.a6no1.cn/redact-screenshot/)
+- [Redact a Screenshot 2026: Hide Private Details with Solid Blocks](https://k.a6no1.cn/en/redact-screenshot/)
+- [JSONL 校验 2026：快速定位语法错误行](https://k.a6no1.cn/validate-jsonl/)
+- [Validate JSONL 2026: Find the Broken Line Fast](https://k.a6no1.cn/en/validate-jsonl/)
 
 ## Available online
 - [FreeCover](https://aipmandy.github.io/FreeCover/editor.html): Design and export covers for Xiaohongshu, WeChat and X.
