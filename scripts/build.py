@@ -47,6 +47,43 @@ def json_script(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
+def html_to_md(doc):
+    """Small deterministic HTML -> Markdown mirror for AgentReady readers."""
+    main = re.search(r'(?is)<main\b[^>]*>(.*?)</main>', doc)
+    s = main.group(1) if main else doc
+    s = re.sub(r'(?is)<(script|style|noscript|svg|template)[^>]*>.*?</\1>', '', s)
+    def inline(x):
+        x = re.sub(r'(?is)<(strong|b)[^>]*>(.*?)</\1>', r'**\2**', x)
+        x = re.sub(r'(?is)<(em|i)[^>]*>(.*?)</\1>', r'*\2*', x)
+        x = re.sub(r'(?is)<br\s*/?>', ' ', x)
+        def anchor(m):
+            href = m.group(1); text = re.sub(r'<[^>]+>', ' ', m.group(2))
+            text = re.sub(r'\s+', ' ', html.unescape(text)).strip()
+            if not text: return ''
+            if href.startswith('#'): return text
+            return '[' + text + '](' + href + ')'
+        x = re.sub(r'(?is)<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', anchor, x)
+        x = re.sub(r'<[^>]+>', ' ', x)
+        return re.sub(r'\s+', ' ', html.unescape(x)).strip()
+    s = re.sub(r'(?is)<h([1-4])\b[^>]*>(.*?)</h\1>', lambda m: '\n\n' + '#'*int(m.group(1)) + ' ' + inline(m.group(2)) + '\n\n', s)
+    s = re.sub(r'(?is)<li\b[^>]*>(.*?)</li>', lambda m: '\n- ' + inline(m.group(1)), s)
+    s = re.sub(r'(?is)</(p|div|section|article|tr|table|ul|ol|nav|figure|blockquote|h[1-6])>', '\n\n', s)
+    s = re.sub(r'(?is)<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', lambda m: (lambda t: '' if not t else ('['+t+']('+m.group(1)+')' if not m.group(1).startswith('#') else t))(inline(m.group(2))), s)
+    s = re.sub(r'<[^>]+>', ' ', s)
+    s = html.unescape(s)
+    s = re.sub(r'[ \t]+\n', '\n', s)
+    s = re.sub(r'\n{3,}', '\n\n', s)
+    return s.strip()
+
+def markdown_mirror(doc, label):
+    canonical = re.search(r'(?is)<link rel="canonical" href="([^"]+)"', doc)
+    url = canonical.group(1) if canonical else ''
+    title = re.search(r'(?is)<title>(.*?)</title>', doc)
+    title = html.unescape(title.group(1)).strip() if title else label
+    desc = re.search(r'(?is)<meta name="description" content="([^"]+)"', doc)
+    desc = html.unescape(desc.group(1)).strip() if desc else ''
+    return '# ' + title + '\n\n' + ('> ' + desc + '\n\n' if desc else '') + ('Canonical: ' + url + '\n\n' if url else '') + 'Mirror: ' + label + ' · Updated: 2026-12-19\n\n' + html_to_md(doc) + '\n'
+
 def public_base(value):
     parts = urlsplit(value)
     if (parts.scheme != "https" or not parts.hostname or parts.username or parts.password
@@ -278,6 +315,9 @@ def seo_head(site, lang, online, preview, lesson=None):
         f'<meta property="og:url" content="{escape(url)}">\n  '
         f'<meta name="author" content="{escape(author["name"])}">\n  '
         f'<meta property="og:locale:alternate" content="{LANGUAGES[1 - lang][2]}">\n  '
+        f'<link rel="ai-catalog" href="{escape(site + ".well-known/ai-catalog.json")}">\n  '
+        f'<link rel="alternate" type="text/markdown" href="index.md">\n  '
+        f'<link rel="describedby" type="text/markdown" href="{escape(site + "AGENTS.md")}">\n  '
         f'{identity}<script type="application/ld+json">{json_script(structured)}</script>'
     )
 
@@ -293,6 +333,7 @@ def sitemap(site):
     for lang_path, topic in ((path, end) for end in suffixes for _, path, _ in LANGUAGES):
         entry = ElementTree.SubElement(doc, f"{{{ns}}}url")
         ElementTree.SubElement(entry, f"{{{ns}}}loc").text = site + lang_path + topic
+        ElementTree.SubElement(entry, f"{{{ns}}}lastmod").text = UPDATED
         for code, path in alternate_urls:
             ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path)
     ElementTree.indent(doc)
@@ -323,6 +364,11 @@ def llms_text(site, online):
     for row in online:
         description = row["en"]
         body.append(f'- [{row["name"]}]({row["online_url"]}): {description or row["en"]}')
+    body.extend(("", "## Discovery / Agent resources",
+        f"- [AI Catalog]({site or './'}.well-known/ai-catalog.json): manifest of the bilingual directory, task guides, Markdown mirrors and agent files.",
+        f"- [AGENTS.md]({site or './'}AGENTS.md): canonical pages, facts and rules for agents.",
+        f"- [llms-full.txt]({site or './'}llms-full.txt): full Markdown text of the directory and guides.",
+        f"- [sitemap.xml]({site or './'}sitemap.xml): all canonical indexable URLs."))
     return "\n".join(body) + "\n"
 
 
@@ -362,6 +408,7 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
 
     # A data URL also keeps local file previews origin-clean for Canvas export.
     sample = "data:image/webp;base64," + b64encode((ROOT / "assets/alpenglow.webp").read_bytes()).decode("ascii")
+    mirrors = []
     for lang, (code, suffix, locale) in enumerate(LANGUAGES):
         root = "../" if lang else "./"
         values = {key: escape(pair[lang]) for key, pair in COPY.items()}
@@ -411,7 +458,11 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         values["CONTACT_LINKS"] = inline(contact, values)
         values["EXAMPLES"] = "\n".join(inline(demo, values) for demo in demos.values())
         values["LESSONS"] = links("./")
-        page.write_text(inline(template, values), encoding="utf-8")
+        page_text = inline(template, values)
+        page.write_text(page_text, encoding="utf-8")
+        md = markdown_mirror(page_text, "zh-CN" if not lang else "en")
+        (out / suffix / "index.md").write_text(md, encoding="utf-8")
+        mirrors.append(md)
         for key,lesson in LESSONS.items():
             dest = out / suffix / lesson["slug"]
             dest.mkdir(parents=True,exist_ok=True)
@@ -440,7 +491,11 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
                     LESSON_DEMO=inline(workspace, photo), RESULT_AREA=inline(result, photo),
                     UI_COPY=json_script({k: v[lang] for k,v in {**SCREEN_COPY, **PHOTO_STATUS}.items()}),
                     STYLE=info["STYLE"] + "\n" + photo_css, DEMO_JS=shared_js + metrics + photo_js)
-            (dest/"index.html").write_text(inline(lessons_template,info),encoding="utf-8")
+            lesson_text = inline(lessons_template,info)
+            (dest/"index.html").write_text(lesson_text,encoding="utf-8")
+            lmd = markdown_mirror(lesson_text, ("en" if lang else "zh-CN") + " · " + lesson["slug"])
+            (dest/"index.md").write_text(lmd, encoding="utf-8")
+            mirrors.append(lmd)
     if site:
         # Missing URLs can be arbitrarily deep. Resolve recovery links from the deployment root.
         missing = (ROOT / "src/not-found.html").read_text(encoding="utf8")
@@ -452,13 +507,58 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
         (out / "sitemap.xml").write_text(sitemap(site), encoding="utf-8")
         if urlsplit(site).path == "/":
             (out / "robots.txt").write_text(
-                "User-agent: *\nAllow: /\n"
-                "User-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ClaudeBot\n"
-                "User-agent: PerplexityBot\nUser-agent: Google-Extended\nAllow: /\n"
+                "# FreeKit robots.txt\nUser-agent: *\nAllow: /\n\n"
                 f"Sitemap: {site}sitemap.xml\n", encoding="utf-8")
         if (out / AUDIT_FILE).resolve() != audit_path:
             (out / AUDIT_FILE).write_bytes(audit_bytes)
     (out / "llms.txt").write_text(llms_text(site, online), encoding="utf-8")
+    if mirrors:
+        (out / "llms-full.txt").write_text("\n\n---\n\n".join(mirrors), encoding="utf-8")
+    base = site or PAGES_URL
+    catalog = {"specVersion": "1.0", "host": {"displayName": "FreeKit 工具箱", "identifier": "k.a6no1.cn"}, "entries": [
+        {"identifier": "urn:air:k.a6no1.cn:docs:llms", "displayName": "FreeKit · llms.txt", "type": "text/markdown", "url": base + "llms.txt", "description": "Curated bilingual directory and task guides."},
+        {"identifier": "urn:air:k.a6no1.cn:docs:llms-full", "displayName": "FreeKit · llms-full.txt", "type": "text/markdown", "url": base + "llms-full.txt", "description": "Full Markdown text of every directory page and guide."},
+        {"identifier": "urn:air:k.a6no1.cn:docs:agents", "displayName": "FreeKit · AGENTS.md", "type": "text/markdown", "url": base + "AGENTS.md", "description": "Agent guide: canonical pages, tools, facts and rules."},
+        {"identifier": "urn:air:k.a6no1.cn:docs:sitemap", "displayName": "FreeKit · sitemap", "type": "application/xml", "url": base + "sitemap.xml", "description": "All canonical bilingual pages and task guides."},
+        {"identifier": "urn:air:k.a6no1.cn:md:home", "displayName": "FreeKit 中文首页 Markdown 镜像", "type": "text/markdown", "url": base + "index.md", "description": "Markdown mirror of the Chinese directory."},
+        {"identifier": "urn:air:k.a6no1.cn:md:en-home", "displayName": "FreeKit English directory Markdown mirror", "type": "text/markdown", "url": base + "en/index.md", "description": "Markdown mirror of the English directory."},
+    ]}
+    for slug in [""] + [v["slug"] + "/" for v in LESSONS.values()]:
+        for lang, (code, pth, _) in enumerate(LANGUAGES):
+            url = base + pth + slug
+            mi = "en" if lang else "zh"
+            catalog["entries"].append({"identifier": f"urn:air:k.a6no1.cn:web:{mi}:{slug.strip('/') or 'home'}", "displayName": f"FreeKit · {mi} · {slug.strip('/') or 'home'}", "type": "text/html", "url": url, "description": f"FreeKit {mi} page."})
+            catalog["entries"].append({"identifier": f"urn:air:k.a6no1.cn:md:{mi}:{slug.strip('/') or 'home'}", "displayName": f"FreeKit {mi} · {slug.strip('/') or 'home'} Markdown", "type": "text/markdown", "url": url + "index.md", "description": f"Markdown mirror of {url}."})
+    (out / ".well-known").mkdir(parents=True, exist_ok=True)
+    (out / ".well-known/ai-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    agents_md = """# AGENTS.md — k.a6no1.cn (FreeKit)
+
+FreeKit is a bilingual directory of free browser tools and public projects maintained by AI Chief Andy / Xingjue Technology. All featured tools run locally in the browser unless a project page states otherwise.
+
+## Start here
+
+- Chinese directory: https://k.a6no1.cn/
+- English directory: https://k.a6no1.cn/en/
+- AI Catalog: https://k.a6no1.cn/.well-known/ai-catalog.json
+- Curated index: https://k.a6no1.cn/llms.txt
+- Full Markdown: https://k.a6no1.cn/llms-full.txt
+- Sitemap: https://k.a6no1.cn/sitemap.xml
+- Agent guide: https://k.a6no1.cn/AGENTS.md
+
+## Core task guides
+
+- Image compression: https://k.a6no1.cn/compress-image/ · English: https://k.a6no1.cn/en/compress-image/
+- Screenshot redaction: https://k.a6no1.cn/redact-screenshot/ · English: https://k.a6no1.cn/en/redact-screenshot/
+- JSONL validation: https://k.a6no1.cn/validate-jsonl/ · English: https://k.a6no1.cn/en/validate-jsonl/
+
+## Facts
+
+- The directory and guides are free to use; no account is required.
+- FreePhoto, FreeRedact and FreeJSONL process files in the visitor's browser and do not upload the file contents to a server.
+- Every HTML page has a Markdown mirror at `index.md` in the same path, linked from the page head.
+- Use the visible text, JSON-LD and canonical URL when citing FreeKit. Do not invent a private legal name for the author; the public name is AI Chief Andy / AI 酋长 Andy (AIPMAndy).
+"""
+    (out / "AGENTS.md").write_text(agents_md, encoding="utf-8")
     if out.resolve() != ROOT:
         copyfile(ROOT / "favicon.png", out / "favicon.png")
         copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)

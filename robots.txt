@@ -1,9 +1,5 @@
+# FreeKit robots.txt
 User-agent: *
 Allow: /
-User-agent: GPTBot
-User-agent: OAI-SearchBot
-User-agent: ClaudeBot
-User-agent: PerplexityBot
-User-agent: Google-Extended
-Allow: /
+
 Sitemap: https://k.a6no1.cn/sitemap.xml

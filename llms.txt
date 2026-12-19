@@ -103,3 +103,9 @@
 - [x-income-handbook](https://aipmandy.github.io/x-income-handbook/): Compare creator strategies and practice with post templates.
 - [xiaohongshu-income-handbook](https://aipmandy.github.io/xiaohongshu-income-handbook/): Plan a month of posts and track feedback with a checklist.
 - [FreeLocalAI](https://aipmandy.github.io/FreeLocalAI/): Match models to your hardware and read setup instructions.
+
+## Discovery / Agent resources
+- [AI Catalog](https://k.a6no1.cn/.well-known/ai-catalog.json): manifest of the bilingual directory, task guides, Markdown mirrors and agent files.
+- [AGENTS.md](https://k.a6no1.cn/AGENTS.md): canonical pages, facts and rules for agents.
+- [llms-full.txt](https://k.a6no1.cn/llms-full.txt): full Markdown text of the directory and guides.
+- [sitemap.xml](https://k.a6no1.cn/sitemap.xml): all canonical indexable URLs.

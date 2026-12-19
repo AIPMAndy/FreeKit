@@ -1,0 +1,163 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "FreeKit 工具箱",
+    "identifier": "k.a6no1.cn"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:k.a6no1.cn:docs:llms",
+      "displayName": "FreeKit · llms.txt",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/llms.txt",
+      "description": "Curated bilingual directory and task guides."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:docs:llms-full",
+      "displayName": "FreeKit · llms-full.txt",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/llms-full.txt",
+      "description": "Full Markdown text of every directory page and guide."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:docs:agents",
+      "displayName": "FreeKit · AGENTS.md",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/AGENTS.md",
+      "description": "Agent guide: canonical pages, tools, facts and rules."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:docs:sitemap",
+      "displayName": "FreeKit · sitemap",
+      "type": "application/xml",
+      "url": "https://k.a6no1.cn/sitemap.xml",
+      "description": "All canonical bilingual pages and task guides."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:home",
+      "displayName": "FreeKit 中文首页 Markdown 镜像",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/index.md",
+      "description": "Markdown mirror of the Chinese directory."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:en-home",
+      "displayName": "FreeKit English directory Markdown mirror",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/en/index.md",
+      "description": "Markdown mirror of the English directory."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:zh:home",
+      "displayName": "FreeKit · zh · home",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/",
+      "description": "FreeKit zh page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:zh:home",
+      "displayName": "FreeKit zh · home Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:en:home",
+      "displayName": "FreeKit · en · home",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/en/",
+      "description": "FreeKit en page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:en:home",
+      "displayName": "FreeKit en · home Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/en/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/en/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:zh:compress-image",
+      "displayName": "FreeKit · zh · compress-image",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/compress-image/",
+      "description": "FreeKit zh page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:zh:compress-image",
+      "displayName": "FreeKit zh · compress-image Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/compress-image/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/compress-image/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:en:compress-image",
+      "displayName": "FreeKit · en · compress-image",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/en/compress-image/",
+      "description": "FreeKit en page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:en:compress-image",
+      "displayName": "FreeKit en · compress-image Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/en/compress-image/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/en/compress-image/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:zh:redact-screenshot",
+      "displayName": "FreeKit · zh · redact-screenshot",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/redact-screenshot/",
+      "description": "FreeKit zh page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:zh:redact-screenshot",
+      "displayName": "FreeKit zh · redact-screenshot Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/redact-screenshot/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/redact-screenshot/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:en:redact-screenshot",
+      "displayName": "FreeKit · en · redact-screenshot",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/en/redact-screenshot/",
+      "description": "FreeKit en page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:en:redact-screenshot",
+      "displayName": "FreeKit en · redact-screenshot Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/en/redact-screenshot/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/en/redact-screenshot/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:zh:validate-jsonl",
+      "displayName": "FreeKit · zh · validate-jsonl",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/validate-jsonl/",
+      "description": "FreeKit zh page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:zh:validate-jsonl",
+      "displayName": "FreeKit zh · validate-jsonl Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/validate-jsonl/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/validate-jsonl/."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:web:en:validate-jsonl",
+      "displayName": "FreeKit · en · validate-jsonl",
+      "type": "text/html",
+      "url": "https://k.a6no1.cn/en/validate-jsonl/",
+      "description": "FreeKit en page."
+    },
+    {
+      "identifier": "urn:air:k.a6no1.cn:md:en:validate-jsonl",
+      "displayName": "FreeKit en · validate-jsonl Markdown",
+      "type": "text/markdown",
+      "url": "https://k.a6no1.cn/en/validate-jsonl/index.md",
+      "description": "Markdown mirror of https://k.a6no1.cn/en/validate-jsonl/."
+    }
+  ]
+}
