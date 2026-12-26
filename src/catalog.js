@@ -86,7 +86,7 @@
   }
 
   function render(transition = false) {
-    const query = normalize(search.value).trim();
+    const query = normalize(search.value).replace(/[\u00ad\u200b\u2060\ufeff]/g, '').trim();
     const terms = query.split(/[\s,，]+/).filter(Boolean);
     const type = kind.value;
     let visible = 0;

@@ -41,6 +41,10 @@ def test_layout(browser, url, width):
     expect(page.locator("#main")).to_be_focused()
     page.keyboard.press("Control+k")
     expect(page.locator("#q")).to_be_focused()
+    # Pasted names may contain invisible line-breaking characters.
+    for mark in ("\u00ad", "\u200b", "\u2060", "\ufeff"):
+        page.locator("#q").fill("Free" + mark + "Photo")
+        expect(page.locator(".project:visible").first).to_have_attribute("data-name", "FreePhoto")
     page.locator("#q").fill(FIRST["name"])
     # The exact name always ranks first, even if another project's copy mentions it.
     expect(page.locator(".project:visible").first).to_have_attribute("data-name", FIRST["name"])
