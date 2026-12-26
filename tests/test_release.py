@@ -56,7 +56,13 @@ class Page(HTMLParser):
 
     def handle_data(self, data):
         if self.in_schema:
-            self.schema = json.loads(data)
+            document = json.loads(data)
+            if document.get("@type") == "WebSite":
+                return
+            if self.schema is not None:
+                raise ValueError("Multiple page graphs")
+            self.schema, = (node for node in document["@graph"]
+                            if node["@type"] in ("CollectionPage", "TechArticle"))
 
     def handle_endtag(self, tag):
         if tag == "article":
@@ -80,6 +86,7 @@ class ReleaseTest(unittest.TestCase):
                 with self.subTest(page=path.relative_to(out)):
                     html = path.read_text(encoding="utf-8")
                     self.assertNotIn("@@", html)
+                    self.assertNotIn("site-analytics.js", html)
                     self.assertIn("data-wechat", html)
                     self.assertIn("<code>AIPMAndy</code>", html)
                     for url in ("https://x.com/AIPMAndy", "https://metaver.vip/",
