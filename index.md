@@ -47,7 +47,7 @@ Mirror: zh-CN · Updated: 2026-12-19
 
 - [**AI 免费额度** FreeToken · 额度指南](https://aipmandy.github.io/FreeToken/)
 
-[FreeInvite · 风之邮局](https://invite.a6no1.cn/) — 分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需用 X 登录。
+[FreeInvite · 风之邮局](https://invite.a6no1.cn/) — 分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
 
        [在线压缩图片](./compress-image/)[截图安全打码](./redact-screenshot/)[定位 JSONL 错行](./validate-jsonl/)
 
