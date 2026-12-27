@@ -38,6 +38,29 @@ python3 -B scripts/package.py --preview
 
 目录审计使用公开 GitHub API，输出候选和移除项供人工核对。预览输出在 `dist/`，包含两种语言和 `noindex`。可直接打开 `dist/index.html`。双语共用收藏的验收请在 `dist` 下运行 `python3 -m http.server 8000 --bind 127.0.0.1` 并访问 `http://127.0.0.1:8000/`，部分浏览器会为每个本地文件隔离存储。
 
+## Agent 检索工具
+
+从 [AGENTS.md](AGENTS.md)、[llms.txt](llms.txt) 或页面头部的 `rel="ai-catalog"` 发现 [工具索引](agent/tools.json)。只需匿名 GET。索引包含中英用法、输入输出、限制、用途列表、请求与响应 JSON Schema、错误恢复说明。按 `purposes` 查用途，按 `category` 查站内分类，多个条件取交集。用途可以重叠。没有检索服务端点，给静态文件追加查询参数不会执行搜索。
+
+在仓库根目录用 Python 3.9 以上版本启动本机候选。已启动时直接使用下方的检索命令。
+
+```sh
+python3 -B scripts/package.py --preview
+python3 -I -m http.server 41948 --bind 127.0.0.1 --directory dist
+```
+
+在另一终端运行独立客户端。也可以从标准输入传入 JSON。客户端只读取同一站点下两份公开 JSON，在本地匹配工具名、关键词和用途。查询内容不写入 URL，客户端不会打开工具或提交数据。
+
+```sh
+python3 -I scripts/freekit_search.py http://127.0.0.1:41948/ '{"q":"压缩图片","purpose":"image"}'
+python3 -I scripts/freekit_search.py http://127.0.0.1:41948/ '{"q":"NDJSON","category":"dev","lang":"en"}'
+python3 -I scripts/freekit_search.py http://127.0.0.1:41948/ '{"action":"submit"}'
+```
+
+前两条命令分别返回 FreePhoto 和 FreeJSONL。第三条故意请求无权执行的操作，返回 `READ_ONLY` 和退出码 1。成功时退出码为 0。传入 `{}` 从第一页开始，下一次沿用原条件，把 `next_offset` 填入 `offset`，直到该值为 null。图片、打码和 JSONL 三个指南还带有可在本机验证的 `sample.input` 与 `sample.expected`。遇到握手问题时保留证书校验，区分 TLS、HTTP 状态和正文差异。
+
+构建沿用 `projects.json` 和 `website-audit.json`，只纳入已核验且类型为 `tool` 的公开网页工具。维护用法时修改 `scripts/tool_usage.py`，再运行构建与测试。独立客户端、静态索引和页面中的原有业务逻辑彼此独立。
+
 ## 公开入口核验
 
 2026-12-06 UTC 复查原候选的 142 项，并补入两个有实际源码的新项目。当前目录共 144 项。逐项读取公开 README 或托管源码，结合 GitHub 主页及 Pages 记录、托管目录、sitemap 和现有公开 Sites，匿名检查目录内的 162 个候选 URL 核对项目归属及页面正文。

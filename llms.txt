@@ -2,6 +2,11 @@
 
 > A bilingual catalog of free online tools and public projects by AI Chief Andy / 星觉科技.
 
+## Tool search · 工具检索
+- [Public tools JSON](https://k.a6no1.cn/agent/tools.json) — GET once, filter locally by q, purpose and category.
+- [Search instructions](https://k.a6no1.cn/AGENTS.md) — input, output, usage examples, limits and recovery.
+- Example `{"q":"压缩图片","purpose":"image"}` → FreePhoto. Read only. No uploads, accounts or tool execution.
+
 ## Directory
 - [FreeInvite](https://invite.a6no1.cn/): Share Meta Muse referrals, request Xiaodou invites and find AI offers. Sign-in required for submissions and claims.
 - [简体中文](https://k.a6no1.cn/)

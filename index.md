@@ -6,38 +6,29 @@ Canonical: https://k.a6no1.cn/
 
 Mirror: zh-CN · Updated: 2026-12-19
 
-# 免费工具， 打开即用**
+[按用途检索工具](./agent/tools.json) · [AGENTS.md](./AGENTS.md)
 
-         AI 酋长 Andy · 星觉科技创始人 · 2026-12-18 更新
+# 免费工具， 打开即用
 
-         压缩图片、制作封面、校验数据。 无需安装。
+ AI 酋长 Andy · 星觉科技创始人 · 2026-12-18 更新
 
-          IN SHORT  FreeKit 是免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验 JSONL 数据，全部在浏览器本地处理，不上传文件、不用注册。也可以按用途检索 140+ 个 AI 与开发公开项目。
+ 压缩图片、制作封面、校验数据。 无需安装。
 
-             搜索全部项目
+  IN SHORT  FreeKit 是免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验 JSONL 数据，全部在浏览器本地处理，不上传文件、不用注册。也可以按用途检索 140+ 个 AI 与开发公开项目。
 
-             ⌘ K
+项目目录 ↓
 
-          项目目录 ↓
+ 微信  AIPMAndy
 
-             微信  AIPMAndy
-                复制
+[X @AIPMAndy](https://x.com/AIPMAndy)
+[个人官网](https://metaver.vip/)
+[公司官网](https://www.a6no1.cn/)
 
-          [X @AIPMAndy](https://x.com/AIPMAndy)
-          [个人官网](https://metaver.vip/)
-          [公司官网](https://www.a6no1.cn/)
-
-             试试图片转换
-
-             试试截图打码
-
-             试试 JSONL 校验
-
-         [压缩自己的图片 →](./compress-image/)
+ [压缩自己的图片 →](./compress-image/)
 
 ## 常用工具
 
-        查看全部 21 款工具 ↘
+查看全部 21 款工具 ↘
 
 - [**压缩图片** FreePhoto · 本地处理](https://aipmandy.github.io/FreePhoto/)
 
@@ -47,55 +38,16 @@ Mirror: zh-CN · Updated: 2026-12-19
 
 - [**AI 免费额度** FreeToken · 额度指南](https://aipmandy.github.io/FreeToken/)
 
-[FreeInvite · 风之邮局](https://invite.a6no1.cn/) — 分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
+ [在线压缩图片](./compress-image/) · [截图安全打码](./redact-screenshot/) · [定位 JSONL 错行](./validate-jsonl/)
 
-       [在线压缩图片](./compress-image/)[截图安全打码](./redact-screenshot/)[定位 JSONL 错行](./validate-jsonl/)
+  ✉　FreeInvite · 风之邮局  分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
+
+[前往邮局 ↗](https://invite.a6no1.cn/)
+[FreeToken · 查免费额度 ↗](https://aipmandy.github.io/FreeToken/)
 
 ## 项目目录
 
-           144 个项目 · 83 个在线入口 · 21 个网页工具
-
-           搜索项目
-
-           Ctrl K
-
-             全部
-   AI 与智能体
-   设计与媒体
-   开发与效率
-   创业与获客
-   求职与成长
-   科研与知识
-   其他项目
-
-           类型
-
-             所有类型
- 在线入口
- 网页工具
- 工具
- 资源库
- 指南
- Skill
- 项目站
- 未分类
-
-         144 个项目
-
-         查看全部 ×
-         复制筛选链接 ↗
-
-         迁移收藏
-         换设备或网址时，先在原浏览器导出，再到新网址导入。仅合并当前目录中的项目，文件留在本机。
-
-         导出收藏
-         导入收藏
-
-### 没有匹配项目
-
-         试试更短的关键词，或重置筛选。
-
-         重置筛选
+ 144 个项目 · 83 个在线入口 · 21 个网页工具
 
       设计与媒体
 

@@ -6,6 +6,13 @@
   },
   "entries": [
     {
+      "identifier": "urn:air:k.a6no1.cn:docs:tools",
+      "displayName": "FreeKit · Tool search",
+      "type": "application/json",
+      "url": "https://k.a6no1.cn/agent/tools.json",
+      "description": "Public tools with bilingual input, output, examples, limits and error recovery. Filter locally by keyword and purpose."
+    },
+    {
       "identifier": "urn:air:k.a6no1.cn:docs:llms",
       "displayName": "FreeKit · llms.txt",
       "type": "text/markdown",

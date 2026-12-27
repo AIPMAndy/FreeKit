@@ -23,6 +23,9 @@ FIRST = next(row for row in ROWS if row["name"] == "FreeLocalAI")
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
+    # Python 3.9's MIME database lacks Markdown on some systems. Match the Pages response.
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".md": "text/markdown"}
+
     def log_message(self, *_args):
         pass
 
@@ -250,9 +253,48 @@ def test_clipboard(browser, url):
     print("PASS WeChat: clipboard, fallback and keyboard focus, plus contacts on guides and 404")
 
 
+def test_agent_examples(browser, url):
+    """Open local guides from the standalone client's results using only their synthetic inputs."""
+    page = browser.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce")
+    for key, lang in (("FreePhoto", "zh"), ("FreeRedact", "en"), ("FreeJSONL", "zh")):
+        query = json.dumps({"q": key, "lang": lang})
+        result = json.loads(subprocess.check_output(
+            [sys.executable, "-I", str(ROOT / "scripts/freekit_search.py"), url, query]))
+        item = result["results"][0]
+        assert item["name"] == key and item["guide"].startswith(url)
+        page.goto(item["guide"])
+        data, expected = item["sample"]["input"], item["sample"]["expected"]
+        if key == "FreePhoto":
+            page.select_option("#long-side", str(data["long_edge"]))
+            button = page.locator(f'[data-format="{data["format"]}"]')
+            if button.is_visible():
+                button.click()
+            else:
+                page.click("[data-format=png]")
+            expect(page.locator("#save-sample")).to_have_attribute("href", re.compile("^blob:"))
+            expect(page.locator("#proof-view")).to_have_attribute("aria-busy", "false")
+            assert page.locator("#photo-output").evaluate(
+                "img => Math.max(img.naturalWidth,img.naturalHeight)") in range(1, expected["max_long_edge"]+1)
+            assert page.locator("#save-sample").get_attribute("download").split(".")[-1] in expected["formats"]
+        elif key == "FreeRedact":
+            page.fill("#coverage", str(data["coverage"]))
+            expect(page.locator("#coverage-value")).to_have_text(expected["coverage_label"])
+        else:
+            page.fill("#code-area", data["text"])
+            expect(page.locator("#code-area")).to_have_attribute("aria-invalid", "false")
+            expect(page.locator("#check")).to_contain_text(str(expected["valid_rows"]))
+            page.fill("#code-area", data["text"] + "\n{")
+            expect(page.locator("#code-area")).to_have_attribute("aria-invalid", "true")
+            expect(page.locator("#check")).to_contain_text(str(expected["valid_rows"] + 1))
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        print(f"PASS {key}: standalone search → local guide → sample checked")
+    page.context.close()
+
+
 def main():
     generated = [ROOT / path for path in ("sitemap.xml", "robots.txt", "llms.txt", "favicon.png")]
-    generated.extend(ROOT / path for _, path, types in ASSETS if "text/html" in types)
+    generated.extend(ROOT / path for _, path, types in ASSETS if set(types).intersection(
+        {"text/html", "text/markdown", "application/json"}) or path == "llms-full.txt")
     before = [file.read_bytes() for file in generated]
     subprocess.run([sys.executable, "-B", str(ROOT / "scripts/build.py")], check=True)
     assert before == [file.read_bytes() for file in generated], "Generated output differs from the checkout"
@@ -273,6 +315,7 @@ def main():
                 test_legacy_favorites(browser, url)
                 test_clipboard(browser, url)
                 test_toolbox(browser, url)
+                test_agent_examples(browser, url)
                 exercise(browser, url)
                 check_png_fallback(browser, url)
                 browser.close()

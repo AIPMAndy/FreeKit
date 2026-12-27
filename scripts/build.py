@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
 from lessons import LESSONS
+from tool_index import INDEX, agent_guide, write_index
 from photo_copy import PHOTO_COPY, PHOTO_STATUS
 from site_copy import (
     CATEGORIES, COPY, ENTRY_ACTION, EVIDENCE, FAQ, KINDS, QUICK_LINKS, RECIPES,
@@ -52,6 +53,14 @@ def html_to_md(doc):
     main = re.search(r'(?is)<main\b[^>]*>(.*?)</main>', doc)
     s = main.group(1) if main else doc
     s = re.sub(r'(?is)<(script|style|noscript|svg|template)[^>]*>.*?</\1>', '', s)
+    # Keep links in the directory introduction readable as Markdown. The hidden
+    # empty state and storage controls are UI states, not catalog entries.
+    intro, marker, entries = s.partition('<div class="projects" id="projects">')
+    if marker:
+        intro = intro.split('<div class="filters js-only">', 1)[0]
+        intro = re.sub(r'(?is)<(form|button)\b[^>]*>.*?</\1>', '', intro)
+        intro = intro.replace('<i aria-hidden="true"></i>', '').replace('</a><a ', '</a> · <a ')
+        s = re.sub(r'(?m)^[ \t]+', '', intro) + marker + entries
     def inline(x):
         x = re.sub(r'(?is)<(strong|b)[^>]*>(.*?)</\1>', r'**\2**', x)
         x = re.sub(r'(?is)<(em|i)[^>]*>(.*?)</\1>', r'*\2*', x)
@@ -82,7 +91,12 @@ def markdown_mirror(doc, label):
     title = html.unescape(title.group(1)).strip() if title else label
     desc = re.search(r'(?is)<meta name="description" content="([^"]+)"', doc)
     desc = html.unescape(desc.group(1)).strip() if desc else ''
-    return '# ' + title + '\n\n' + ('> ' + desc + '\n\n' if desc else '') + ('Canonical: ' + url + '\n\n' if url else '') + 'Mirror: ' + label + ' · Updated: 2026-12-19\n\n' + html_to_md(doc) + '\n'
+    discovery = ''
+    if label in ('zh-CN', 'en'):
+        root = '../' if label == 'en' else './'
+        text = 'Search tools by purpose' if label == 'en' else '按用途检索工具'
+        discovery = f'[{text}]({root}{INDEX}) · [AGENTS.md]({root}AGENTS.md)\n\n'
+    return '# ' + title + '\n\n' + ('> ' + desc + '\n\n' if desc else '') + ('Canonical: ' + url + '\n\n' if url else '') + 'Mirror: ' + label + ' · Updated: 2026-12-19\n\n' + discovery + html_to_md(doc) + '\n'
 
 def public_base(value):
     parts = urlsplit(value)
@@ -197,11 +211,18 @@ def recipes(by_name, lang):
 
 
 def seo_head(site, lang, online, preview, lesson=None):
+    mount = site or ("../" * (lang + int(lesson is not None)) or "./")
+    discovery = (
+        f'<link rel="ai-catalog" href="{escape(mount + ".well-known/ai-catalog.json")}">\n  '
+        f'<link rel="alternate" type="text/markdown" href="index.md">\n  '
+        f'<link rel="describedby" type="text/markdown" href="{escape(mount + "AGENTS.md")}">\n  '
+        f'<link rel="describedby" type="application/json" href="{escape(mount + INDEX)}">'
+    )
     if preview:
-        return '<meta name="robots" content="noindex,nofollow">'
+        return '<meta name="robots" content="noindex,nofollow">\n  ' + discovery
     robots = '<meta name="robots" content="index,follow">'
     if not site:
-        return robots
+        return robots + "\n  " + discovery
     code, suffix, _ = LANGUAGES[lang]
     extra = lesson["slug"] + "/" if lesson else ""
     url = site + suffix + extra
@@ -315,9 +336,7 @@ def seo_head(site, lang, online, preview, lesson=None):
         f'<meta property="og:url" content="{escape(url)}">\n  '
         f'<meta name="author" content="{escape(author["name"])}">\n  '
         f'<meta property="og:locale:alternate" content="{LANGUAGES[1 - lang][2]}">\n  '
-        f'<link rel="ai-catalog" href="{escape(site + ".well-known/ai-catalog.json")}">\n  '
-        f'<link rel="alternate" type="text/markdown" href="index.md">\n  '
-        f'<link rel="describedby" type="text/markdown" href="{escape(site + "AGENTS.md")}">\n  '
+        f'{discovery}\n  '
         f'{identity}<script type="application/ld+json">{json_script(structured)}</script>'
     )
 
@@ -346,6 +365,11 @@ def llms_text(site, online):
         "",
         "> A bilingual catalog of free online tools and public projects by AI Chief Andy / 星觉科技.",
         "",
+        "## Tool search · 工具检索",
+        f"- [Public tools JSON]({site or './'}{INDEX}) — GET once, filter locally by q, purpose and category.",
+        f"- [Search instructions]({site or './'}AGENTS.md) — input, output, usage examples, limits and recovery.",
+        '- Example `{"q":"压缩图片","purpose":"image"}` → FreePhoto. Read only. No uploads, accounts or tool execution.',
+        "",
         "## Directory",
         "- [FreeInvite](https://invite.a6no1.cn/): Share Meta Muse referrals, request Xiaodou invites and find AI offers. Sign-in required for submissions and claims.",
         f"- [简体中文]({site or './'})",
@@ -368,8 +392,9 @@ def llms_text(site, online):
     body.extend(("", "## Discovery / Agent resources",
         f"- [AI Catalog]({site or './'}.well-known/ai-catalog.json): manifest of the bilingual directory, task guides, Markdown mirrors and agent files.",
         f"- [AGENTS.md]({site or './'}AGENTS.md): canonical pages, facts and rules for agents.",
-        f"- [llms-full.txt]({site or './'}llms-full.txt): full Markdown text of the directory and guides.",
-        f"- [sitemap.xml]({site or './'}sitemap.xml): all canonical indexable URLs."))
+        f"- [llms-full.txt]({site or './'}llms-full.txt): full Markdown text of the directory and guides."))
+    if site:
+        body.append(f"- [sitemap.xml]({site}sitemap.xml): all canonical indexable URLs.")
     return "\n".join(body) + "\n"
 
 
@@ -426,6 +451,7 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
                 for q, a in FAQ),
             "LANG": code,
             "POST_TITLE": ('风之邮局', 'Wind Post')[lang],
+            "POST_FOOTER": ('FreeInvite 风之邮局', 'FreeInvite · Wind Post')[lang],
             "POST_NOTE": ('分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。', 'Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require sign-in.')[lang],
             "POST_LANG": ('', '?lang=en')[lang],
             "POST_ACTION": ('前往邮局', 'Open FreeInvite')[lang],
@@ -520,8 +546,10 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
     (out / "llms.txt").write_text(llms_text(site, online), encoding="utf-8")
     if mirrors:
         (out / "llms-full.txt").write_text("\n\n---\n\n".join(mirrors), encoding="utf-8")
-    base = site or PAGES_URL
+    count = write_index(out, online)
+    base = site or "../"  # Preview URLs resolve relative to the .well-known directory.
     catalog = {"specVersion": "1.0", "host": {"displayName": "FreeKit 工具箱", "identifier": "k.a6no1.cn"}, "entries": [
+        {"identifier": "urn:air:k.a6no1.cn:docs:tools", "displayName": "FreeKit · Tool search", "type": "application/json", "url": base + INDEX, "description": "Public tools with bilingual input, output, examples, limits and error recovery. Filter locally by keyword and purpose."},
         {"identifier": "urn:air:k.a6no1.cn:docs:llms", "displayName": "FreeKit · llms.txt", "type": "text/markdown", "url": base + "llms.txt", "description": "Curated bilingual directory and task guides."},
         {"identifier": "urn:air:k.a6no1.cn:docs:llms-full", "displayName": "FreeKit · llms-full.txt", "type": "text/markdown", "url": base + "llms-full.txt", "description": "Full Markdown text of every directory page and guide."},
         {"identifier": "urn:air:k.a6no1.cn:docs:agents", "displayName": "FreeKit · AGENTS.md", "type": "text/markdown", "url": base + "AGENTS.md", "description": "Agent guide: canonical pages, tools, facts and rules."},
@@ -535,35 +563,11 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
             mi = "en" if lang else "zh"
             catalog["entries"].append({"identifier": f"urn:air:k.a6no1.cn:web:{mi}:{slug.strip('/') or 'home'}", "displayName": f"FreeKit · {mi} · {slug.strip('/') or 'home'}", "type": "text/html", "url": url, "description": f"FreeKit {mi} page."})
             catalog["entries"].append({"identifier": f"urn:air:k.a6no1.cn:md:{mi}:{slug.strip('/') or 'home'}", "displayName": f"FreeKit {mi} · {slug.strip('/') or 'home'} Markdown", "type": "text/markdown", "url": url + "index.md", "description": f"Markdown mirror of {url}."})
+    if not site:
+        catalog["entries"] = [entry for entry in catalog["entries"] if entry["type"] != "application/xml"]
     (out / ".well-known").mkdir(parents=True, exist_ok=True)
     (out / ".well-known/ai-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    agents_md = """# AGENTS.md — k.a6no1.cn (FreeKit)
-
-FreeKit is a bilingual directory of free browser tools and public projects maintained by AI Chief Andy / Xingjue Technology. All featured tools run locally in the browser unless a project page states otherwise.
-
-## Start here
-
-- Chinese directory: https://k.a6no1.cn/
-- English directory: https://k.a6no1.cn/en/
-- AI Catalog: https://k.a6no1.cn/.well-known/ai-catalog.json
-- Curated index: https://k.a6no1.cn/llms.txt
-- Full Markdown: https://k.a6no1.cn/llms-full.txt
-- Sitemap: https://k.a6no1.cn/sitemap.xml
-- Agent guide: https://k.a6no1.cn/AGENTS.md
-
-## Core task guides
-
-- Image compression: https://k.a6no1.cn/compress-image/ · English: https://k.a6no1.cn/en/compress-image/
-- Screenshot redaction: https://k.a6no1.cn/redact-screenshot/ · English: https://k.a6no1.cn/en/redact-screenshot/
-- JSONL validation: https://k.a6no1.cn/validate-jsonl/ · English: https://k.a6no1.cn/en/validate-jsonl/
-
-## Facts
-
-- The directory and guides are free to use; no account is required.
-- FreePhoto, FreeRedact and FreeJSONL process files in the visitor's browser and do not upload the file contents to a server.
-- Every HTML page has a Markdown mirror at `index.md` in the same path, linked from the page head.
-- Use the visible text, JSON-LD and canonical URL when citing FreeKit. Do not invent a private legal name for the author; the public name is AI Chief Andy / AI 酋长 Andy (AIPMAndy).
-"""
+    agents_md = agent_guide(site, count)
     (out / "AGENTS.md").write_text(agents_md, encoding="utf-8")
     if out.resolve() != ROOT:
         copyfile(ROOT / "favicon.png", out / "favicon.png")

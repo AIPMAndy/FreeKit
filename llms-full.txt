@@ -6,38 +6,29 @@ Canonical: https://k.a6no1.cn/
 
 Mirror: zh-CN · Updated: 2026-12-19
 
-# 免费工具， 打开即用**
+[按用途检索工具](./agent/tools.json) · [AGENTS.md](./AGENTS.md)
 
-         AI 酋长 Andy · 星觉科技创始人 · 2026-12-18 更新
+# 免费工具， 打开即用
 
-         压缩图片、制作封面、校验数据。 无需安装。
+ AI 酋长 Andy · 星觉科技创始人 · 2026-12-18 更新
 
-          IN SHORT  FreeKit 是免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验 JSONL 数据，全部在浏览器本地处理，不上传文件、不用注册。也可以按用途检索 140+ 个 AI 与开发公开项目。
+ 压缩图片、制作封面、校验数据。 无需安装。
 
-             搜索全部项目
+  IN SHORT  FreeKit 是免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验 JSONL 数据，全部在浏览器本地处理，不上传文件、不用注册。也可以按用途检索 140+ 个 AI 与开发公开项目。
 
-             ⌘ K
+项目目录 ↓
 
-          项目目录 ↓
+ 微信  AIPMAndy
 
-             微信  AIPMAndy
-                复制
+[X @AIPMAndy](https://x.com/AIPMAndy)
+[个人官网](https://metaver.vip/)
+[公司官网](https://www.a6no1.cn/)
 
-          [X @AIPMAndy](https://x.com/AIPMAndy)
-          [个人官网](https://metaver.vip/)
-          [公司官网](https://www.a6no1.cn/)
-
-             试试图片转换
-
-             试试截图打码
-
-             试试 JSONL 校验
-
-         [压缩自己的图片 →](./compress-image/)
+ [压缩自己的图片 →](./compress-image/)
 
 ## 常用工具
 
-        查看全部 21 款工具 ↘
+查看全部 21 款工具 ↘
 
 - [**压缩图片** FreePhoto · 本地处理](https://aipmandy.github.io/FreePhoto/)
 
@@ -47,55 +38,16 @@ Mirror: zh-CN · Updated: 2026-12-19
 
 - [**AI 免费额度** FreeToken · 额度指南](https://aipmandy.github.io/FreeToken/)
 
-[FreeInvite · 风之邮局](https://invite.a6no1.cn/) — 分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
+ [在线压缩图片](./compress-image/) · [截图安全打码](./redact-screenshot/) · [定位 JSONL 错行](./validate-jsonl/)
 
-       [在线压缩图片](./compress-image/)[截图安全打码](./redact-screenshot/)[定位 JSONL 错行](./validate-jsonl/)
+  ✉　FreeInvite · 风之邮局  分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
+
+[前往邮局 ↗](https://invite.a6no1.cn/)
+[FreeToken · 查免费额度 ↗](https://aipmandy.github.io/FreeToken/)
 
 ## 项目目录
 
-           144 个项目 · 83 个在线入口 · 21 个网页工具
-
-           搜索项目
-
-           Ctrl K
-
-             全部
-   AI 与智能体
-   设计与媒体
-   开发与效率
-   创业与获客
-   求职与成长
-   科研与知识
-   其他项目
-
-           类型
-
-             所有类型
- 在线入口
- 网页工具
- 工具
- 资源库
- 指南
- Skill
- 项目站
- 未分类
-
-         144 个项目
-
-         查看全部 ×
-         复制筛选链接 ↗
-
-         迁移收藏
-         换设备或网址时，先在原浏览器导出，再到新网址导入。仅合并当前目录中的项目，文件留在本机。
-
-         导出收藏
-         导入收藏
-
-### 没有匹配项目
-
-         试试更短的关键词，或重置筛选。
-
-         重置筛选
+ 144 个项目 · 83 个在线入口 · 21 个网页工具
 
       设计与媒体
 
@@ -1727,38 +1679,29 @@ Canonical: https://k.a6no1.cn/en/
 
 Mirror: en · Updated: 2026-12-19
 
-# Free tools. Ready to go**
+[Search tools by purpose](../agent/tools.json) · [AGENTS.md](../AGENTS.md)
 
-         AI Chief Andy · Founder, Xingjue Technology · Updated 2026-12-18
+# Free tools. Ready to go
 
-         Compress photos, design covers and check data. All in your browser.
+ AI Chief Andy · Founder, Xingjue Technology · Updated 2026-12-18
 
-          IN SHORT  FreeKit is a free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact and validate JSONL with FreeJSONL. Everything runs locally in your browser with no upload and no signup. Search 140+ public AI and developer projects too.
+ Compress photos, design covers and check data. All in your browser.
 
-             Search all projects
+  IN SHORT  FreeKit is a free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact and validate JSONL with FreeJSONL. Everything runs locally in your browser with no upload and no signup. Search 140+ public AI and developer projects too.
 
-             ⌘ K
+Directory ↓
 
-          Directory ↓
+ WeChat  AIPMAndy
 
-             WeChat  AIPMAndy
-                Copy
+[X @AIPMAndy](https://x.com/AIPMAndy)
+[Andy’s site](https://metaver.vip/)
+[Company site](https://www.a6no1.cn/)
 
-          [X @AIPMAndy](https://x.com/AIPMAndy)
-          [Andy’s site](https://metaver.vip/)
-          [Company site](https://www.a6no1.cn/)
-
-             Try image conversion
-
-             Try redaction
-
-             Try JSONL validation
-
-         [Compress your own image →](./compress-image/)
+ [Compress your own image →](./compress-image/)
 
 ## Quick tools
 
-        All 21 tools ↘
+All 21 tools ↘
 
 - [**Compress images** FreePhoto · On device](https://aipmandy.github.io/FreePhoto/)
 
@@ -1768,55 +1711,16 @@ Mirror: en · Updated: 2026-12-19
 
 - [**Free AI credits** FreeToken · Directory](https://aipmandy.github.io/FreeToken/)
 
-[FreeInvite · Wind Post](https://invite.a6no1.cn/?lang=en) — Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require sign-in.
+ [Compress an image](./compress-image/) · [Redact a screenshot](./redact-screenshot/) · [Find JSONL errors](./validate-jsonl/)
 
-       [Compress an image](./compress-image/)[Redact a screenshot](./redact-screenshot/)[Find JSONL errors](./validate-jsonl/)
+  ✉　FreeInvite · Wind Post  Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require sign-in.
+
+[Open FreeInvite ↗](https://invite.a6no1.cn/?lang=en)
+[FreeToken · Free AI credits ↗](https://aipmandy.github.io/FreeToken/)
 
 ## Directory
 
-           144 projects · 83 online, including 21 browser tools
-
-           Search projects
-
-           Ctrl K
-
-             All
-   AI & agents
-   Design & media
-   Development
-   Business
-   Career
-   Research
-   Other projects
-
-           Type
-
-             All types
- Available online
- Browser tools
- Tool
- Directory
- Guide
- Skill
- Project website
- Uncategorized
-
-         144 projects
-
-         Show all ×
-         Copy filtered link ↗
-
-         Move your favorites
-         Moving to another device or address? Export here and import there. Only listed projects are merged. Your file stays on this device.
-
-         Export favorites
-         Import favorites
-
-### No matching projects
-
-         Try a shorter search or reset the filters.
-
-         Reset filters
+ 144 projects · 83 online, including 21 browser tools
 
       Design & media
 

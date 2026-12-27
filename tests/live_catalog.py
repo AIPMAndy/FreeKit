@@ -21,6 +21,10 @@ ASSETS = (
     ("sitemap.xml", "sitemap.xml", ("application/xml", "text/xml")),
     ("robots.txt", "robots.txt", ("text/plain",)),
     ("llms.txt", "llms.txt", ("text/plain",)),
+    ("llms-full.txt", "llms-full.txt", ("text/plain",)),
+    ("AGENTS.md", "AGENTS.md", ("text/markdown", "text/plain", "text/x-markdown")),
+    (".well-known/ai-catalog.json", ".well-known/ai-catalog.json", ("application/json",)),
+    ("agent/tools.json", "agent/tools.json", ("application/json",)),
     ("website-audit.json", "website-audit.json", ("application/json",)),
 ) + tuple((prefix + slug + "/", prefix + slug + "/index.html", ("text/html",))
           for prefix in ("", "en/") for slug in ("compress-image", "redact-screenshot", "validate-jsonl"))
