@@ -47,6 +47,8 @@ Mirror: en · Updated: 2026-12-19
 
 - [**Free AI credits** FreeToken · Directory](https://aipmandy.github.io/FreeToken/)
 
+[FreeInvite · Wind Post](https://invite.a6no1.cn/?lang=en) — Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require X sign-in.
+
        [Compress an image](./compress-image/)[Redact a screenshot](./redact-screenshot/)[Find JSONL errors](./validate-jsonl/)
 
 ## Directory
