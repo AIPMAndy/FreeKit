@@ -1,10 +1,10 @@
 # 免费网页工具箱 2026：图片压缩、截图打码、JSONL 校验免安装｜FreeKit
 
-> FreeKit 是 AI 酋长 Andy整理的免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验数据，浏览器本地处理不上传；收录 140+ 公开项目与使用指南。
+> FreeKit 是 AI 酋长 Andy 整理的免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验数据，浏览器本地处理不上传；可按任务查找工具和使用指南。
 
 Canonical: https://k.a6no1.cn/
 
-Mirror: zh-CN · Updated: 2026-12-19
+Mirror: zh-CN · Updated: 2026-12-27
 
 [按用途检索工具](./agent/tools.json) · [AGENTS.md](./AGENTS.md)
 
@@ -14,7 +14,7 @@ Mirror: zh-CN · Updated: 2026-12-19
 
  压缩图片、制作封面、校验数据。 无需安装。
 
-  IN SHORT  FreeKit 是免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验 JSONL 数据，全部在浏览器本地处理，不上传文件、不用注册。也可以按用途检索 140+ 个 AI 与开发公开项目。
+  IN SHORT  FreeKit 是免费网页工具箱：FreePhoto 压缩图片、FreeRedact 截图打码、FreeJSONL 校验 JSONL 数据，全部在浏览器本地处理，不上传文件、不用注册。其他项目的使用条件见各自说明。
 
 项目目录 ↓
 
@@ -1410,9 +1410,9 @@ Mirror: zh-CN · Updated: 2026-12-19
 
              可核对项目  事实
 
-             工具与项目  21 个在线网页工具、144 个公开项目（2026-12-18 目录统计）
+             工具与项目  21 个在线网页工具、144 个公开项目
 
-  价格  0 元，无注册、无试用次数限制
+  价格  图片压缩、截图打码和 JSONL 校验免费，免注册
 
   文件去向  图片压缩、截图打码、JSONL 校验都在浏览器本机处理，不上传服务器
 
@@ -1422,7 +1422,9 @@ Mirror: zh-CN · Updated: 2026-12-19
 
          作者：AI 酋长 Andy，星觉科技创始人，曾在腾讯、百度负责 AI 产品落地。持续整理免费网页工具与可复用的 AI 工作流。
 
-          FreeKit 上的工具真的免费吗？    免费。FreePhoto、FreeRedact、FreeJSONL 都可以直接使用，不需要注册，也没有试用次数限制。页面不读取或保存你处理的图片和粘贴文本。
+          FreeKit 上的工具真的免费吗？    FreePhoto、FreeRedact 和 FreeJSONL 可免费使用，无需注册。目录中的其他服务可能有试用额度或账号要求，请在使用前查看产品方说明。
+
+  截图要打码还要压缩，先做哪一步？    先在 FreeRedact 用实心色块盖住姓名、手机号等信息，导出 PNG 并放大检查。确认遮挡完整后，只把处理过的副本交给 FreePhoto 压缩。两步都在浏览器本机完成。
 
   图片和截图会上传到服务器吗？    不会。压缩、打码和 JSONL 校验都在当前浏览器里完成，文件留在本机。你可以断网后打开已加载的工具页验证这一点。
 

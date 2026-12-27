@@ -30,6 +30,7 @@ ANDY_URL = "https://metaver.vip/"
 GAMES_URL = "https://a.a6no1.cn/"
 GAME_HUB_URL = "https://game.a6no1.cn/"
 UPDATED = "2026-12-18"
+DIRECTORY_UPDATED = "2026-12-27"
 X_URL = "https://x.com/AIPMAndy"
 AUTHOR_NAMES = ("AI 酋长 Andy", "AI Chief Andy")
 AUDIT_FILE = "website-audit.json"
@@ -91,12 +92,14 @@ def markdown_mirror(doc, label):
     title = html.unescape(title.group(1)).strip() if title else label
     desc = re.search(r'(?is)<meta name="description" content="([^"]+)"', doc)
     desc = html.unescape(desc.group(1)).strip() if desc else ''
+    mirror_date = "2026-12-19"
     discovery = ''
     if label in ('zh-CN', 'en'):
+        mirror_date = DIRECTORY_UPDATED
         root = '../' if label == 'en' else './'
         text = 'Search tools by purpose' if label == 'en' else '按用途检索工具'
         discovery = f'[{text}]({root}{INDEX}) · [AGENTS.md]({root}AGENTS.md)\n\n'
-    return '# ' + title + '\n\n' + ('> ' + desc + '\n\n' if desc else '') + ('Canonical: ' + url + '\n\n' if url else '') + 'Mirror: ' + label + ' · Updated: 2026-12-19\n\n' + discovery + html_to_md(doc) + '\n'
+    return '# ' + title + '\n\n' + ('> ' + desc + '\n\n' if desc else '') + ('Canonical: ' + url + '\n\n' if url else '') + 'Mirror: ' + label + ' · Updated: ' + mirror_date + '\n\n' + discovery + html_to_md(doc) + '\n'
 
 def public_base(value):
     parts = urlsplit(value)
@@ -311,7 +314,7 @@ def seo_head(site, lang, online, preview, lesson=None):
         "description": lesson["intro"][lang] if lesson else COPY["DESCRIPTION"][lang],
         "inLanguage": code,
         "datePublished": UPDATED,
-        "dateModified": UPDATED,
+        "dateModified": UPDATED if lesson else DIRECTORY_UPDATED,
         "author": {"@id": author["@id"]},
         "publisher": {"@id": COMPANY_URL + "#organization"},
         "mainEntityOfPage": {"@id": url},
@@ -352,9 +355,9 @@ def sitemap(site):
     for lang_path, topic in ((path, end) for end in suffixes for _, path, _ in LANGUAGES):
         entry = ElementTree.SubElement(doc, f"{{{ns}}}url")
         ElementTree.SubElement(entry, f"{{{ns}}}loc").text = site + lang_path + topic
-        ElementTree.SubElement(entry, f"{{{ns}}}lastmod").text = UPDATED
+        ElementTree.SubElement(entry, f"{{{ns}}}lastmod").text = UPDATED if topic else DIRECTORY_UPDATED
         for code, path in alternate_urls:
-            ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path)
+            ElementTree.SubElement(entry, f"{{{xhtml}}}link", rel="alternate", hreflang=code, href=site + path + topic)
     ElementTree.indent(doc)
     return ElementTree.tostring(doc, encoding="utf-8", xml_declaration=True).decode("utf-8") + "\n"
 
@@ -364,6 +367,10 @@ def llms_text(site, online):
         "# FreeKit",
         "",
         "> A bilingual catalog of free online tools and public projects by AI Chief Andy / 星觉科技.",
+        "",
+        "## 截图分享 · Sharing a screenshot",
+        f"[先打码]({site or './'}redact-screenshot/)并检查导出的 PNG，再[压缩副本]({site or './'}compress-image/)。",
+        f"[Redact first]({site or './'}en/redact-screenshot/), check the PNG, then [compress the copy]({site or './'}en/compress-image/).",
         "",
         "## Tool search · 工具检索",
         f"- [Public tools JSON]({site or './'}{INDEX}) — GET once, filter locally by q, purpose and category.",
@@ -434,16 +441,16 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
 
     # A data URL also keeps local file previews origin-clean for Canvas export.
     sample = "data:image/webp;base64," + b64encode((ROOT / "assets/alpenglow.webp").read_bytes()).decode("ascii")
+    counts = dict(total=len(rows), online=len(online), tools=sum(row["entry_type"] == "tool" for row in online))
     mirrors = []
     for lang, (code, suffix, locale) in enumerate(LANGUAGES):
         root = "../" if lang else "./"
         values = {key: escape(pair[lang]) for key, pair in COPY.items()}
-        values["COVERAGE"] = COPY["COVERAGE"][lang].format(
-            total=len(rows), online=len(online), tools=sum(row["entry_type"] == "tool" for row in online))
+        values["COVERAGE"] = COPY["COVERAGE"][lang].format(**counts)
         values["RESULTS"] = COPY["RESULTS"][lang].format(count=len(rows))
         values.update({
             "EVIDENCE_ROWS": "".join(
-                f'<tr><th scope="row">{escape(label[lang])}</th><td>{escape(fact[lang])}</td></tr>'
+                f'<tr><th scope="row">{escape(label[lang])}</th><td>{escape(fact[lang].format(**counts))}</td></tr>'
                 for label, fact in EVIDENCE),
             "FAQ": "\n".join(
                 f'<details><summary>{escape(q[lang])}<span class="ui-icon icon-down" aria-hidden="true"></span></summary>'

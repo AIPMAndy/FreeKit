@@ -1,10 +1,10 @@
 # Free Online Tools 2026: Compress, Redact, Validate | FreeKit
 
-> Free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact, validate JSONL locally. 140+ public projects.
+> Free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact, validate JSONL locally. Find tools and guides by task.
 
 Canonical: https://k.a6no1.cn/en/
 
-Mirror: en · Updated: 2026-12-19
+Mirror: en · Updated: 2026-12-27
 
 [Search tools by purpose](../agent/tools.json) · [AGENTS.md](../AGENTS.md)
 
@@ -14,7 +14,7 @@ Mirror: en · Updated: 2026-12-19
 
  Compress photos, design covers and check data. All in your browser.
 
-  IN SHORT  FreeKit is a free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact and validate JSONL with FreeJSONL. Everything runs locally in your browser with no upload and no signup. Search 140+ public AI and developer projects too.
+  IN SHORT  FreeKit is a free browser toolbox: compress images with FreePhoto, redact screenshots with FreeRedact and validate JSONL with FreeJSONL. Everything runs locally in your browser with no upload and no signup. Other projects may have their own terms.
 
 Directory ↓
 
@@ -1410,9 +1410,9 @@ All 21 tools ↘
 
              Checkable item  Fact
 
-             Tools and projects  21 browser tools and 144 public projects (directory count, 2026-12-18)
+             Tools and projects  21 browser tools and 144 public projects
 
-  Price  Free, with no signup and no usage cap
+  Price  Compression, redaction and JSONL validation are free without signup
 
   Where files go  Image compression, screenshot redaction and JSONL validation run locally in your browser; files are not uploaded
 
@@ -1422,7 +1422,9 @@ All 21 tools ↘
 
          Written by AI Chief Andy, founder of Xingjue Technology and a former AI product lead at Tencent and Baidu. He maintains free browser tools and practical AI workflows.
 
-          Are the tools on FreeKit really free?    Yes. FreePhoto, FreeRedact and FreeJSONL can be used without signup or a trial limit. The pages do not read or keep the images you process or the text you paste.
+          Are the tools on FreeKit really free?    FreePhoto, FreeRedact and FreeJSONL are free without signup. Other listings may require an account or have trial limits. Check each provider’s terms.
+
+  Should I redact or compress a screenshot first?    Redact first. Cover names and phone numbers with solid blocks in FreeRedact. Export a PNG and zoom in to check the result. Compress only the checked copy in FreePhoto. Both steps run in your browser.
 
   Are my images or screenshots uploaded?    No. Compression, redaction and JSONL checks run in your browser and files stay on your device. Load the tool once, disconnect the network and verify it still works.
 
