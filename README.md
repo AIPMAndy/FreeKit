@@ -1,6 +1,6 @@
 # FreeKit · 星觉科技免费网页工具箱
 
-FreeKit 收录 AI 酋长 Andy 和星觉科技的在线工具、资源库和实践指南。中文和 English 各有独立静态页面。搜索支持项目名、中文用途和英文关键词。分类、类型和收藏可同时筛选。
+FreeKit 收录 AI酋长Andy 和星觉科技的在线工具、资源库和实践指南。中文和 English 各有独立静态页面。搜索支持项目名、中文用途和英文关键词。分类、类型和收藏可同时筛选。
 
 [FreeKit](https://k.a6no1.cn/) · [原 GitHub Pages 地址](https://aipmandy.github.io/FreeKit/) · [现有 ChatGPT Sites](https://freekit.andyaipm.chatgpt.site/) · [English source](en/index.html)
 
@@ -93,4 +93,4 @@ FREEKIT_SITE_URL=https://example.org/ python3 -B scripts/package.py
 
 上线后运行 `python3 -B tests/live_catalog.py` 可逐字节比对匿名访问的双语首页、指南、封面、站点地图和 robots.txt，并确认原 Pages 地址跳转后的主机、路径和内容。候选 CI 用本地测试服务器单独检查待发布文件和浏览器操作。
 
-AI 酋长 Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`
+AI酋长Andy / 星觉科技 · [个人官网](https://metaver.vip/) · [星觉科技官网](https://www.a6no1.cn/) · [GitHub @AIPMAndy](https://github.com/AIPMAndy) · 微信 `AIPMAndy`
