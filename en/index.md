@@ -38,7 +38,7 @@ All 21 tools ↘
 
 - [**Free AI credits** FreeToken · Directory](https://aipmandy.github.io/FreeToken/)
 
- [Compress an image](./compress-image/) · [Redact a screenshot](./redact-screenshot/) · [Find JSONL errors](./validate-jsonl/)
+ [Compress an image](./compress-image/) · [Redact a screenshot](./redact-screenshot/) · [Find JSONL errors](./validate-jsonl/) · [FreeGuard · Security handbook · 中文](../freeguard/index.html)
 
   ✉　FreeInvite · Wind Post  Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require sign-in.
 

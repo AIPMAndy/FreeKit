@@ -38,7 +38,7 @@ Mirror: zh-CN · Updated: 2026-12-27
 
 - [**AI 免费额度** FreeToken · 额度指南](https://aipmandy.github.io/FreeToken/)
 
- [在线压缩图片](./compress-image/) · [截图安全打码](./redact-screenshot/) · [定位 JSONL 错行](./validate-jsonl/)
+ [在线压缩图片](./compress-image/) · [截图安全打码](./redact-screenshot/) · [定位 JSONL 错行](./validate-jsonl/) · [FreeGuard · 安全自救手册](./freeguard/index.html)
 
   ✉　FreeInvite · 风之邮局  分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
 

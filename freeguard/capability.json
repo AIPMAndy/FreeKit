@@ -1,0 +1,32 @@
+{
+  "id": "freekit.freeguard.public",
+  "version": "1.0.0",
+  "controller": "IPClaw",
+  "status": "proposed-unregistered",
+  "permissionSuggestion": "public.content.read",
+  "identityRequired": false,
+  "audienceIsPermission": false,
+  "resources": {
+    "news": "https://k.a6no1.cn/freeguard/news.json",
+    "guides": "https://k.a6no1.cn/freeguard/guides.json",
+    "rss": "https://k.a6no1.cn/freeguard/feed.xml"
+  },
+  "mcp": {
+    "transport": "local-stdio",
+    "protocolVersion": "2025-11-25",
+    "endpoint": null,
+    "tools": [
+      "freeguard_news",
+      "freeguard_guide",
+      "freeguard_search",
+      "freeguard_recommend",
+      "freeguard_sources"
+    ]
+  },
+  "dataPolicy": {
+    "credentials": false,
+    "privateInputs": false,
+    "deviceAccess": false,
+    "sideEffects": false
+  }
+}

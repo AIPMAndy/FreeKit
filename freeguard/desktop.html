@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffffff">
+<title>电脑与远程协助 · FreeGuard / FreeKit</title>
+<link rel="canonical" href="https://k.a6no1.cn/freeguard/desktop.html">
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="guard-192.png"><link rel="icon" href="guard-192.png">
+<link rel="alternate" type="application/rss+xml" href="feed.xml" title="FreeGuard 安全情报">
+<link rel="stylesheet" href="style.css"><script defer src="page.js"></script></head>
+<body><header><a href="index.html"><b><i>FreeKit</i> / FreeGuard</b></a>
+<nav><a href="index.html#chapters">目录</a><a href="news.html">安全情报</a><a href="tools.html">官方工具</a><a href="print.html">打印</a><a href="emergency.html">紧急处理</a></nav></header>
+<main><div class="layout"><aside><a href="student.html">大学生 / 留学生</a><a href="early.html">工作五年内</a><a href="lead.html">高管 / 管理者</a><a href="smb.html">一人公司 / 中小企业</a><a href="start.html">先做这 30 分钟</a><a href="phone.html">手机与身份</a><a href="desktop.html" aria-current="page">电脑与远程协助</a><a href="network.html">家庭网络与 NAS</a><a href="server.html">网站、域名与服务器</a><a href="apps.html">AI、协作与支付</a><a href="backup.html">备份和恢复</a><a href="emergency.html">现在怀疑出事了</a><a href="tools.html">官方入口与使用边界</a></aside><article><details class="mobile"><summary>切换章节</summary><a href="student.html">大学生 / 留学生</a><a href="early.html">工作五年内</a><a href="lead.html">高管 / 管理者</a><a href="smb.html">一人公司 / 中小企业</a><a href="start.html">先做这 30 分钟</a><a href="phone.html">手机与身份</a><a href="desktop.html" aria-current="page">电脑与远程协助</a><a href="network.html">家庭网络与 NAS</a><a href="server.html">网站、域名与服务器</a><a href="apps.html">AI、协作与支付</a><a href="backup.html">备份和恢复</a><a href="emergency.html">现在怀疑出事了</a><a href="tools.html">官方入口与使用边界</a></details><span class="stamp">FREEGUARD / Mac、Windows、浏览器与设备加密</span><h1>电脑与远程协助</h1><p class="note">已失控或有资金损失 → 紧急处理。今天先做基础项，深入项安排在有备份和回退条件时。未知项留空。</p><div class="progress"><progress max="8" value="0" aria-label="本页核对进度"></progress><output aria-live="polite"></output>仅本页，不保存 · 只查获授权资产</div><p>先确认备份、管理员和加密恢复途径，再安排改动。磁盘加密降低设备遗失后的风险，已解锁的电脑仍需离席锁屏。恢复密钥只按官方流程保管，不截屏发群。</p>
+<h3>Mac · macOS 13 及更新界面</h3>
+<ul>
+<li><input type="checkbox" aria-label="更新与防火墙" autocomplete="off"><div><strong>更新与防火墙。</strong> 苹果菜单 → 系统设置 → 通用 → <a href="https://support.apple.com/guide/mac-help/mchla7037245/mac">软件更新</a>，再到网络 → <a href="https://support.apple.com/en-ie/guide/mac-help/mh34041/mac">防火墙</a> → 选项。核对是否启用和例外应用。未知服务先问用途；修改后若共享中断，只恢复获准应用的原规则。</div></li>
+<li><input type="checkbox" aria-label="磁盘" autocomplete="off"><div><strong>磁盘。</strong> 系统设置 → 隐私与安全性 → <a href="https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/web">FileVault</a>。确认状态和恢复责任人。若未开，备份并确认可保管恢复方式后再按界面启用。受管或找不到恢复方式就先找管理员，不为核对而关掉加密。</div></li>
+<li><input type="checkbox" aria-label="共享" autocomplete="off"><div><strong>共享。</strong> 通用 → 共享 → <a href="https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/27/mac/27">远程登录</a>、屏幕共享、远程管理，各看允许访问者。用途与人员都明确才通过。远程维护中先验证另一条管理路径，约现场同事后再缩小权限。</div></li>
+</ul>
+<h3>Windows 11</h3>
+<ul>
+<li><input type="checkbox" aria-label="补丁与防护" autocomplete="off"><div><strong>补丁与防护。</strong> 设置 → <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq">Windows 更新</a> → 检查更新；开始菜单搜 Windows 安全中心 → <a href="https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app">防火墙和网络保护</a>。核对活动网络有防护、无未处理警告。由组织管理或第三方接管时交 IT 确认，别禁用防护排错。</div></li>
+<li><input type="checkbox" aria-label="加密" autocomplete="off"><div><strong>加密。</strong> 设置 → 隐私和安全性 → <a href="https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows">设备加密</a>。不显示时在开始菜单搜管理 BitLocker。确认已保护且有恢复途径。版本、硬件、权限可能限制显示，未知就标待核，不重装系统。</div></li>
+<li><input type="checkbox" aria-label="远程桌面" autocomplete="off"><div><strong>远程桌面。</strong> 设置 → 系统 → <a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/how-to-use-remote-desktop">远程桌面</a>。确认允许用户、业务原因和替代通道。家庭版一般不能充当该服务主机，仍需检查第三方远控。不要把桌面端口直接开放给互联网。</div></li>
+</ul>
+<h3>两个平台都做</h3>
+<ul>
+<li><input type="checkbox" aria-label="远控软件" autocomplete="off"><div><strong>远控软件。</strong> 查看已安装应用和登录启动项，打开认识的远程协助应用查看无人值守访问、绑定设备和历史。一次性协助结束就结束会话并确认断开。陌生人正在控制时先隔离网络、从另一台设备求助，不照其要求打开银行。</div></li>
+<li><input type="checkbox" aria-label="桌面 Chrome" autocomplete="off"><div><strong>桌面 Chrome。</strong> 右上角更多 → 设置 → 隐私和安全 → <a href="https://support.google.com/chrome/answer/10468685">安全检查</a>，再看密码管理工具的检查结果和扩展权限。更多 → 帮助 → <a href="https://support.google.com/chrome/answer/95414">关于 Chrome</a>更新并重启。逐个确认提醒，误停扩展只从已核实来源恢复。同步和安全服务会按浏览器设置与厂商通信。</div></li>
+</ul><button>打印本章</button></article></div></main>
+<footer><a href="../index.html">← FreeKit</a><a href="tools.html">安装与隐私</a><a href="guide.md">Markdown</a><a href="https://github.com/AIPMAndy/FreeKit/tree/main/freeguard">源码与 MCP</a><a href="feed.xml">RSS</a><a href="news.json">JSON</a><a href="../LICENSE">MIT</a><span>更新 2026-12-30</span></footer></body></html>

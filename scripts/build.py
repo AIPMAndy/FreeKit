@@ -457,6 +457,7 @@ def build(out=ROOT, site_url=PAGES_URL, preview=False):
                 f'<p>{escape(a[lang])}</p></details>'
                 for q, a in FAQ),
             "LANG": code,
+            "GUARD": ("安全自救手册", "Security handbook · 中文")[lang],
             "POST_TITLE": ('风之邮局', 'Wind Post')[lang],
             "POST_FOOTER": ('FreeInvite 风之邮局', 'FreeInvite · Wind Post')[lang],
             "POST_NOTE": ('分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。', 'Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require sign-in.')[lang],

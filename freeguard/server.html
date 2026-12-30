@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffffff">
+<title>网站、域名与服务器 · FreeGuard / FreeKit</title>
+<link rel="canonical" href="https://k.a6no1.cn/freeguard/server.html">
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="guard-192.png"><link rel="icon" href="guard-192.png">
+<link rel="alternate" type="application/rss+xml" href="feed.xml" title="FreeGuard 安全情报">
+<link rel="stylesheet" href="style.css"><script defer src="page.js"></script></head>
+<body><header><a href="index.html"><b><i>FreeKit</i> / FreeGuard</b></a>
+<nav><a href="index.html#chapters">目录</a><a href="news.html">安全情报</a><a href="tools.html">官方工具</a><a href="print.html">打印</a><a href="emergency.html">紧急处理</a></nav></header>
+<main><div class="layout"><aside><a href="student.html">大学生 / 留学生</a><a href="early.html">工作五年内</a><a href="lead.html">高管 / 管理者</a><a href="smb.html">一人公司 / 中小企业</a><a href="start.html">先做这 30 分钟</a><a href="phone.html">手机与身份</a><a href="desktop.html">电脑与远程协助</a><a href="network.html">家庭网络与 NAS</a><a href="server.html" aria-current="page">网站、域名与服务器</a><a href="apps.html">AI、协作与支付</a><a href="backup.html">备份和恢复</a><a href="emergency.html">现在怀疑出事了</a><a href="tools.html">官方入口与使用边界</a></aside><article><details class="mobile"><summary>切换章节</summary><a href="student.html">大学生 / 留学生</a><a href="early.html">工作五年内</a><a href="lead.html">高管 / 管理者</a><a href="smb.html">一人公司 / 中小企业</a><a href="start.html">先做这 30 分钟</a><a href="phone.html">手机与身份</a><a href="desktop.html">电脑与远程协助</a><a href="network.html">家庭网络与 NAS</a><a href="server.html" aria-current="page">网站、域名与服务器</a><a href="apps.html">AI、协作与支付</a><a href="backup.html">备份和恢复</a><a href="emergency.html">现在怀疑出事了</a><a href="tools.html">官方入口与使用边界</a></details><span class="stamp">FREEGUARD / 只查自己的管理面板，不做外部探测</span><h1>网站、域名与服务器</h1><p class="note">已失控或有资金损失 → 紧急处理。今天先做基础项，深入项安排在有备份和回退条件时。未知项留空。</p><div class="progress"><progress max="6" value="0" aria-label="本页核对进度"></progress><output aria-live="polite"></output>仅本页，不保存 · 只查获授权资产</div><h3>域名与网站 · 20 分钟</h3>
+<ul>
+<li><input type="checkbox" aria-label="域名是总开关" autocomplete="off"><div><strong>域名是总开关。</strong> 在注册商的域名列表核对所有者、续费日期、付款方式、转移锁和备用邮箱。确认域名停用时仍能联系注册商。若正在合法迁移，先问经办人，别切换锁或名称服务器。</div></li>
+<li><input type="checkbox" aria-label="确认流量和邮件去向" autocomplete="off"><div><strong>确认流量和邮件去向。</strong> 例如 <a href="https://developers.cloudflare.com/dns/manage-dns-records/how-to/create-dns-records/">Cloudflare</a> 选择域名 → DNS → Records。将网站记录 A、AAAA、CNAME，收信记录 MX 和验证记录 TXT 与服务商清单核对。每条有用途。未知先保留原值和工单，变更前安排回滚，改错由管理员恢复原值并确认网站和收信。</div></li>
+<li><input type="checkbox" aria-label="后台与云盘" autocomplete="off"><div><strong>后台与云盘。</strong> 查看网站后台用户、插件来源、更新提醒、HTTPS 证书到期和云存储的公开共享。确认后台只给必要人员，公开桶只装公开素材，备份和订单不公开。误公开先限制该链接、留存访问记录并评估影响。不要为了排查下载客户资料。</div></li>
+</ul>
+<h3>云主机 · 15 分钟起</h3>
+<ul>
+<li><input type="checkbox" aria-label="公网边界" autocomplete="off"><div><strong>公网边界。</strong> 以 <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/changing-security-group.html">Amazon EC2</a> 为例，在实例详情查看关联安全组的入站规则。对照公网地址、负载均衡、主机防火墙和业务用途。面向所有来源的官网 HTTPS 可以合理，管理、数据库、文件共享需单独审批。只看规则无法证明外网可达或不可达，未知交管理员确认。</div></li>
+<li><input type="checkbox" aria-label="SSH 是远程登录通道" autocomplete="off"><div><strong>SSH 是远程登录通道。</strong> 在服务商控制台核对管理员和登记的公钥负责人。请运维按 <a href="https://ubuntu.com/os/docs/latest/how-to/security/ssh/openssh-server/">Ubuntu OpenSSH 文档</a>核对系统实际授权、旧员工和私钥文件访问权限，只回报归属和状态。不要发密钥内容。先验证云控制台救援路径与第二个获准会话，再逐一撤旧权限。验证失败保持原会话并联系托管方。</div></li>
+<li><input type="checkbox" aria-label="可回退更新" autocomplete="off"><div><strong>可回退更新。</strong> 记录当前版本、备份时间、负责人与维护窗口。测试环境验证插件和更新后，用无真实款项的流程检查主页、后台与下单。失败先暂停发布，按已验证的回滚方案处理，避免覆盖新增订单。</div></li>
+</ul><button>打印本章</button></article></div></main>
+<footer><a href="../index.html">← FreeKit</a><a href="tools.html">安装与隐私</a><a href="guide.md">Markdown</a><a href="https://github.com/AIPMAndy/FreeKit/tree/main/freeguard">源码与 MCP</a><a href="feed.xml">RSS</a><a href="news.json">JSON</a><a href="../LICENSE">MIT</a><span>更新 2026-12-30</span></footer></body></html>

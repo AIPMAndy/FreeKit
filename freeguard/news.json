@@ -1,0 +1,107 @@
+{
+  "checked": "2026-12-30T05:48:00Z",
+  "items": [
+    {
+      "id": "ivanti",
+      "date": "2026-12-22",
+      "severity": "高",
+      "title": "Ivanti 云应用授权被冒用，部分邮件被读取",
+      "scope": "把 Ivanti ITSM 与 Microsoft Entra 等服务相连的组织",
+      "fact": "微软自 12 月 18 日起调查，观察到应用身份被用来访问租户并提取部分邮件。应用可以独立于员工登录，权限越大，凭据泄露后可读范围越大。",
+      "limit": "自动化框架的使用属微软研判。不能推断全部租户受影响。",
+      "actions": {
+        "student": "别批准陌生校园应用。",
+        "early": "把异常授权提示交给 IT。",
+        "lead": "指定负责人核对邮件访问范围。",
+        "smb": "请管理员核对相关应用登录、额外凭据与授权，按厂商指引隔离、轮换并验证业务。"
+      },
+      "source": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "checked": "2026-12-30T05:48:00Z"
+    },
+    {
+      "id": "w3c",
+      "date": "2026-12-21",
+      "severity": "高",
+      "title": "W3C 重置账号密码，提醒核实付款请求",
+      "scope": "W3C 账号持有人、会员及相关业务联系人",
+      "fact": "12 月 19–20 日，公共服务漏洞波及内部系统，共用的系统访问权限扩大了影响。W3C 确认密码哈希等数据遭复制，并重置账号密码。",
+      "limit": "通报时未发现付款信息遭滥用，已发布规范未被修改。浏览过标准不等于账号受影响。",
+      "actions": {
+        "student": "有账号才走官网恢复。",
+        "early": "更换其他网站复用的密码。",
+        "lead": "要求用原有电话核对改款。",
+        "smb": "核对相关发票和收款信息，把公开服务和备份管理权限分开。"
+      },
+      "source": "https://www.w3.org/zh-hans/blog/2026/security-incident-of-19-20-december-2026/",
+      "checked": "2026-12-30T05:48:00Z"
+    },
+    {
+      "id": "apple",
+      "date": "2026-12-21",
+      "severity": "常规",
+      "title": "苹果发布 macOS 27.3.1 安全说明",
+      "scope": "使用 macOS Golden Gate 27 分支的兼容 Mac",
+      "fact": "苹果记录了对信息泄露问题的修正，改进了系统管理状态的方式。",
+      "limit": "修复记录不能证明设备曾泄密，也不能用于判断其他系统分支。",
+      "actions": {
+        "student": "先保存论文。",
+        "early": "受管电脑按 IT 窗口升级。",
+        "lead": "给团队留重启时间。",
+        "smb": "先备份并试验业务兼容性，再按软件更新提供的适用版本升级。"
+      },
+      "source": "https://support.apple.com/en-us/150285",
+      "checked": "2026-12-30T05:48:00Z"
+    },
+    {
+      "id": "chrome",
+      "date": "2026-12-15",
+      "severity": "常规",
+      "title": "Chrome 桌面稳定版发布安全修复",
+      "scope": "Windows、Mac、Linux 桌面稳定通道",
+      "fact": "Google 分批发布 159.0.8154.107 等版本。浏览器负责处理外部内容，更新后仍需重启才能切换正在运行的版本。",
+      "limit": "版本可能已被取代，公告不能证明本机遭攻击。",
+      "actions": {
+        "student": "保存表单后重启浏览器。",
+        "early": "通过关于 Chrome 核实。",
+        "lead": "检查团队更新是否卡住。",
+        "smb": "让管理员复查受管浏览器更新策略。"
+      },
+      "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "checked": "2026-12-30T05:48:00Z"
+    },
+    {
+      "id": "serdia",
+      "date": "2026-12-14",
+      "severity": "高",
+      "title": "微软披露 SerDia 更新渠道被污染",
+      "scope": "使用 DEUTZ 发动机诊断软件 SerDia 的相关机构",
+      "fact": "微软发现更新托管服务失守，恶意更新向数百家组织的终端投递窃密软件。攻击方利用自动化快速调整内容，受信任的分发渠道放大了影响。",
+      "limit": "具体框架来源仍有不确定性，不能外推到所有更新。",
+      "actions": {
+        "student": "无此软件就继续正常更新。",
+        "early": "使用相关工位时通知运维。",
+        "lead": "与供应商确认受影响范围。",
+        "smb": "依现场安全程序安排隔离，联系厂商核查，在干净设备上轮换受影响凭据。"
+      },
+      "source": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "checked": "2026-12-30T05:48:00Z"
+    },
+    {
+      "id": "pixel",
+      "date": "2026-12-07",
+      "severity": "常规",
+      "title": "Pixel 十二月安全补丁公告",
+      "scope": "仍有更新支持的相关 Google Pixel",
+      "fact": "厂商说明 2026-12-05 或之后的补丁级别覆盖该期列出的问题。补丁级别反映所包含的修复，与收到推送的日期不同。",
+      "limit": "其他 Android 品牌的覆盖范围和推送节奏需另查。",
+      "actions": {
+        "student": "在设置内看补丁日期。",
+        "early": "公司手机向管理员确认。",
+        "lead": "安排设备替补。",
+        "smb": "抽查设备清单，找出停止支持的机型。"
+      },
+      "source": "https://source.android.com/docs/security/bulletin/pixel/2026/2026-12-01",
+      "checked": "2026-12-30T05:48:00Z"
+    }
+  ]
+}
