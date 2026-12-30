@@ -3,9 +3,12 @@
 
 import argparse
 import os
+from shutil import copyfile
 from urllib.parse import urlsplit
 
 from build import AUDIT_FILE, PAGES_HOST, PAGES_URL, ROOT, build, public_base
+
+SOURCE_ROOT = ROOT
 
 HEADERS = """/*
   X-Content-Type-Options: nosniff
@@ -23,6 +26,13 @@ def package(site=PAGES_URL, preview=False, out=None, *, channel="standalone-web"
     if out is None:
         out = ROOT / "dist"
     build(out, site, preview)
+    if out.resolve() != SOURCE_ROOT:
+        guard = out / "freeguard"
+        guard.mkdir(exist_ok=True)
+        for asset in (SOURCE_ROOT / "freeguard").iterdir():
+            if asset.suffix in {".html", ".md", ".json", ".xml", ".css", ".js", ".png", ".webmanifest"}:
+                copyfile(asset, guard / asset.name)
+        copyfile(SOURCE_ROOT / "LICENSE", out / "LICENSE")
     if site == PAGES_URL and not preview:
         (out / "CNAME").write_text(PAGES_HOST + "\n", encoding="ascii")
     else:

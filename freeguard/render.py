@@ -36,7 +36,7 @@ def page(key, title, content):
 <body><header><a href="index.html"><b><i>FreeKit</i> / FreeGuard</b></a>
 <nav><a href="index.html#chapters">目录</a><a href="news.html">安全情报</a><a href="tools.html">官方工具</a><a href="print.html">打印</a><a href="emergency.html">紧急处理</a></nav></header>
 <main>{content}</main>
-<footer><a href="../index.html">← FreeKit</a><a href="tools.html">安装与隐私</a><a href="guide.md">Markdown</a><a href="{repo}">源码与 MCP</a><a href="feed.xml">RSS</a><a href="news.json">JSON</a><a href="../LICENSE">MIT</a><span>更新 {date[:10]}</span></footer></body></html>"""
+<footer><a href="https://k.a6no1.cn/">← FreeKit</a><a href="tools.html">安装与隐私</a><a href="guide.md">Markdown</a><a href="{repo}">源码与 MCP</a><a href="feed.xml">RSS</a><a href="news.json">JSON</a><a href="../LICENSE">MIT</a><span>更新 {date[:10]}</span></footer></body></html>"""
     (root/(key+'.html')).write_text(html+'\n')
 
 def card(k, n):
@@ -81,14 +81,16 @@ def put(node, **pairs):
         ET.SubElement(node,key).text = val
 def rfc(s):
     return format_datetime(datetime.fromisoformat(s.replace('Z','+00:00')),usegmt=True)
-put(channel,title='FreeGuard 安全情报',link=base+'news.html',description='公开通报与防御建议',lastBuildDate=rfc(date))
+put(channel,title='FreeGuard 安全情报',link='https://github.com/AIPMAndy/FreeKit/blob/main/freeguard/news.md',description='公开通报与防御建议',lastBuildDate=rfc(date))
 content = f"""<span class="stamp">FREEGUARD / 简报</span><h1>安全情报</h1>{stamp}
 <p>先看自己是否使用相关产品。高优先表示范围匹配时今天核查，常规表示安排更新。级别为编辑建议，不能证明你已受影响。每条事实来自所引原文，行动建议由手册整理。快照超过七天请复查原站。</p>
 <p><a href="feed.xml">订阅 RSS</a> · <a href="news.json">JSON</a> · <a href="https://chromereleases.googleblog.com/feeds/posts/default">Chrome 官方订阅</a> · <a href="https://status.w3.org/">W3C 状态与订阅</a> · <a href="https://support.apple.com/en-us/100100">苹果更新</a> · <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA 已知利用目录</a></p>"""
+brief = ["# FreeGuard 安全情报", f"最后核验 {date}。超过七天请复查公告。优先级仅表示与产品匹配时的行动建议。"]
 for i in items:
     actions = ' '.join(roles[k]+' · '+v for k,v in i['actions'].items())
-    link = base+'news.html#'+i['id']
+    link = 'https://github.com/AIPMAndy/FreeKit/blob/main/freeguard/news.md#'+i['id']
     put(ET.SubElement(channel,'item'),title=i['title'],link=link,guid=link,category=i['severity'],pubDate=rfc(i['date']+'T00:00:00Z'),description=' '.join([i['date'],i['scope'],i['fact'],i['limit'],actions,i['source'],'核验',i['checked']]))
+    brief.extend(["## "+i["id"], "### "+i["title"], i["date"]+" 发布 · "+i["severity"]+"优先 · "+i["scope"],i["fact"],i["limit"],actions,"[官方原文]("+i["source"]+") · 更新 "+i["checked"]])
     lines = ''.join(f'<li><a href="{k}.html">{roles[k]}</a>　{e(v)}</li>' for k,v in i['actions'].items())
     content += f"""<section id="{i['id']}"><span class="stamp">{i['date']} 发布 / {i['severity']}优先</span>
 <h2>{e(i['title'])}</h2><p><strong>相关范围　</strong>{e(i['scope'])}</p><p>{e(i['fact'])}</p>
@@ -96,3 +98,4 @@ for i in items:
 <small data-check="{i['checked']}">　更新核验 {i['checked'][:10]} {i['checked'][11:16]} UTC</small></section>"""
 page('news','安全情报',layout('news',content))
 ET.ElementTree(rss).write(root/'feed.xml',encoding='utf-8',xml_declaration=True)
+(root/'news.md').write_text('\n\n'.join(brief)+'\n')

@@ -1,10 +1,12 @@
 # FreeGuard · AI 时代个人与一人公司安全自查保姆级指南
 
-[FreeKit 入口](https://k.a6no1.cn/freeguard/) · [主稿](guide.md) · [应急](emergency.html) · [四页打印表](https://k.a6no1.cn/freeguard/print.html) · [安全情报](https://k.a6no1.cn/freeguard/news.html)
+[阅读全文](guide.md) · [安全情报](news.md) · [下载静态网站和打印表](https://raw.githubusercontent.com/AIPMAndy/FreeKit/main/freeguard/FreeGuard.zip) · [RSS](https://raw.githubusercontent.com/AIPMAndy/FreeKit/main/freeguard/feed.xml)
 
-FreeGuard is a public, read-only FreeKit handbook. Start with the [30-minute checklist](https://k.a6no1.cn/freeguard/start.html). It does not inspect devices, send answers, manage accounts or authorize actions. Install the web app via your browser or use the web edition. No native app listing. The optional MCP adapter is local only.
+解压后打开 freeguard/index.html，紧急情况打开 freeguard/emergency.html。仓库已提供完整静态版，独立域名路径待站点同步。安装到主屏幕需支持安装的 HTTPS 环境。
 
-手机添加到主屏幕的步骤见[工具与隐私](https://k.a6no1.cn/freeguard/tools.html)。阅读无需安装、支付或登录。页面仅使用本站资源，未接入分析脚本。服务器可能保留访问日志，外部服务有各自的隐私政策。网页无需 MCP。手册不替代专业事件响应。
+FreeGuard is a public, read-only FreeKit handbook. Start with the [30-minute checklist](guide.md). It does not inspect devices, send answers, manage accounts or authorize actions. Install the web app via your browser or use the web edition. No native app listing. The optional MCP adapter is local only.
+
+手机添加到主屏幕的步骤见[工具与隐私](guide.md)。阅读无需安装、支付或登录。页面仅使用本站资源，未接入分析脚本。服务器可能保留访问日志，外部服务有各自的隐私政策。网页无需 MCP。手册不替代专业事件响应。
 
 ## 编辑与核验
 
@@ -16,6 +18,7 @@ FreeGuard is a public, read-only FreeKit handbook. Start with the [30-minute che
 ```sh
 python3 -B render.py
 python3 -B -m unittest test_public
+python3 -B package_site.py
 ```
 
 ## IPClaw 能力登记草案

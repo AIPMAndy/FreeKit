@@ -7,9 +7,9 @@
   "identityRequired": false,
   "audienceIsPermission": false,
   "resources": {
-    "news": "https://k.a6no1.cn/freeguard/news.json",
-    "guides": "https://k.a6no1.cn/freeguard/guides.json",
-    "rss": "https://k.a6no1.cn/freeguard/feed.xml"
+    "news": "https://raw.githubusercontent.com/AIPMAndy/FreeKit/main/freeguard/news.json",
+    "guides": "https://raw.githubusercontent.com/AIPMAndy/FreeKit/main/freeguard/guides.json",
+    "rss": "https://raw.githubusercontent.com/AIPMAndy/FreeKit/main/freeguard/feed.xml"
   },
   "mcp": {
     "transport": "local-stdio",
