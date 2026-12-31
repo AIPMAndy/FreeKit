@@ -35,7 +35,7 @@
 - [FreeGIF](https://aipmandy.github.io/FreeGIF/): Animate a title, add motion to a photo or alternate between two frames.
 - [FreePhoto](https://aipmandy.github.io/FreePhoto/): Resize, convert and compress images on your device.
 - [FreeRedact](https://aipmandy.github.io/FreeRedact/): Cover private information with solid blocks and export a copy.
-- [FreeToken](https://aipmandy.github.io/FreeToken/): Compare free API tiers, limits and signup links.
+- [FreeToken](https://k.a6no1.cn/freetoken/): Compare free API tiers, limits and signup links.
 - [FreeWatermark](https://aipmandy.github.io/FreeWatermark/): Batch export photos with a signature, tiled watermark or brand strip.
 - [FreeJSONL](https://aipmandy.github.io/jsonl-validator/): Check JSON one line at a time, locate errors and export an array.
 - [FreeAcademia](https://aipmandy.github.io/FreeAcademia/): Find funding and open resources for independent research.

@@ -36,14 +36,14 @@ All 21 tools ↘
 
 - [**Validate JSONL** FreeJSONL · On device](https://aipmandy.github.io/jsonl-validator/)
 
-- [**Free AI credits** FreeToken · Directory](https://aipmandy.github.io/FreeToken/)
+- [**Free AI credits** FreeToken · Directory](https://k.a6no1.cn/freetoken/)
 
  [Compress an image](./compress-image/) · [Redact a screenshot](./redact-screenshot/) · [Find JSONL errors](./validate-jsonl/) · [FreeGuard · Security handbook · 中文](../freeguard/index.html)
 
   ✉　FreeInvite · Wind Post  Share Meta Muse referrals, request Xiaodou invites or browse AI deals and betas. Claiming and posting require sign-in.
 
 [Open FreeInvite ↗](https://invite.a6no1.cn/?lang=en)
-[FreeToken · Free AI credits ↗](https://aipmandy.github.io/FreeToken/)
+[FreeToken · Free AI credits ↗](https://k.a6no1.cn/freetoken/)
 
 ## Directory
 
@@ -96,12 +96,12 @@ All 21 tools ↘
 
       AI & agents
 
-### [Free AI API tiers](https://aipmandy.github.io/FreeToken/)
+### [Free AI API tiers](https://k.a6no1.cn/freetoken/)
 
    FreeToken
    Compare free API tiers, limits and signup links.
 
-    Public site verified · MIT [Visit website](https://aipmandy.github.io/FreeToken/)[View source](https://github.com/AIPMAndy/FreeToken)
+    Public site verified · MIT [Visit website](https://k.a6no1.cn/freetoken/)[View source](https://github.com/AIPMAndy/FreeToken)
 
       Design & media
 

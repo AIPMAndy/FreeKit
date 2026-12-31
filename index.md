@@ -36,14 +36,14 @@ Mirror: zh-CN · Updated: 2026-12-27
 
 - [**校验 JSONL** FreeJSONL · 本地校验](https://aipmandy.github.io/jsonl-validator/)
 
-- [**AI 免费额度** FreeToken · 额度指南](https://aipmandy.github.io/FreeToken/)
+- [**AI 免费额度** FreeToken · 额度指南](https://k.a6no1.cn/freetoken/)
 
  [在线压缩图片](./compress-image/) · [截图安全打码](./redact-screenshot/) · [定位 JSONL 错行](./validate-jsonl/) · [FreeGuard · 安全自救手册](./freeguard/index.html)
 
   ✉　FreeInvite · 风之邮局  分享 Meta Muse 推荐码、领取小豆邀请，或直接查看 AI 优惠与内测申请。领码和投稿需要登录。
 
 [前往邮局 ↗](https://invite.a6no1.cn/)
-[FreeToken · 查免费额度 ↗](https://aipmandy.github.io/FreeToken/)
+[FreeToken · 查免费额度 ↗](https://k.a6no1.cn/freetoken/)
 
 ## 项目目录
 
@@ -96,12 +96,12 @@ Mirror: zh-CN · Updated: 2026-12-27
 
       AI 与智能体
 
-### [免费 AI 额度](https://aipmandy.github.io/FreeToken/)
+### [免费 AI 额度](https://k.a6no1.cn/freetoken/)
 
    FreeToken
    查看各家模型的免费额度、限制和申请入口。
 
-    入口已核验 · MIT [访问网站](https://aipmandy.github.io/FreeToken/)[查看源码](https://github.com/AIPMAndy/FreeToken)
+    入口已核验 · MIT [访问网站](https://k.a6no1.cn/freetoken/)[查看源码](https://github.com/AIPMAndy/FreeToken)
 
       设计与媒体
 
